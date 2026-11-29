@@ -1,0 +1,40 @@
+1
+00:00:00,550 --> 00:00:02,550
+Nobody has ever survived pressing that button.
+
+2
+00:00:02,600 --> 00:00:03,950
+Then why is it even here?
+
+3
+00:00:04,800 --> 00:00:05,650
+BRO, DON'T!
+
+4
+00:00:07,000 --> 00:00:08,750
+What could possibly go wrong?
+
+5
+00:00:09,400 --> 00:00:10,000
+*CLICK*
+
+6
+00:00:13,000 --> 00:00:14,200
+See? Nothing happened.
+
+7
+00:00:19,000 --> 00:00:20,800
+WAIT... WHY ARE WE FLOATING?!
+
+8
+00:00:24,000 --> 00:00:25,800
+Oh... so that's what it does.
+
+9
+00:00:27,200 --> 00:00:28,400
+Wait... RESET?
+
+10
+00:00:28,800 --> 00:00:29,200
+*CLICK*
+

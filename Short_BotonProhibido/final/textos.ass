@@ -1,0 +1,26 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Archivo Black,66,&H00FFFFFF,&H00FFFFFF,&H001E1A1A,&H64000000,0,0,0,0,100,100,0,0,1,7,3,2,80,80,560,1
+Style: Max,Archivo Black,70,&H0040E0FF,&H0040E0FF,&H001E1A1A,&H64000000,0,0,0,0,100,100,0,0,1,7,3,2,80,80,560,1
+Style: Grito,Archivo Black,84,&H00FFFFFF,&H00FFFFFF,&H001010C8,&H64000000,0,0,0,0,100,100,0,0,1,9,3,2,70,70,560,1
+Style: Click,Archivo Black,120,&H0000E8FF,&H0000E8FF,&H001E1A1A,&H64000000,0,0,0,0,100,100,0,-8,1,10,4,5,70,70,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.55,0:00:02.55,Sub,,0,0,0,,{\fad(80,60)\t(0,120,\fscx112\fscy112)\t(120,220,\fscx100\fscy100)}Nobody has ever survived\Npressing that button.
+Dialogue: 0,0:00:02.60,0:00:03.95,Sub,,0,0,0,,{\fad(80,60)\t(0,120,\fscx112\fscy112)\t(120,220,\fscx100\fscy100)}Then why is it even here?
+Dialogue: 0,0:00:04.80,0:00:05.65,Grito,,0,0,0,,{\fad(80,60)\t(0,120,\fscx112\fscy112)\t(120,220,\fscx100\fscy100)}BRO, DON'T!
+Dialogue: 0,0:00:07.00,0:00:08.75,Max,,0,0,0,,{\fad(80,60)\t(0,120,\fscx112\fscy112)\t(120,220,\fscx100\fscy100)}What could possibly\Ngo wrong?
+Dialogue: 0,0:00:09.40,0:00:10.00,Click,,0,0,0,,{\fad(80,60)\t(0,120,\fscx112\fscy112)\t(120,220,\fscx100\fscy100)}*CLICK*
+Dialogue: 0,0:00:13.00,0:00:14.20,Max,,0,0,0,,{\fad(80,60)\t(0,120,\fscx112\fscy112)\t(120,220,\fscx100\fscy100)}See? Nothing happened.
+Dialogue: 0,0:00:19.00,0:00:20.80,Grito,,0,0,0,,{\fad(80,60)\t(0,120,\fscx112\fscy112)\t(120,220,\fscx100\fscy100)}WAIT... WHY ARE\NWE FLOATING?!
+Dialogue: 0,0:00:24.00,0:00:25.80,Max,,0,0,0,,{\fad(80,60)\t(0,120,\fscx112\fscy112)\t(120,220,\fscx100\fscy100)}Oh... so that's\Nwhat it does.
+Dialogue: 0,0:00:27.20,0:00:28.40,Max,,0,0,0,,{\fad(80,60)\t(0,120,\fscx112\fscy112)\t(120,220,\fscx100\fscy100)}Wait... RESET?
+Dialogue: 0,0:00:28.80,0:00:29.20,Click,,0,0,0,,{\fad(80,60)\t(0,120,\fscx112\fscy112)\t(120,220,\fscx100\fscy100)}*CLICK*
