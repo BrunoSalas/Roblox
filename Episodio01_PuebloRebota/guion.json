@@ -1,0 +1,250 @@
+{
+ "titulo": "El pueblo que rebota",
+ "titulo_en": "The Town That Bounces",
+ "episodio": 1,
+ "rol_protagonista": "protagonista",
+ "protagonista": "Max",
+ "regla": "Lo verde rebota, lo gris no",
+ "voz": "sin voz",
+ "duracion_total": 55.9,
+ "lineas": [
+  {
+   "id": 1,
+   "quien": "Max",
+   "texto": "En mi primer día en Roblox, aprendí que aquí nadie se cae nunca.",
+   "texto_en": "On my first day in Roblox, I learned that nobody here ever falls.",
+   "duracion": 3.2,
+   "texto_pantalla": {
+    "es": "DÍA 1 EN ROBLOX",
+    "en": "DAY 1 IN ROBLOX"
+   },
+   "efectos": [
+    "whoosh"
+   ]
+  },
+  {
+   "id": 2,
+   "quien": "Max",
+   "texto": "Resulta que en Bloquetón el suelo verde te atrapa como un colchón.",
+   "texto_en": "You see, in Bloxton the green ground catches you like a mattress.",
+   "duracion": 3.0,
+   "efectos": []
+  },
+  {
+   "id": 3,
+   "quien": "Max",
+   "texto": "Los niños saltan del techo de la escuela… ¡boing!",
+   "texto_en": "Kids jump off the school roof... boing!",
+   "duracion": 1.8,
+   "efectos": [
+    "boing"
+   ]
+  },
+  {
+   "id": 4,
+   "quien": "Max",
+   "texto": "La panadera lanza los panes al aire y aterrizan suavecito.",
+   "texto_en": "The baker tosses her bread in the air, and it lands softly.",
+   "duracion": 3.0,
+   "efectos": [
+    "boing"
+   ]
+  },
+  {
+   "id": 5,
+   "quien": "Max",
+   "texto": "El cartero reparte las cartas saltando de casa en casa.",
+   "texto_en": "The mailman delivers letters by bouncing from house to house.",
+   "duracion": 2.5,
+   "efectos": [
+    "boing"
+   ]
+  },
+  {
+   "id": 6,
+   "quien": "Max",
+   "texto": "La abuela Tuca dice que antes todo el suelo era duro como piedra.",
+   "texto_en": "Grandma Tuca says the ground used to be hard as rock.",
+   "duracion": 2.8,
+   "efectos": []
+  },
+  {
+   "id": 7,
+   "quien": "Max",
+   "texto": "Y siempre me repite: \"Lo verde te cuida\".",
+   "texto_en": "And she always tells me: \"Green takes care of you.\"",
+   "duracion": 2.5,
+   "efectos": []
+  },
+  {
+   "id": 8,
+   "quien": "Max",
+   "texto": "La regla del pueblo es fácil: \"Nunca pises lo gris\".",
+   "texto_en": "The town rule is easy: \"Never step on gray.\"",
+   "duracion": 2.3,
+   "texto_pantalla": {
+    "es": "REGLA: nunca pises lo gris",
+    "en": "RULE: never step on gray"
+   },
+   "efectos": []
+  },
+  {
+   "id": 9,
+   "quien": "Max",
+   "texto": "Pero hay algo raro: cada mañana, el pasto verde es un poquito más chico.",
+   "texto_en": "But something's weird: every morning, the green grass is a little smaller.",
+   "duracion": 3.0,
+   "efectos": []
+  },
+  {
+   "id": 10,
+   "quien": "Max",
+   "texto": "Nadie más lo nota.",
+   "texto_en": "Nobody else notices.",
+   "duracion": 1.6,
+   "efectos": []
+  },
+  {
+   "id": 11,
+   "quien": "Max",
+   "texto": "Hasta que un día llega un camión gigante lleno de bloques grises.",
+   "texto_en": "Until one day, a giant truck full of gray blocks arrives.",
+   "duracion": 2.8,
+   "efectos": [
+    "motor"
+   ]
+  },
+  {
+   "id": 12,
+   "quien": "Max",
+   "texto": "\"¡Calles nuevas!\", grita el alcalde. Todo el pueblo aplaude.",
+   "texto_en": "\"New streets!\" shouts the mayor. The whole town cheers.",
+   "duracion": 2.3,
+   "efectos": [
+    "aplausos"
+   ]
+  },
+  {
+   "id": 13,
+   "quien": "Max",
+   "texto": "Cuadra por cuadra, lo gris tapa lo verde.",
+   "texto_en": "Block by block, the gray covers the green.",
+   "duracion": 2.1,
+   "efectos": []
+  },
+  {
+   "id": 14,
+   "quien": "Max",
+   "texto": "Yo salto para probar… y ¡paf! Me desarmo en piezas.",
+   "texto_en": "I jump to test it... and splat! I break into pieces.",
+   "duracion": 2.8,
+   "efectos": [
+    "pop"
+   ]
+  },
+  {
+   "id": 15,
+   "quien": "Max",
+   "texto": "¡Respawn y otra vez!",
+   "texto_en": "Respawn and try again!",
+   "duracion": 1.6,
+   "texto_pantalla": {
+    "es": "¡RESPAWN!",
+    "en": "RESPAWN!"
+   },
+   "efectos": [
+    "reaparecer"
+   ]
+  },
+  {
+   "id": 16,
+   "quien": "Max",
+   "texto": "Les digo que lo gris no rebota. Nadie me escucha.",
+   "texto_en": "I tell them gray doesn't bounce. Nobody listens.",
+   "duracion": 2.1,
+   "efectos": []
+  },
+  {
+   "id": 17,
+   "quien": "Max",
+   "texto": "Así que saco mi llave inglesa…",
+   "texto_en": "So I pull out my wrench...",
+   "duracion": 1.6,
+   "efectos": [
+    "ding"
+   ]
+  },
+  {
+   "id": 18,
+   "quien": "Max",
+   "texto": "…y le doy la vuelta a un bloque gris.",
+   "texto_en": "...and flip a gray block over.",
+   "duracion": 1.6,
+   "efectos": [
+    "clank"
+   ]
+  },
+  {
+   "id": 19,
+   "quien": "Max",
+   "texto": "¡Por debajo es verde! Lo gris solo estaba pintado encima.",
+   "texto_en": "It's green underneath! The gray was just painted on top.",
+   "duracion": 2.5,
+   "efectos": [
+    "brillo"
+   ]
+  },
+  {
+   "id": 20,
+   "quien": "Max",
+   "texto": "Damos vuelta todas las calles, bloque por bloque.",
+   "texto_en": "We flip every street, block by block.",
+   "duracion": 1.8,
+   "efectos": []
+  },
+  {
+   "id": 21,
+   "quien": "Max",
+   "texto": "El pueblo vuelve a rebotar… y el alcalde también.",
+   "texto_en": "The town bounces again... and so does the mayor.",
+   "duracion": 2.3,
+   "efectos": [
+    "boing"
+   ]
+  },
+  {
+   "id": 22,
+   "quien": "Max",
+   "texto": "Ahora la regla es otra: \"Pisa siempre lo verde\".",
+   "texto_en": "Now the rule is different: \"Always step on green.\"",
+   "duracion": 2.3,
+   "texto_pantalla": {
+    "es": "REGLA NUEVA: pisa siempre lo verde",
+    "en": "NEW RULE: always step on green"
+   },
+   "efectos": []
+  },
+  {
+   "id": 23,
+   "quien": "Max",
+   "texto": "Pero a lo lejos se acerca otro camión. Este es rojo.",
+   "texto_en": "But far away, another truck is coming. This one is red.",
+   "duracion": 2.8,
+   "efectos": [
+    "motor"
+   ]
+  },
+  {
+   "id": 24,
+   "quien": "Max",
+   "texto": "¿Qué traerá el camión rojo?",
+   "texto_en": "What will the red truck bring?",
+   "duracion": 1.6,
+   "texto_pantalla": {
+    "es": "CONTINUARÁ...",
+    "en": "TO BE CONTINUED..."
+   },
+   "efectos": []
+  }
+ ]
+}

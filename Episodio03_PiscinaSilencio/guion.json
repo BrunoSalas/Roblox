@@ -1,0 +1,142 @@
+{
+ "titulo": "Max y la piscina que escucha",
+ "titulo_en": "Max and the Listening Pool",
+ "episodio": 3,
+ "protagonista": "Max",
+ "rol_protagonista": "protagonista",
+ "regla": "El agua escucha: si haces ruido, algo despierta",
+ "voz": "Piper TTS es-mls_9972-low, tono subido (Max); subtítulos en inglés",
+ "cierre": "fade out a negro (sin CONTINUARÁ)",
+ "duracion_total": 56.0,
+ "lineas": [
+  {
+   "id": 1,
+   "quien": "Max",
+   "t0": 0.0,
+   "t1": 2.5,
+   "texto": "¿No salpicar? ¡Fácil!",
+   "texto_en": "No splashing? Easy!",
+   "efectos": [
+    "whoosh",
+    "aterriza"
+   ]
+  },
+  {
+   "id": 2,
+   "quien": "Max",
+   "t0": 2.5,
+   "t1": 7.0,
+   "texto": "Resulta que esta piscina tiene una regla rara…",
+   "texto_en": "Turns out this pool has a weird rule…",
+   "efectos": [
+    "burbujas"
+   ]
+  },
+  {
+   "id": 3,
+   "quien": "-",
+   "t0": 7.0,
+   "t1": 10.0,
+   "texto": "(el agua tiembla un poquito)",
+   "texto_en": "",
+   "efectos": [
+    "ding_regla"
+   ],
+   "texto_pantalla": {
+    "es": "REGLA: EL AGUA ESCUCHA",
+    "en": "RULE: THE WATER IS LISTENING"
+   }
+  },
+  {
+   "id": 4,
+   "quien": "Max",
+   "t0": 10.0,
+   "t1": 20.0,
+   "texto": "Paso… paso… paso…",
+   "texto_en": "Step… step… step…",
+   "efectos": [
+    "cri",
+    "cri",
+    "cri",
+    "crujido"
+   ]
+  },
+  {
+   "id": 5,
+   "quien": "Max",
+   "t0": 20.0,
+   "t1": 27.0,
+   "texto": "No… ahora no…",
+   "texto_en": "No… not now…",
+   "efectos": [
+    "tension"
+   ]
+  },
+  {
+   "id": 6,
+   "quien": "Max",
+   "t0": 27.0,
+   "t1": 31.0,
+   "texto": "¡ACHÍS!",
+   "texto_en": "ACHOO!",
+   "efectos": [
+    "achis",
+    "splash_grande"
+   ],
+   "texto_pantalla": {
+    "es": "¡SPLASH!",
+    "en": "SPLASH!"
+   }
+  },
+  {
+   "id": 7,
+   "quien": "Max",
+   "t0": 31.0,
+   "t1": 38.0,
+   "texto": "Uh… ¿hola?",
+   "texto_en": "Uh… hello?",
+   "efectos": [
+    "burbujas",
+    "grave"
+   ]
+  },
+  {
+   "id": 8,
+   "quien": "Max",
+   "t0": 38.0,
+   "t1": 45.0,
+   "texto": "¡Era un patito!",
+   "texto_en": "It was a duck!",
+   "efectos": [
+    "squeak",
+    "whoosh"
+   ],
+   "texto_pantalla": {
+    "es": "¡SQUEAK!",
+    "en": "SQUEAK!"
+   }
+  },
+  {
+   "id": 9,
+   "quien": "Max",
+   "t0": 45.0,
+   "t1": 52.0,
+   "texto": "¡Respawn y otra vez!",
+   "texto_en": "Respawn and try again!",
+   "efectos": [
+    "pop",
+    "reaparecer",
+    "ding"
+   ]
+  },
+  {
+   "id": 10,
+   "quien": "Max",
+   "t0": 52.0,
+   "t1": 56.0,
+   "texto": "¿Tú habrías estornudado?",
+   "texto_en": "Would YOU have sneezed?",
+   "efectos": []
+  }
+ ]
+}

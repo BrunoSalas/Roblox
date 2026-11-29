@@ -1,0 +1,24 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Archivo Black,70,&H00FFFFFF,&H00FFFFFF,&H001E1A1A,&H64000000,0,0,0,0,100,100,0,0,1,7,3,2,90,90,600,1
+Style: Titulo,Archivo Black,92,&H00FFFFFF,&H00FFFFFF,&H001E1A1A,&H64000000,0,0,0,0,100,100,0,0,1,10,4,8,60,60,250,1
+Style: Nivel,Archivo Black,128,&H000AD6FF,&H000AD6FF,&H001E1A1A,&H64000000,0,0,0,0,100,100,0,0,1,11,5,8,60,60,240,1
+Style: Pregunta,Archivo Black,96,&H00F0C94C,&H00F0C94C,&H001E1A1A,&H64000000,0,0,0,0,100,100,0,0,1,10,4,5,70,70,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.10,0:00:02.50,Titulo,,0,0,0,,{\fad(100,80)\t(0,140,\fscx115\fscy115)\t(140,240,\fscx100\fscy100)}MAX AT EVERY\NIQ LEVEL
+Dialogue: 1,0:00:02.50,0:00:08.45,Nivel,,0,0,0,,{\fad(100,80)\t(0,140,\fscx115\fscy115)\t(140,240,\fscx100\fscy100)}1 IQ
+Dialogue: 0,0:00:07.70,0:00:08.45,Sub,,0,0,0,,{\fad(100,80)\t(0,140,\fscx115\fscy115)\t(140,240,\fscx100\fscy100)}Respawn and try again!
+Dialogue: 1,0:00:08.50,0:00:14.95,Nivel,,0,0,0,,{\fad(100,80)\t(0,140,\fscx115\fscy115)\t(140,240,\fscx100\fscy100)}100 IQ
+Dialogue: 1,0:00:15.00,0:00:23.95,Nivel,,0,0,0,,{\fad(100,80)\t(0,140,\fscx115\fscy115)\t(140,240,\fscx100\fscy100)}1000 IQ
+Dialogue: 1,0:00:24.00,0:00:31.95,Nivel,,0,0,0,,{\fad(100,80)\t(0,140,\fscx115\fscy115)\t(140,240,\fscx100\fscy100)}{\fnDejaVu Sans\b1}∞{\fnArchivo Black\b0} IQ
+Dialogue: 0,0:00:25.90,0:00:26.90,Sub,,0,0,0,,{\fad(100,80)\t(0,140,\fscx115\fscy115)\t(140,240,\fscx100\fscy100)}Ctrl + Delete
+Dialogue: 1,0:00:32.20,0:00:34.90,Pregunta,,0,0,0,,{\fad(100,80)\t(0,140,\fscx115\fscy115)\t(140,240,\fscx100\fscy100)}What's YOUR IQ?

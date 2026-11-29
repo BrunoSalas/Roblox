@@ -1,0 +1,95 @@
+{
+ "titulo": "Max en cada nivel de IQ",
+ "titulo_en": "Max at every IQ level",
+ "episodio": "short",
+ "protagonista": "Max",
+ "regla": "cada nivel de IQ cruza la lava a su manera",
+ "voz": "sin voz",
+ "duracion_total": 35.0,
+ "lineas": [
+  {
+   "id": 1,
+   "t0": 0.0,
+   "t1": 2.5,
+   "texto": "Max en cada nivel de IQ",
+   "texto_en": "Max at every IQ level",
+   "texto_pantalla": {
+    "es": "Max en cada nivel de IQ",
+    "en": "Max at every IQ level"
+   },
+   "efectos": [
+    "whoosh"
+   ]
+  },
+  {
+   "id": 2,
+   "t0": 2.5,
+   "t1": 8.5,
+   "texto": "1 IQ: se tira a la lava",
+   "texto_en": "1 IQ",
+   "texto_pantalla": {
+    "es": "1 IQ",
+    "en": "1 IQ"
+   },
+   "efectos": [
+    "boom",
+    "respawn"
+   ]
+  },
+  {
+   "id": 3,
+   "t0": 8.5,
+   "t1": 15.0,
+   "texto": "100 IQ: parkour",
+   "texto_en": "100 IQ",
+   "texto_pantalla": {
+    "es": "100 IQ",
+    "en": "100 IQ"
+   },
+   "efectos": [
+    "jump"
+   ]
+  },
+  {
+   "id": 4,
+   "t0": 15.0,
+   "t1": 24.0,
+   "texto": "1000 IQ: construye un puente",
+   "texto_en": "1000 IQ",
+   "texto_pantalla": {
+    "es": "1000 IQ",
+    "en": "1000 IQ"
+   },
+   "efectos": [
+    "pop"
+   ]
+  },
+  {
+   "id": 5,
+   "t0": 24.0,
+   "t1": 32.0,
+   "texto": "∞ IQ: borra la lava",
+   "texto_en": "∞ IQ",
+   "texto_pantalla": {
+    "es": "∞ IQ 🤯",
+    "en": "∞ IQ 🤯"
+   },
+   "efectos": [
+    "click",
+    "delete"
+   ]
+  },
+  {
+   "id": 6,
+   "t0": 32.0,
+   "t1": 35.0,
+   "texto": "¿Cuál es TU IQ?",
+   "texto_en": "What's YOUR IQ?",
+   "texto_pantalla": {
+    "es": "¿Cuál es TU IQ? 👇",
+    "en": "What's YOUR IQ? 👇"
+   },
+   "efectos": []
+  }
+ ]
+}

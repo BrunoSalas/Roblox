@@ -1,0 +1,64 @@
+1
+00:00:00,450 --> 00:00:02,022
+Just a little rain!
+
+2
+00:00:04,250 --> 00:00:06,562
+...Ok, not a little rain.
+
+3
+00:00:06,800 --> 00:00:08,812
+Finally, a living room with a pool!
+
+4
+00:00:12,550 --> 00:00:15,272
+Make way, I'm going to the store!
+
+5
+00:00:15,400 --> 00:00:16,600
+HONK!
+
+6
+00:00:17,300 --> 00:00:18,402
+I'm okay!
+
+7
+00:00:18,720 --> 00:00:20,272
+Cannonball!
+
+8
+00:00:21,400 --> 00:00:23,953
+My turn. Perfect dive!
+
+9
+00:00:24,700 --> 00:00:27,800
+RULE: everything floats in water
+
+10
+00:00:26,400 --> 00:00:27,682
+Respawn and try again!
+
+11
+00:00:29,850 --> 00:00:32,400
+Water taxi! Where to?
+
+12
+00:00:32,450 --> 00:00:34,550
+Anywhere, just fast!
+
+13
+00:00:34,600 --> 00:00:35,700
+Wheee!
+
+14
+00:00:40,000 --> 00:00:42,622
+That's 5 Robux... or a cookie!
+
+15
+00:00:43,000 --> 00:00:44,600
+GLUG!
+
+16
+00:00:48,000 --> 00:00:55,200
+What would you use if your neighborhood became a pool: kayak, water taxi, or floating couch?
+

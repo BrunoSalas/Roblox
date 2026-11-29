@@ -1,0 +1,255 @@
+{
+ "titulo": "Max y el Barrio Piscina",
+ "titulo_en": "Max and the Pool Neighborhood",
+ "episodio": 2,
+ "rol_protagonista": "protagonista",
+ "protagonista": "Max",
+ "regla": "En el agua todo flota",
+ "voz": "voces en español con las voces de Windows (Pablo/Helena/Laura) grabadas aparte; subtítulos en inglés",
+ "cierre": "fade out a negro (sin CONTINUARÁ, por pedido del usuario)",
+ "duracion_total": 55.5,
+ "lineas": [
+  {
+   "id": 1,
+   "quien": "Max",
+   "t0": 0.0,
+   "t1": 2.2,
+   "texto": "¡Solo es una lluviecita!",
+   "texto_en": "Just a little rain!",
+   "efectos": [
+    "trueno",
+    "lluvia"
+   ]
+  },
+  {
+   "id": 2,
+   "quien": "-",
+   "t0": 2.2,
+   "t1": 4.4,
+   "texto": "(el agua sube: rodillas, cintura, casco)",
+   "texto_en": "",
+   "efectos": [
+    "agua_sube"
+   ]
+  },
+  {
+   "id": 3,
+   "quien": "Max",
+   "t0": 4.4,
+   "t1": 6.2,
+   "texto": "…Ok, no era una lluviecita.",
+   "texto_en": "...Ok, not a little rain.",
+   "efectos": [
+    "burbujas"
+   ]
+  },
+  {
+   "id": 4,
+   "quien": "Vecino",
+   "t0": 6.2,
+   "t1": 10.0,
+   "texto": "¡Por fin tengo sala con piscina!",
+   "texto_en": "Finally, a living room with a pool!",
+   "efectos": [
+    "risa"
+   ]
+  },
+  {
+   "id": 5,
+   "quien": "-",
+   "t0": 10.0,
+   "t1": 12.0,
+   "texto": "(pasa un pez por la ventana; el vecino lo saluda)",
+   "texto_en": "",
+   "efectos": [
+    "burbujas"
+   ]
+  },
+  {
+   "id": 6,
+   "quien": "Vecina",
+   "t0": 12.0,
+   "t1": 15.4,
+   "texto": "¡Abran paso, que voy al supermercado!",
+   "texto_en": "Make way, I'm going to the store!",
+   "efectos": [
+    "remo"
+   ]
+  },
+  {
+   "id": 7,
+   "quien": "-",
+   "t0": 15.4,
+   "t1": 17.0,
+   "texto": "¡MEEEC!",
+   "texto_en": "HONK!",
+   "texto_pantalla": {
+    "es": "¡MEEEC!",
+    "en": "HONK!"
+   },
+   "efectos": [
+    "bocina",
+    "splash"
+   ]
+  },
+  {
+   "id": 8,
+   "quien": "Max",
+   "t0": 17.0,
+   "t1": 18.8,
+   "texto": "¡Estoy bien!",
+   "texto_en": "I'm okay!",
+   "efectos": [
+    "chorrito"
+   ]
+  },
+  {
+   "id": 9,
+   "quien": "Niño",
+   "t0": 18.8,
+   "t1": 21.6,
+   "texto": "¡Clavado bala de cañón!",
+   "texto_en": "Cannonball!",
+   "efectos": [
+    "splash_grande"
+   ]
+  },
+  {
+   "id": 10,
+   "quien": "Max",
+   "t0": 21.6,
+   "t1": 23.6,
+   "texto": "Mi turno. ¡Clavado perfecto!",
+   "texto_en": "My turn. Perfect dive!",
+   "efectos": [
+    "whoosh"
+   ]
+  },
+  {
+   "id": 11,
+   "quien": "-",
+   "t0": 23.6,
+   "t1": 26.2,
+   "texto": "(Max se desarma; las piezas flotan y se juntan)",
+   "texto_en": "",
+   "texto_pantalla": {
+    "es": "REGLA: en el agua todo flota",
+    "en": "RULE: everything floats in water"
+   },
+   "efectos": [
+    "pop",
+    "splash"
+   ]
+  },
+  {
+   "id": 12,
+   "quien": "Max",
+   "t0": 26.2,
+   "t1": 27.8,
+   "texto": "¡Respawn y otra vez!",
+   "texto_en": "Respawn and try again!",
+   "efectos": [
+    "reaparecer"
+   ]
+  },
+  {
+   "id": 13,
+   "quien": "-",
+   "t0": 27.8,
+   "t1": 29.6,
+   "texto": "(jueces: 10, 10 y un pato de hule)",
+   "texto_en": "",
+   "efectos": [
+    "cuac"
+   ]
+  },
+  {
+   "id": 14,
+   "quien": "Taxista",
+   "t0": 29.6,
+   "t1": 32.0,
+   "texto": "¡Taxi acuático! ¿A dónde lo llevo?",
+   "texto_en": "Water taxi! Where to?",
+   "efectos": [
+    "motor_moto"
+   ]
+  },
+  {
+   "id": 15,
+   "quien": "Max",
+   "t0": 32.0,
+   "t1": 33.6,
+   "texto": "¡A donde sea, pero rápido!",
+   "texto_en": "Anywhere, just fast!",
+   "efectos": []
+  },
+  {
+   "id": 16,
+   "quien": "-",
+   "t0": 33.6,
+   "t1": 39.6,
+   "texto": "(paseo: la dona rebota, el casco vuela y vuelve; pasan el kayak, el sofá y un perrito en una tina)",
+   "texto_en": "",
+   "efectos": [
+    "motor_moto",
+    "boing",
+    "ladrido"
+   ]
+  },
+  {
+   "id": 17,
+   "quien": "Taxista",
+   "t0": 39.6,
+   "t1": 43.0,
+   "texto": "¡Son 5 Robux… o una galleta!",
+   "texto_en": "That's 5 Robux... or a cookie!",
+   "efectos": [
+    "ding"
+   ]
+  },
+  {
+   "id": 18,
+   "quien": "-",
+   "t0": 43.0,
+   "t1": 46.2,
+   "texto": "(sale el sol, el agua baja de golpe: ¡GLUP!)",
+   "texto_en": "",
+   "texto_pantalla": {
+    "es": "¡GLUP!",
+    "en": "GLUG!"
+   },
+   "efectos": [
+    "glup"
+   ]
+  },
+  {
+   "id": 19,
+   "quien": "-",
+   "t0": 46.2,
+   "t1": 48.2,
+   "texto": "(Max se sacude el casco y levanta el pulgar)",
+   "texto_en": "",
+   "efectos": [
+    "ding"
+   ]
+  },
+  {
+   "id": 20,
+   "quien": "Max",
+   "t0": 48.2,
+   "t1": 53.5,
+   "texto": "¿Y ustedes? ¿Qué usarían si su barrio se vuelve piscina: kayak, taxi acuático o sofá flotante?",
+   "texto_en": "What would you use if your neighborhood became a pool: kayak, water taxi, or floating couch?",
+   "efectos": []
+  },
+  {
+   "id": 21,
+   "quien": "-",
+   "t0": 53.5,
+   "t1": 55.5,
+   "texto": "(fade out a negro)",
+   "texto_en": "",
+   "efectos": []
+  }
+ ]
+}

@@ -1,0 +1,2 @@
+Biblioteca de la serie de Max: lugar base, modelos (.rbxm), scripts y audio reutilizables.
+No borrar nada sin revisar.

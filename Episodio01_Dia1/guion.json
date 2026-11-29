@@ -1,0 +1,89 @@
+{
+  "titulo": "Día 1 en Roblox",
+  "titulo_en": "Day 1 in Roblox",
+  "episodio": 1,
+  "rol_studi": "protagonista",
+  "regla": "Saltar, no tocar el rojo y usar checkpoints",
+  "duracion_total": 55,
+  "tomas": [
+    { "id": 1, "escenario": "cielo sobre el baseplate", "personajes": ["Studi"], "duracion": 3.0,
+      "accion": "Studi cae del cielo y aterriza en ragdoll sobre el SpawnLocation",
+      "plano": "bajo", "camara": "mirando hacia arriba; baja siguiendo la caída",
+      "dialogo": { "quien": "Studi", "texto": "¿Dónde... estoy?", "texto_en": "Where... am I?" },
+      "texto_pantalla": [
+        { "desde": 0.0, "hasta": 1.8, "es": "¿Qué pasa si eres el PRIMER jugador de Roblox?", "en": "What if you were the FIRST Roblox player?" },
+        { "desde": 1.8, "hasta": 3.0, "es": "DÍA 1 EN ROBLOX", "en": "DAY 1 IN ROBLOX" } ],
+      "efectos": ["whoosh", "golpe cómico"] },
+
+    { "id": 2, "escenario": "baseplate gris", "personajes": ["Studi"], "duracion": 2.5,
+      "accion": "Se levanta, se sacude el casco y toca el suelo con la mano",
+      "plano": "primer", "camara": "primer plano de la mano sobre los studs",
+      "dialogo": { "quien": "Studi", "texto": "¿Bloques... con bultitos?", "texto_en": "Blocks... with bumps?" },
+      "efectos": [] },
+
+    { "id": 3, "escenario": "baseplate gris", "personajes": ["Studi"], "duracion": 2.5,
+      "accion": "Studi gira mirando alrededor: un mundo gris y vacío",
+      "plano": "general", "camara": "plano general alto, Studi pequeño al centro",
+      "dialogo": { "quien": "Studi", "texto": "Todo está... vacío.", "texto_en": "Everything is... empty." },
+      "efectos": ["música suave de aventura"] },
+
+    { "id": 4, "escenario": "baseplate gris", "personajes": ["Studi"], "duracion": 5.0,
+      "accion": "Salta por accidente altísimo y se asusta en el aire",
+      "plano": "bajo", "camara": "plano bajo siguiéndolo hacia arriba",
+      "dialogo": { "quien": "Studi", "texto": "¡¿POR QUÉ SALTO TANTO?!", "texto_en": "WHY DO I JUMP SO HIGH?!" },
+      "texto_pantalla": [ { "desde": 2.0, "hasta": 5.0, "es": "REGLA 1: el salto", "en": "RULE 1: the jump" } ],
+      "efectos": ["boing"] },
+
+    { "id": 5, "escenario": "baseplate con ladrillo rojo de neón", "personajes": ["Studi"], "duracion": 6.0,
+      "accion": "Ve un ladrillo rojo brillante, se acerca y lo toca con un dedo",
+      "plano": "general", "camara": "plano general que se acerca lento al ladrillo",
+      "dialogo": { "quien": "Studi", "texto": "Rojo y brillante... seguro es amigable.", "texto_en": "Red and shiny... must be friendly." },
+      "efectos": ["tensión cómica (pausa)"] },
+
+    { "id": 6, "escenario": "ladrillo rojo → spawn", "personajes": ["Studi"], "duracion": 3.5,
+      "accion": "¡PUF! Studi se desarma en piezas; negro 0,5 s; reaparece en el spawn",
+      "plano": "primer", "camara": "primer plano; corte a negro; spawn",
+      "dialogo": { "quien": "Studi", "texto": "¡Respawn y otra vez!", "texto_en": "Respawn and try again!" },
+      "texto_pantalla": [ { "desde": 1.0, "hasta": 3.5, "es": "REGLA 2: el rojo NO se toca", "en": "RULE 2: DON'T touch red" } ],
+      "efectos": ["pop", "sonido de reaparecer"] },
+
+    { "id": 7, "escenario": "baseplate con ladrillo rojo de neón", "personajes": ["Studi"], "duracion": 3.0,
+      "accion": "Vuelve y toca el ladrillo con la llave inglesa 'por si acaso'... y se desarma otra vez",
+      "plano": "medio", "camara": "plano medio fijo",
+      "dialogo": { "quien": "Studi", "texto": "Por si acaso... ¡¿La llave tampoco?!", "texto_en": "Just in case... NOT even the wrench?!" },
+      "efectos": ["pop"] },
+
+    { "id": 8, "escenario": "plataformas sobre el vacío", "personajes": ["Studi"], "duracion": 7.0,
+      "accion": "Salta una serie de plataformas; falla la última y cae lentamente al vacío",
+      "plano": "lateral", "camara": "cámara lateral que sigue los saltos",
+      "dialogo": { "quien": "Studi", "texto": "Ok, ok... ¡aaaaah!", "texto_en": "Okay, okay... aaaaah!" },
+      "efectos": ["caída larga y graciosa"] },
+
+    { "id": 9, "escenario": "spawn", "personajes": ["Studi"], "duracion": 5.0,
+      "accion": "Reaparece en el inicio, cansado; ve a lo lejos una bandera verde",
+      "plano": "medio", "camara": "plano medio, luego gira hacia la bandera",
+      "dialogo": { "quien": "Studi", "texto": "¿Y si... guardo mi progreso?", "texto_en": "What if... I save my progress?" },
+      "efectos": ["ding de idea"] },
+
+    { "id": 10, "escenario": "plataformas + checkpoint", "personajes": ["Studi"], "duracion": 7.0,
+      "accion": "Llega a la bandera y la toca (se vuelve verde brillante); cae de nuevo y reaparece en la bandera",
+      "plano": "seguimiento", "camara": "cámara de seguimiento",
+      "dialogo": { "quien": "Studi", "texto": "¡La bandera me cuida!", "texto_en": "The flag's got my back!" },
+      "texto_pantalla": [ { "desde": 3.0, "hasta": 7.0, "es": "REGLA 3: checkpoints", "en": "RULE 3: checkpoints" } ],
+      "efectos": ["fanfarria corta"] },
+
+    { "id": 11, "escenario": "cima del obby + mundo enorme de juegos de colores", "personajes": ["Studi"], "duracion": 6.0,
+      "accion": "Llega a la cima, ve un mundo ENORME lleno de juegos; se sacude el casco y levanta el pulgar a cámara",
+      "plano": "general abierto", "camara": "cámara que sube y abre el plano",
+      "dialogo": { "quien": "Studi", "texto": "Esto recién empieza.", "texto_en": "This is just the beginning." },
+      "texto_pantalla": [ { "desde": 3.0, "hasta": 6.0, "es": "CONTINUARÁ...", "en": "TO BE CONTINUED..." } ],
+      "efectos": ["música épica"] },
+
+    { "id": 12, "escenario": "cielo (igual que la toma 1, para el loop)", "personajes": [], "duracion": 4.5,
+      "accion": "La cámara mira al cielo vacío, igual que al inicio",
+      "plano": "bajo", "camara": "mirando hacia arriba",
+      "dialogo": { "quien": "", "texto": "", "texto_en": "" },
+      "texto_pantalla": [ { "desde": 0.0, "hasta": 4.5, "es": "¿Qué regla descubrirá Studi mañana?", "en": "What rule will Studi discover tomorrow?" } ],
+      "efectos": ["corte"] }
+  ]
+}
