@@ -1,0 +1,72 @@
+{
+ "titulo": "El boton que nunca debes presionar",
+ "titulo_en": "The Button You Should Never Press",
+ "episodio": "short",
+ "protagonista": "Max",
+ "look_max": "detective: fedora cafe con cinta morada, bufanda morada, gabardina cafe, broche stud blanco, botas",
+ "regla": "el boton resetea a todos los jugadores",
+ "voz": "sin voz",
+ "duracion_total": 29.2,
+ "lineas": [
+  {
+   "id": 1,
+   "t0": 0.55,
+   "t1": 2.55,
+   "texto_en": "P1: Nobody has ever survived pressing that button."
+  },
+  {
+   "id": 2,
+   "t0": 2.6,
+   "t1": 3.95,
+   "texto_en": "P2: Then why is it even here?"
+  },
+  {
+   "id": 3,
+   "t0": 4.8,
+   "t1": 5.65,
+   "texto_en": "P1: BRO, DON'T!"
+  },
+  {
+   "id": 4,
+   "t0": 7.0,
+   "t1": 8.75,
+   "texto_en": "MAX: What could possibly go wrong?"
+  },
+  {
+   "id": 5,
+   "t0": 9.4,
+   "t1": 10.0,
+   "texto_en": "*CLICK*"
+  },
+  {
+   "id": 6,
+   "t0": 13.0,
+   "t1": 14.2,
+   "texto_en": "MAX: See? Nothing happened."
+  },
+  {
+   "id": 7,
+   "t0": 19.0,
+   "t1": 20.8,
+   "texto_en": "P2: WAIT... WHY ARE WE FLOATING?!"
+  },
+  {
+   "id": 8,
+   "t0": 24.0,
+   "t1": 25.8,
+   "texto_en": "MAX: Oh... so that's what it does."
+  },
+  {
+   "id": 9,
+   "t0": 27.2,
+   "t1": 28.4,
+   "texto_en": "MAX: Wait... RESET?"
+  },
+  {
+   "id": 10,
+   "t0": 28.8,
+   "t1": 29.2,
+   "texto_en": "*CLICK* (corte a negro)"
+  }
+ ]
+}
