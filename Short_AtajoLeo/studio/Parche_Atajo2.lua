@@ -1,0 +1,26 @@
+local function rep(src, a, b) local i, j = string.find(src, a, 1, true) assert(i, 'no encontrado: ' .. a) return src:sub(1, i - 1) .. b .. src:sub(j + 1) end
+local d = game.ServerScriptService.Director_Atajo local s = d.Source
+s = rep(s, 'local ESC = V(10.55, 1.03, 104)', 'local ESC = V(-27.45, 1.03, 94)')
+s = rep(s, 'ESC:Lerp(V(12.6, 0, 104), k)', 'ESC:Lerp(V(-25.4, 0, 94), k)')
+s = rep(s, 'anda({V(12.6, 0, 104), V(14.5, 0, 101.5)}, t, 4.9, 6.3, 0.08)', 'anda({V(-25.4, 0, 94), V(-23.5, 0, 91.5)}, t, 4.9, 6.3, 0.08)')
+s = rep(s, 'return mira(V(14.5, 0, 101.5), gira(', 'return mira(V(-23.5, 0, 91.5), gira(')
+s = rep(s, 'if t < 31.2 then return anda(RUTA_LC, t, 27.6, 31.2, 0.08) end', 'if t < 30.6 then return anda(RUTA_LC, t, 27.6, 30.6, 0.08) end')
+s = rep(s, 'local d = gira(V(0, 0, 1), V(-0.3, 0, -1), t, 31.2, 0.3)', 'local d = gira(V(0, 0, 1), V(-0.3, 0, -1), t, 30.6, 0.3)')
+s = rep(s, 'ev(27.6, function() anim("Leo", "walk", true, 1.4) end)', 'ev(27.6, function() anim("Leo", "walk", true, 1.7) end)\nev(30.6, function() anim("Leo", "idle") end)')
+s = rep(s, 'MURO.Transparency = 0.3 + 0.7 * suave((t - 16.3) / 0.7)', 'MURO.Transparency = 0.1 + 0.9 * suave((t - 16.3) / 0.7)')
+d.Source = s local pm = game.ReplicatedStorage.ShortAtajo.Planos local q = pm.Source
+q = rep(q, '{n = 1, t0 = 0.0, t1 = 0.9, s = "Leo", d = V(0.35, 0.08, -1)', '{n = 1, t0 = 0.0, t1 = 0.9, s = "Leo", d = V(-0.55, 0.1, -1)')
+q = rep(q, '{n = 3, t0 = 2.0, t1 = 2.8, s = "Max", d = V(-0.45, 0.1, 1)', '{n = 3, t0 = 2.0, t1 = 2.8, s = "Max", d = V(0.3, 0.1, 1)')
+q = rep(q, 'p = V(9, 3, 101), cam = V(24, 5, 114)', 'p = V(-29, 3, 91), cam = V(-14, 5, 104)')
+q = rep(q, 'p = V(12.8, 2.8, 103.4), cam = V(20, 4, 108.5)', 'p = V(-25.2, 2.8, 93.4), cam = V(-18, 4, 98.5)')
+q = rep(q, 'p = R(-3, 1.5, 20), cam = R(-5, 6, -2)', 'p = R(-1, 1.5, 16), cam = R(-9, 4.5, 1)')
+q = rep(q, '{n = 11, t0 = 12.0, t1 = 13.2, s = "Leo", d = V(-0.9, 0.1, -0.5)', '{n = 11, t0 = 12.0, t1 = 13.2, s = "Leo", d = V(0.2, 0.1, -1)')
+q = rep(q, 'p = R(10.4, 2.6, 9.0), cam = R(13.2, 3.4, 4.6)', 'p = R(10.4, 2.4, 9.0), cam = R(7.0, 3.2, 12.5)')
+q = rep(q, '{n = 23, t0 = 25.0, t1 = 26.6, s = "Leo", d = V(0.85, 0.1, 0.5)', '{n = 23, t0 = 25.0, t1 = 26.6, s = "Leo", d = V(0.94, 0.1, -0.34)')
+q = rep(q, 'p = R(13.6, 0.7, 9.4), cam = R(15.4, 1.2, 12.6), fov = 46', 'p = R(13.6, 0.6, 9.2), cam = R(17, 1.5, 9.0), fov = 50')
+q = rep(q, '{n = 26, t0 = 28.0, t1 = 28.6, s = "Leo", d = V(0.85, 0.1, 0.5)', '{n = 26, t0 = 28.0, t1 = 28.6, s = "Leo", d = V(0.1, 0.1, -1)')
+q = rep(q, 'p = R(-10.5, 0.8, 14), cam = R(-7.2, 1.3, 14.4)', 'p = R(-10.5, 2, 14), cam = R(-5.5, 3, 15)')
+q = rep(q, 'p = R(0, 3, 68.4), cam = R(4.0, 3.6, 71.0)', 'p = R(0, 3, 68.4), cam = R(3.2, 3.4, 74.5)')
+pm.Source = q
+local cr = workspace.CamionRojo cr:PivotTo(cr:GetPivot() + Vector3.new(-38, 0, -10))
+print('PARCHE2 OK', #d.Source, #pm.Source)

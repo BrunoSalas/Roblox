@@ -1,0 +1,88 @@
+1
+00:00:00,200 --> 00:00:03,600
+WHEN YOUR FRIEND KNOWS A SHORTCUT
+
+2
+00:00:00,200 --> 00:00:03,850
+LEO: The obby? Nah. I know a shortcut.
+
+3
+00:00:03,900 --> 00:00:08,850
+MAX: This is Leo. He arrived on the red truck yesterday... and already thinks he's an expert.
+
+4
+00:00:08,900 --> 00:00:12,150
+NOOB: The normal path takes five minutes.
+
+5
+00:00:12,200 --> 00:00:14,350
+LEO: Five minutes is for noobs.
+
+6
+00:00:14,400 --> 00:00:16,189
+LEO: Behind the rock!
+
+7
+00:00:14,900 --> 00:00:17,300
+SHORTCUT #1: INVISIBLE WALL
+
+8
+00:00:18,350 --> 00:00:19,650
+MAX: Respawn and try again!
+
+9
+00:00:19,700 --> 00:00:22,450
+LEO: That was the fake one. This bridge is secret.
+
+10
+00:00:22,500 --> 00:00:24,950
+MAX: Leo... that bridge is glowing.
+
+11
+00:00:25,000 --> 00:00:26,940
+LEO: It glows because it's special.
+
+12
+00:00:25,000 --> 00:00:27,200
+SHORTCUT #2: "SECRET" BRIDGE
+
+13
+00:00:28,900 --> 00:00:31,150
+MAX: Respawn... and try again.
+
+14
+00:00:31,200 --> 00:00:34,160
+LEO: Last one. The belt takes you straight to the finish.
+
+15
+00:00:32,200 --> 00:00:34,400
+SHORTCUT #3: THE BELT
+
+16
+00:00:38,000 --> 00:00:41,750
+MAX: Respawn... and... try again...
+
+17
+00:00:41,800 --> 00:00:43,733
+LEO: Technically, you made progress.
+
+18
+00:00:43,750 --> 00:00:45,550
+40 MINUTES LATER...
+
+19
+00:00:47,100 --> 00:00:50,117
+NOOB: Why did you take forty minutes?
+
+20
+00:00:50,900 --> 00:00:53,848
+LEO: It was an experience shortcut.
+
+21
+00:00:54,000 --> 00:00:57,000
+RULE: IN AN OBBY, THE LONG WAY IS THE SHORT WAY
+
+22
+00:00:57,000 --> 00:00:59,667
+Do you have a friend like Leo?
+
