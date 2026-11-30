@@ -1,0 +1,47 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Archivo Black,70,&H00FFFFFF,&H00FFFFFF,&H001E1A1A,&H64000000,0,0,0,0,100,100,0,0,1,7,3,2,90,90,600,1
+Style: Titulo,Archivo Black,92,&H00FFFFFF,&H00FFFFFF,&H001E1A1A,&H64000000,0,0,0,0,100,100,0,0,1,10,4,8,60,60,250,1
+Style: Nivel,Archivo Black,104,&H000AD6FF,&H000AD6FF,&H001E1A1A,&H64000000,0,0,0,0,100,100,0,0,1,11,5,8,60,60,240,1
+Style: Pregunta,Archivo Black,96,&H00F0C94C,&H00F0C94C,&H001E1A1A,&H64000000,0,0,0,0,100,100,0,0,1,10,4,5,70,70,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.10,0:00:02.95,Titulo,,0,0,0,,{\fad(100,80)\t(0,140,\fscx115\fscy115)\t(140,240,\fscx100\fscy100)}TYPES OF PLAYERS\NON A FIRST DATE
+Dialogue: 1,0:00:03.00,0:00:09.95,Nivel,,0,0,0,,{\fad(100,80)\t(0,140,\fscx115\fscy115)\t(140,240,\fscx100\fscy100)}#1 THE\NCHEAPSKATE
+Dialogue: 1,0:00:10.00,0:00:17.95,Nivel,,0,0,0,,{\fad(100,80)\t(0,140,\fscx115\fscy115)\t(140,240,\fscx100\fscy100)}#2 THE\NSHOW-OFF
+Dialogue: 1,0:00:18.00,0:00:26.95,Nivel,,0,0,0,,{\fad(100,80)\t(0,140,\fscx115\fscy115)\t(140,240,\fscx100\fscy100)}#3 THE\NJEALOUS ONE
+Dialogue: 1,0:00:27.00,0:00:36.95,Nivel,,0,0,0,,{\fad(100,80)\t(0,140,\fscx115\fscy115)\t(140,240,\fscx100\fscy100)}#4 THE GAMER
+Dialogue: 1,0:00:37.00,0:00:53.95,Nivel,,0,0,0,,{\fad(100,80)\t(0,140,\fscx115\fscy115)\t(140,240,\fscx100\fscy100)}#5 THE\NREAL ONE
+Dialogue: 1,0:00:55.40,0:01:00.40,Nivel,,0,0,0,,{\fad(100,80)\t(0,140,\fscx115\fscy115)\t(140,240,\fscx100\fscy100)}BONUS:\NTHE REJECTS
+Dialogue: 1,0:01:00.50,0:01:01.95,Pregunta,,0,0,0,,{\fad(100,80)\t(0,140,\fscx115\fscy115)\t(140,240,\fscx100\fscy100)}WHICH ONE\NARE YOU?\N{\fs70}Be honest
+Dialogue: 0,0:00:05.00,0:00:06.40,Sub,,0,0,0,,{\fad(100,80)\t(0,140,\fscx115\fscy115)\t(140,240,\fscx100\fscy100)}Oh, the bill? Let me\Njust che—
+Dialogue: 0,0:00:06.70,0:00:08.31,Sub,,0,0,0,,{\fad(100,80)\t(0,140,\fscx115\fscy115)\t(140,240,\fscx100\fscy100)}His wifi died. Right\Nnow.
+Dialogue: 0,0:00:08.55,0:00:09.60,Sub,,0,0,0,,{\fad(100,80)\t(0,140,\fscx115\fscy115)\t(140,240,\fscx100\fscy100)}Seriously?
+Dialogue: 0,0:00:14.85,0:00:16.08,Sub,,0,0,0,,{\fad(100,80)\t(0,140,\fscx115\fscy115)\t(140,240,\fscx100\fscy100)}Bring me the most\Nexpensive thing!
+Dialogue: 0,0:00:16.10,0:00:16.93,Sub,,0,0,0,,{\fad(100,80)\t(0,140,\fscx115\fscy115)\t(140,240,\fscx100\fscy100)}One Robux.
+Dialogue: 0,0:00:16.95,0:00:18.13,Sub,,0,0,0,,{\fad(100,80)\t(0,140,\fscx115\fscy115)\t(140,240,\fscx100\fscy100)}This is going on my\Nstory.
+Dialogue: 0,0:00:18.95,0:00:20.00,Sub,,0,0,0,,{\fad(100,80)\t(0,140,\fscx115\fscy115)\t(140,240,\fscx100\fscy100)}Thank you!
+Dialogue: 0,0:00:24.30,0:00:24.93,Sub,,0,0,0,,{\fad(100,80)\t(0,140,\fscx115\fscy115)\t(140,240,\fscx100\fscy100)}Aaah!
+Dialogue: 0,0:00:24.95,0:00:26.27,Sub,,0,0,0,,{\fad(100,80)\t(0,140,\fscx115\fscy115)\t(140,240,\fscx100\fscy100)}Why did you wave at her,\Nhuh?!
+Dialogue: 0,0:00:26.45,0:00:27.50,Sub,,0,0,0,,{\fad(100,80)\t(0,140,\fscx115\fscy115)\t(140,240,\fscx100\fscy100)}I just work here!
+Dialogue: 0,0:00:28.60,0:00:30.53,Sub,,0,0,0,,{\fad(100,80)\t(0,140,\fscx115\fscy115)\t(140,240,\fscx100\fscy100)}Hello? Are you even\Nlistening?
+Dialogue: 0,0:00:30.60,0:00:31.75,Sub,,0,0,0,,{\fad(100,80)\t(0,140,\fscx115\fscy115)\t(140,240,\fscx100\fscy100)}Okay. I'm leaving.
+Dialogue: 0,0:00:33.85,0:00:35.09,Sub,,0,0,0,,{\fad(100,80)\t(0,140,\fscx115\fscy115)\t(140,240,\fscx100\fscy100)}GG! Too easy!
+Dialogue: 0,0:00:36.15,0:00:37.20,Sub,,0,0,0,,{\fad(100,80)\t(0,140,\fscx115\fscy115)\t(140,240,\fscx100\fscy100)}Wait. Where did she go?
+Dialogue: 0,0:00:38.85,0:00:39.90,Sub,,0,0,0,,{\fad(100,80)\t(0,140,\fscx115\fscy115)\t(140,240,\fscx100\fscy100)}These are for you.
+Dialogue: 0,0:00:40.00,0:00:41.49,Sub,,0,0,0,,{\fad(100,80)\t(0,140,\fscx115\fscy115)\t(140,240,\fscx100\fscy100)}Aww, they're beautiful!
+Dialogue: 0,0:00:46.10,0:00:47.15,Sub,,0,0,0,,{\fad(100,80)\t(0,140,\fscx115\fscy115)\t(140,240,\fscx100\fscy100)}Thanks for the tip!
+Dialogue: 0,0:00:50.85,0:00:51.73,Sub,,0,0,0,,{\fad(100,80)\t(0,140,\fscx115\fscy115)\t(140,240,\fscx100\fscy100)}Whoa!
+Dialogue: 0,0:00:51.75,0:00:52.80,Sub,,0,0,0,,{\fad(100,80)\t(0,140,\fscx115\fscy115)\t(140,240,\fscx100\fscy100)}Are you okay?
+Dialogue: 0,0:00:52.85,0:00:53.90,Sub,,0,0,0,,{\fad(100,80)\t(0,140,\fscx115\fscy115)\t(140,240,\fscx100\fscy100)}Best date ever.
+Dialogue: 0,0:00:55.45,0:00:57.81,Sub,,0,0,0,,{\fad(100,80)\t(0,140,\fscx115\fscy115)\t(140,240,\fscx100\fscy100)}Bonus. The rejects came\Nback. Together.
+Dialogue: 0,0:00:57.90,0:00:58.93,Sub,,0,0,0,,{\fad(100,80)\t(0,140,\fscx115\fscy115)\t(140,240,\fscx100\fscy100)}Wifi died. For all of\Nthem.
+Dialogue: 0,0:00:58.95,0:01:00.00,Sub,,0,0,0,,{\fad(100,80)\t(0,140,\fscx115\fscy115)\t(140,240,\fscx100\fscy100)}I quit.

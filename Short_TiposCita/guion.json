@@ -1,0 +1,213 @@
+{
+ "titulo": "Tipos de jugadores en una primera cita",
+ "titulo_en": "Types of players on a first date",
+ "episodio": "short",
+ "protagonista": "Max (mesero)",
+ "regla": "formato lista: 5 tipos de cita, cada uno un personaje",
+ "voz": "sin voz",
+ "duracion_total": 58.0,
+ "reparto": {
+  "Max": "mesero",
+  "Mia": "la cita",
+  "Pancho": "el tacaño",
+  "Rico": "el presumido",
+  "Kevin": "el celoso",
+  "Pixel": "el gamer",
+  "Leo": "el de verdad"
+ },
+ "lineas": [
+  {
+   "id": 1,
+   "t0": 0,
+   "t1": 3,
+   "texto": "Tipos de jugadores en una primera cita",
+   "texto_en": "Types of players on a first date",
+   "duracion": 3,
+   "texto_pantalla": {
+    "es": "TIPOS DE JUGADORES EN UNA PRIMERA CITA",
+    "en": "TYPES OF PLAYERS ON A FIRST DATE"
+   },
+   "efectos": [
+    "whoosh"
+   ]
+  },
+  {
+   "id": 2,
+   "t0": 3,
+   "t1": 6,
+   "texto": "El tacaño",
+   "texto_en": "The cheapskate",
+   "duracion": 3,
+   "texto_pantalla": {
+    "es": "EL TACAÑO 💸",
+    "en": "THE CHEAPSKATE 💸"
+   },
+   "efectos": [
+    "pop"
+   ]
+  },
+  {
+   "id": 3,
+   "t0": 6,
+   "t1": 10,
+   "texto": "…se le cayó el internet justo ahora",
+   "texto_en": "…his internet died right now",
+   "duracion": 4,
+   "texto_pantalla": {
+    "es": "…se le cayó el internet justo ahora",
+    "en": "…his wifi died right now"
+   },
+   "efectos": [
+    "glitch"
+   ]
+  },
+  {
+   "id": 4,
+   "t0": 10,
+   "t1": 13,
+   "texto": "El presumido",
+   "texto_en": "The show-off",
+   "duracion": 3,
+   "texto_pantalla": {
+    "es": "EL PRESUMIDO 🚁",
+    "en": "THE SHOW-OFF 🚁"
+   },
+   "efectos": [
+    "heli"
+   ]
+  },
+  {
+   "id": 5,
+   "t0": 13,
+   "t1": 18,
+   "texto": "Pedí lo más caro",
+   "texto_en": "I ordered the most expensive thing",
+   "duracion": 5,
+   "texto_pantalla": {
+    "es": "Pedí lo más caro 😎",
+    "en": "I ordered the most expensive thing 😎"
+   },
+   "efectos": [
+    "ding"
+   ]
+  },
+  {
+   "id": 6,
+   "t0": 18,
+   "t1": 21,
+   "texto": "El celoso",
+   "texto_en": "The jealous one",
+   "duracion": 3,
+   "texto_pantalla": {
+    "es": "EL CELOSO 😤",
+    "en": "THE JEALOUS ONE 😤"
+   },
+   "efectos": [
+    "pop"
+   ]
+  },
+  {
+   "id": 7,
+   "t0": 21,
+   "t1": 27,
+   "texto": "¿Por qué la saludaste, eh?",
+   "texto_en": "Why did you wave at her, huh?",
+   "duracion": 6,
+   "texto_pantalla": {
+    "es": "¿Por qué la saludaste, eh?",
+    "en": "Why did you wave at her, huh?"
+   },
+   "efectos": [
+    "crash"
+   ]
+  },
+  {
+   "id": 8,
+   "t0": 27,
+   "t1": 30,
+   "texto": "El gamer",
+   "texto_en": "The gamer",
+   "duracion": 3,
+   "texto_pantalla": {
+    "es": "EL GAMER 🎮",
+    "en": "THE GAMER 🎮"
+   },
+   "efectos": [
+    "pop"
+   ]
+  },
+  {
+   "id": 9,
+   "t0": 30,
+   "t1": 37,
+   "texto": "¡GG!",
+   "texto_en": "GG!",
+   "duracion": 7,
+   "texto_pantalla": {
+    "es": "¡GG! 🏆",
+    "en": "GG! 🏆"
+   },
+   "efectos": [
+    "win"
+   ]
+  },
+  {
+   "id": 10,
+   "t0": 37,
+   "t1": 40,
+   "texto": "El de verdad",
+   "texto_en": "The real one",
+   "duracion": 3,
+   "texto_pantalla": {
+    "es": "EL DE VERDAD ❤️",
+    "en": "THE REAL ONE ❤️"
+   },
+   "efectos": [
+    "sparkle"
+   ]
+  },
+  {
+   "id": 11,
+   "t0": 40,
+   "t1": 48,
+   "texto": "Conversan, se ríen, propina para Max",
+   "texto_en": "They talk and laugh, Max gets a tip",
+   "duracion": 8,
+   "texto_pantalla": {
+    "es": "",
+    "en": ""
+   },
+   "efectos": [
+    "coin"
+   ]
+  },
+  {
+   "id": 12,
+   "t0": 48,
+   "t1": 54,
+   "texto": "Leo tropieza y se ríen",
+   "texto_en": "Leo trips and they laugh",
+   "duracion": 6,
+   "texto_pantalla": {
+    "es": "",
+    "en": ""
+   },
+   "efectos": [
+    "bonk"
+   ]
+  },
+  {
+   "id": 13,
+   "t0": 54,
+   "t1": 58,
+   "texto": "¿Cuál eres tú? Sé honesto",
+   "texto_en": "Which one are you? Be honest",
+   "duracion": 4,
+   "texto_pantalla": {
+    "es": "¿Cuál eres tú? Sé honesto 😏",
+    "en": "Which one are you? Be honest 😏"
+   },
+   "efectos": []
+  }
+ ]
+}

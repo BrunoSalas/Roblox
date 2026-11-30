@@ -1,0 +1,212 @@
+[
+{
+"id": 1,
+"quien": "NAR",
+"t0": 0.15,
+"dur": 1.7,
+"texto": "Types of players, on a first date!"
+},
+{
+"id": 2,
+"quien": "NAR",
+"t0": 3.0,
+"dur": 1.42,
+"texto": "Number one. The cheapskate."
+},
+{
+"id": 3,
+"quien": "PAN",
+"t0": 5.0,
+"dur": 1.25,
+"texto": "Oh, the bill? Let me just che"
+},
+{
+"id": 4,
+"quien": "NAR",
+"t0": 6.7,
+"dur": 1.46,
+"texto": "His wifi died. Right now."
+},
+{
+"id": 5,
+"quien": "MIA",
+"t0": 8.55,
+"dur": 0.7,
+"texto": "Seriously?"
+},
+{
+"id": 6,
+"quien": "NAR",
+"t0": 10.0,
+"dur": 1.35,
+"texto": "Number two. The show-off."
+},
+{
+"id": 7,
+"quien": "RIC",
+"t0": 14.85,
+"dur": 1.6,
+"texto": "Bring me the most expensive thing!"
+},
+{
+"id": 8,
+"quien": "MAX",
+"t0": 16.1,
+"dur": 0.78,
+"texto": "One Robux."
+},
+{
+"id": 9,
+"quien": "RIC",
+"t0": 16.95,
+"dur": 1.03,
+"texto": "This is going on my story."
+},
+{
+"id": 10,
+"quien": "NAR",
+"t0": 18.0,
+"dur": 1.45,
+"texto": "Number three. The jealous one."
+},
+{
+"id": 11,
+"quien": "MIA",
+"t0": 18.95,
+"dur": 0.49,
+"texto": "Thank you!"
+},
+{
+"id": 12,
+"quien": "MAX",
+"t0": 24.3,
+"dur": 0.43,
+"texto": "Aaah!"
+},
+{
+"id": 13,
+"quien": "KEV",
+"t0": 24.95,
+"dur": 1.17,
+"texto": "Why did you wave at her, huh?!"
+},
+{
+"id": 14,
+"quien": "MAX",
+"t0": 26.45,
+"dur": 0.87,
+"texto": "I just work here!"
+},
+{
+"id": 15,
+"quien": "NAR",
+"t0": 27.0,
+"dur": 1.18,
+"texto": "Number four. The gamer."
+},
+{
+"id": 16,
+"quien": "MIA",
+"t0": 28.6,
+"dur": 1.78,
+"texto": "Hello? Are you even listening?"
+},
+{
+"id": 17,
+"quien": "MIA",
+"t0": 30.6,
+"dur": 1.0,
+"texto": "Okay. I'm leaving."
+},
+{
+"id": 18,
+"quien": "PIX",
+"t0": 33.85,
+"dur": 1.09,
+"texto": "G G! Too easy!"
+},
+{
+"id": 19,
+"quien": "PIX",
+"t0": 36.15,
+"dur": 0.8,
+"texto": "Wait. Where did she go?"
+},
+{
+"id": 20,
+"quien": "NAR",
+"t0": 37.0,
+"dur": 1.32,
+"texto": "Number five. The real one."
+},
+{
+"id": 21,
+"quien": "LEO",
+"t0": 38.85,
+"dur": 0.84,
+"texto": "These are for you."
+},
+{
+"id": 22,
+"quien": "MIA",
+"t0": 40.0,
+"dur": 1.34,
+"texto": "Aww, they're beautiful!"
+},
+{
+"id": 23,
+"quien": "MAX",
+"t0": 46.1,
+"dur": 0.85,
+"texto": "Thanks for the tip!"
+},
+{
+"id": 24,
+"quien": "LEO",
+"t0": 50.85,
+"dur": 0.31,
+"texto": "Whoa!"
+},
+{
+"id": 25,
+"quien": "MIA",
+"t0": 51.75,
+"dur": 0.74,
+"texto": "Are you okay?"
+},
+{
+"id": 26,
+"quien": "LEO",
+"t0": 52.85,
+"dur": 0.86,
+"texto": "Best date ever."
+},
+{
+"id": 27,
+"quien": "NAR",
+"t0": 55.45,
+"dur": 2.21,
+"texto": "Bonus. The rejects came back. Together."
+},
+{
+"id": 28,
+"quien": "NAR",
+"t0": 57.9,
+"dur": 1.03,
+"texto": "Wifi died. For all of them."
+},
+{
+"id": 29,
+"quien": "MAX",
+"t0": 58.95,
+"dur": 0.5,
+"texto": "I quit."
+},
+{
+"id": 30,
+"quien": "NAR",
+"t0": 60.45,
+"dur": 0.77,
+"texto": "Which one are you?"
+}
+]
