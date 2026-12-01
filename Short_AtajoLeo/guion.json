@@ -1,0 +1,213 @@
+{
+ "titulo": "Cuando tu amigo conoce un atajo",
+ "titulo_en": "When Your Friend Knows a Shortcut",
+ "episodio": "short",
+ "protagonista": "Max",
+ "reparto": {
+  "Max": "detective (fedora, bufanda morada, gabardina), cuerpo articulado nuevo",
+  "Leo": "el confiado, llegó en el camión rojo, gafas de sol",
+  "Noob": "el inocente, colores clásicos de noob"
+ },
+ "regla": "en un obby, el camino largo es el corto",
+ "voz": "Piper TTS (es-mls 10246 y 9972 con tono/velocidad distintos por personaje)",
+ "duracion_total": 60.0,
+ "lineas": [
+  {
+   "id": 1,
+   "quien": "Leo",
+   "t0": 0.3,
+   "texto": "¿El obby? Nah. Yo conozco un atajo.",
+   "texto_en": "The obby? Nah. I know a shortcut.",
+   "texto_pantalla": {
+    "en": "WHEN YOUR FRIEND KNOWS A SHORTCUT"
+   },
+   "efectos": [
+    "whoosh"
+   ],
+   "tts": "¿El óbi? | Na. | Yo conozco un atajo."
+  },
+  {
+   "id": 2,
+   "quien": "Max",
+   "t0": 3.0,
+   "texto": "Es Leo. Llegó ayer en el camión rojo, y ya se cree experto en todo.",
+   "texto_en": "This is Leo. He arrived on the red truck yesterday... and already thinks he's an expert.",
+   "efectos": [
+    "bocina"
+   ],
+   "tts": "Es Leo. | Llegó ayer en el camión rojo, | y ya se cree experto en todo."
+  },
+  {
+   "id": 3,
+   "quien": "Noob",
+   "t0": 7.4,
+   "texto": "El camino normal tarda cinco minutos.",
+   "texto_en": "The normal path takes five minutes.",
+   "tts": "El camino normal | tarda cinco minutos."
+  },
+  {
+   "id": 4,
+   "quien": "Leo",
+   "t0": 9.4,
+   "texto": "Cinco minutos es para novatos.",
+   "texto_en": "Five minutes is for noobs."
+  },
+  {
+   "id": 5,
+   "quien": "Leo",
+   "t0": 11.0,
+   "texto": "¡Por detrás de la roca!",
+   "texto_en": "Behind the rock!",
+   "texto_pantalla": {
+    "en": "SHORTCUT #1: INVISIBLE WALL"
+   },
+   "efectos": [
+    "boing",
+    "desarme"
+   ]
+  },
+  {
+   "id": 6,
+   "quien": "Max",
+   "t0": 15.2,
+   "texto": "¡Respawn y otra vez!",
+   "texto_en": "Respawn and try again!",
+   "efectos": [
+    "respawn_alto"
+   ]
+  },
+  {
+   "id": 7,
+   "quien": "Leo",
+   "t0": 17.4,
+   "texto": "Ese era el falso. Este puente es secreto.",
+   "texto_en": "That was the fake one. This bridge is secret."
+  },
+  {
+   "id": 8,
+   "quien": "Max",
+   "t0": 20.4,
+   "texto": "Leo... ese puente brilla.",
+   "texto_en": "Leo... that bridge is glowing.",
+   "tts": "Leo... | ese puente brilla.",
+   "vel": 0.95
+  },
+  {
+   "id": 9,
+   "quien": "Leo",
+   "t0": 22.4,
+   "texto": "Brilla porque es especial.",
+   "texto_en": "It glows because it's special.",
+   "texto_pantalla": {
+    "en": "SHORTCUT #2: \"SECRET\" BRIDGE"
+   },
+   "efectos": [
+    "neon",
+    "silencio",
+    "desarme"
+   ]
+  },
+  {
+   "id": 10,
+   "quien": "Max",
+   "t0": 26.2,
+   "texto": "Respawn... y otra vez.",
+   "texto_en": "Respawn... and try again.",
+   "efectos": [
+    "respawn_medio"
+   ],
+   "tts": "Respáun... | y otra vez.",
+   "vel": 0.92
+  },
+  {
+   "id": 11,
+   "quien": "Leo",
+   "t0": 28.6,
+   "texto": "Última. La cinta te lleva directo a la meta.",
+   "texto_en": "Last one. The belt takes you straight to the finish.",
+   "texto_pantalla": {
+    "en": "SHORTCUT #3: THE BELT"
+   },
+   "efectos": [
+    "motor",
+    "pasos_rapidos",
+    "desarme"
+   ]
+  },
+  {
+   "id": 12,
+   "quien": "Max",
+   "t0": 35.6,
+   "texto": "Respawn... y... otra vez...",
+   "texto_en": "Respawn... and... try again...",
+   "efectos": [
+    "respawn_grave"
+   ],
+   "tts": "Respáun... | y... | otra vez...",
+   "vel": 0.72
+  },
+  {
+   "id": 13,
+   "quien": "Leo",
+   "t0": 38.4,
+   "texto": "Técnicamente avanzaste.",
+   "texto_en": "Technically, you made progress."
+  },
+  {
+   "id": 14,
+   "quien": "Max",
+   "t0": 41.0,
+   "texto": "Cuarenta minutos después...",
+   "texto_en": "Forty minutes later...",
+   "efectos": [
+    "scratch"
+   ],
+   "tts": "Cuarenta minutos después...",
+   "vel": 0.88
+  },
+  {
+   "id": 15,
+   "quien": "Noob",
+   "t0": 47.0,
+   "texto": "¿Por qué tardaron cuarenta minutos?",
+   "texto_en": "Why did you take forty minutes?",
+   "efectos": [
+    "sorbo"
+   ],
+   "tts": "¿Por qué tardaron | cuarenta minutos?"
+  },
+  {
+   "id": 16,
+   "quien": "Leo",
+   "t0": 51.0,
+   "texto": "Era un atajo de experiencia.",
+   "texto_en": "It was an experience shortcut.",
+   "efectos": [
+    "badumtss"
+   ],
+   "tts": "Era un atajo... | de experiencia."
+  },
+  {
+   "id": 17,
+   "quien": null,
+   "t0": 53.6,
+   "texto_pantalla": {
+    "en": "RULE: IN AN OBBY, THE LONG WAY IS THE SHORT WAY"
+   },
+   "efectos": [
+    "fanfarria"
+   ]
+  },
+  {
+   "id": 18,
+   "quien": null,
+   "t0": 57.0,
+   "texto_pantalla": {
+    "en": "Do you have a friend like Leo?"
+   },
+   "efectos": [
+    "fade"
+   ]
+  }
+ ]
+}
