@@ -1,0 +1,893 @@
+<roblox xmlns:xmime="http://www.w3.org/2005/05/xmlmime" version="4"><Item class="Folder" referent="RBX7"><Properties><string name="Name">PaqueteRobux</string></Properties><Item class="Folder" referent="RBX4"><Properties><string name="Name">ShortRobux</string></Properties><Item class="RemoteEvent" referent="RBX1"><Properties><string name="Name">Listo</string></Properties></Item><Item class="RemoteEvent" referent="RBX2"><Properties><string name="Name">Cue</string></Properties></Item><Item class="ModuleScript" referent="RBX3"><Properties><string name="Name">Planos</string><ProtectedString name="Source"><![CDATA[-- Planos del short "Me dejó por uno con Robux" (ModuleScript en ReplicatedStorage/ShortRobux/Planos). Generado por planos_gen.py
+local V = Vector3.new
+local P = {}
+P.total = 60.0
+P.planos = {
+	{n = 1, t0 = 0, t1 = 0.8, s = "Max", d = V(-0.51, 0.25, -0.93), dist = 7.5, ly = -0.8, fov = 58, mov = "whip"},
+	{n = 2, t0 = 0.8, t1 = 1.7, s = "Max", d = V(0.94, 0.30, 0.45), dist = 5.2, ly = -0.8, fov = 45, mov = "in"},
+	{n = 3, t0 = 1.7, t1 = 2.3, s = "RamoMax", d = V(0.82, 0.50, 0.14), dist = 2.6, fov = 45, mov = "snap"},
+	{n = 4, t0 = 2.3, t1 = 3.2, p = V(34.67, 3.60, 35.32), cam = V(24.00, 5.60, 29.98), fov = 55, mov = "out"},
+	{n = 5, t0 = 3.2, t1 = 3.9, p = V(37.12, 3.60, 37.54), cam = V(31.98, 4.40, 33.97), fov = 55, mov = "snap"},
+	{n = 6, t0 = 3.9, t1 = 4.7, p = V(34.15, 4.00, 34.85), cam = V(33.23, 4.40, 27.82), fov = 50, mov = "in"},
+	{n = 7, t0 = 4.7, t1 = 5.4, s = "Max", d = V(-0.16, 0.22, 1.00), dist = 4, ly = -0.4, fov = 42, mov = "snap", dutch = 7, shake = true},
+	{n = 8, t0 = 5.4, t1 = 6, p = V(33.85, 3.20, 34.59), cam = V(28.92, 1.80, 34.97), fov = 55, mov = "in"},
+	{n = 9, t0 = 6, t1 = 6.9, s = "Brad", d = V(-1.14, -0.22, -0.23), dist = 5, ly = 0.2, fov = 50, mov = "in"},
+	{n = 10, t0 = 6.9, t1 = 7.8, s = "Max", d = V(0.94, 0.15, -0.29), dist = 4.4, ly = -0.4, fov = 42, mov = "still"},
+	{n = 11, t0 = 7.8, t1 = 8.3, p = V(32.45, 3.00, 33.31), cam = V(25.70, 4.20, 40.02), fov = 55, mov = "in"},
+	{n = 12, t0 = 8.3, t1 = 9.5, s = "Luna", d = V(-0.37, 0.15, -1.08), dist = 4.4, ly = -0.5, fov = 44, mov = "still"},
+	{n = 13, t0 = 9.5, t1 = 10.4, s = "Max", d = V(-0.27, 0.15, 0.97), dist = 4.2, ly = -0.4, fov = 42, mov = "in"},
+	{n = 14, t0 = 10.4, t1 = 11.2, p = V(22.29, 2.20, 35.58), cam = V(30.09, 4.20, 35.76), fov = 52, mov = "out"},
+	{n = 15, t0 = 11.2, t1 = 12.2, s = "Llaves", d = V(-1.08, 0.30, -0.30), dist = 3.2, fov = 45, mov = "in", shake = true},
+	{n = 16, t0 = 12.2, t1 = 12.8, s = "Brad", d = V(-1.08, 0.15, -0.30), dist = 4.2, ly = -0.4, fov = 42, mov = "in"},
+	{n = 17, t0 = 12.8, t1 = 13.4, s = "RamoMax", d = V(0.03, 0.50, -0.92), dist = 3.6, fov = 48, mov = "still", lock = false},
+	{n = 18, t0 = 13.4, t1 = 14, p = V(32.24, 3.20, 33.39), cam = V(32.27, 6.00, 25.60), fov = 55, mov = "out", dutch = 5},
+	{n = 19, t0 = 14, t1 = 15.2, p = V(10.40, 1.40, 18.03), cam = V(9.44, 15.00, 16.96), fov = 50, mov = "in", rain = true},
+	{n = 20, t0 = 15.2, t1 = 16.1, s = "Max", d = V(-0.89, 0.15, -0.64), dist = 4.6, ly = -0.4, fov = 44, mov = "still", rain = true},
+	{n = 21, t0 = 16.1, t1 = 16.9, s = "Marchitas", d = V(-0.28, 0.60, -0.99), dist = 2.8, fov = 45, mov = "in", rain = true},
+	{n = 22, t0 = 16.9, t1 = 17.5, p = V(8.86, 0.15, 16.15), cam = V(8.13, 1.30, 14.48), fov = 48, mov = "in", rain = true},
+	{n = 23, t0 = 17.5, t1 = 18.5, s = "Max", d = V(-0.37, 0.20, -0.94), dist = 5, ly = -0.4, fov = 45, mov = "snap", rain = true},
+	{n = 24, t0 = 18.5, t1 = 20, s = "Max", d = V(-0.32, 0.15, -0.97), dist = 4.4, ly = -0.3, fov = 42, mov = "in", rain = true},
+	{n = 25, t0 = 20, t1 = 20.9, s = "Max", d = V(-0.94, 0.30, -0.45), dist = 6.4, ly = 0.8, fov = 50, mov = "in"},
+	{n = 26, t0 = 20.9, t1 = 21.6, s = "Masa", d = V(-0.57, -0.15, -0.86), dist = 3, fov = 48, mov = "snap"},
+	{n = 27, t0 = 21.6, t1 = 22.6, p = V(46.00, 3.60, 24.00), cam = V(40.06, 4.80, 22.67), fov = 50, mov = "out"},
+	{n = 28, t0 = 22.6, t1 = 23.5, s = "Max", d = V(-0.87, 0.20, 0.50), dist = 7, ly = -0.6, fov = 50, mov = "in"},
+	{n = 29, t0 = 23.5, t1 = 24.3, s = "Patinete", d = V(-0.88, 0.30, -0.49), dist = 6.5, ly = 1.8, fov = 50, mov = "still"},
+	{n = 30, t0 = 24.3, t1 = 25.4, s = "Max", d = V(0.72, 0.20, -0.78), dist = 4.6, ly = -0.5, fov = 46, mov = "in"},
+	{n = 31, t0 = 25.4, t1 = 26.3, s = "Max", d = V(-0.57, 0.20, -0.86), dist = 5, ly = -0.4, fov = 45, mov = "in"},
+	{n = 32, t0 = 26.3, t1 = 27.1, s = "Sofi", d = V(-1.01, 0.25, -0.37), dist = 5, ly = -0.4, fov = 45, mov = "snap"},
+	{n = 33, t0 = 27.1, t1 = 28, s = "Cafe", d = V(-0.98, 0.65, -0.41), dist = 2.4, fov = 45, mov = "in"},
+	{n = 34, t0 = 28, t1 = 28.8, s = "Max", d = V(-0.91, 0.15, -0.49), dist = 3.8, ly = -0.3, fov = 42, mov = "still"},
+	{n = 35, t0 = 28.8, t1 = 29.4, s = "Sofi", d = V(-0.94, 0.02, -0.45), dist = 4.4, ly = -0.2, fov = 42, mov = "in"},
+	{n = 36, t0 = 29.4, t1 = 30, s = "Pila", d = V(-0.57, 0.55, -0.86), dist = 3.6, ly = 0.4, fov = 45, mov = "in"},
+	{n = 37, t0 = 30, t1 = 30.8, s = "AutoMax", d = V(-0.94, 0.06, -0.45), dist = 7, ly = 1, fov = 50, mov = "snap"},
+	{n = 38, t0 = 30.8, t1 = 31.8, p = V(31.20, 2.00, 26.79), cam = V(19.75, 5.50, 27.21), fov = 55, mov = "still"},
+	{n = 39, t0 = 31.8, t1 = 32.6, s = "MaxTraje", d = V(-0.34, 0.35, -1.12), dist = 5.2, ly = -0.4, fov = 45, mov = "in"},
+	{n = 40, t0 = 32.6, t1 = 33.4, s = "MaxTraje", d = V(0.94, -0.28, 0.45), dist = 4.6, ly = 0.3, fov = 52, mov = "in"},
+	{n = 41, t0 = 33.4, t1 = 34.2, s = "Luna", d = V(1.12, 0.15, -0.34), dist = 4.2, ly = -0.4, fov = 44, mov = "snap"},
+	{n = 42, t0 = 34.2, t1 = 35, p = V(34.83, 3.00, 31.42), cam = V(33.15, 5.00, 37.45), fov = 55, mov = "in"},
+	{n = 43, t0 = 35, t1 = 36.2, s = "Luna", d = V(-0.60, 0.18, 0.81), dist = 3.6, ly = -0.4, fov = 44, mov = "still"},
+	{n = 44, t0 = 36.2, t1 = 37.4, s = "Luna", d = V(-0.75, 0.15, 0.67), dist = 3, ly = -0.3, fov = 42, mov = "in"},
+	{n = 45, t0 = 37.4, t1 = 38.4, s = "MaxTraje", d = V(0.56, 0.20, -0.84), dist = 4, ly = -0.4, fov = 44, mov = "still"},
+	{n = 46, t0 = 38.4, t1 = 39.4, p = V(35.30, 3.60, 29.42), cam = V(33.94, 4.80, 36.28), fov = 50, mov = "in"},
+	{n = 47, t0 = 39.4, t1 = 40.4, s = "Sofi", d = V(-1.01, 0.15, -0.37), dist = 6, ly = -0.4, fov = 45, mov = "still"},
+	{n = 48, t0 = 40.4, t1 = 41.2, s = "MaxTraje", d = V(0.88, 0.20, 0.52), dist = 5.5, ly = -0.5, fov = 50, mov = "whip"},
+	{n = 49, t0 = 41.2, t1 = 42, s = "Luna", d = V(1.00, 0.15, -0.44), dist = 3.2, ly = -0.4, fov = 44, mov = "snap", dutch = 6},
+	{n = 50, t0 = 42, t1 = 42.8, p = V(40.43, 3.50, 24.35), cam = V(34.04, 4.60, 22.61), fov = 50, mov = "in"},
+	{n = 51, t0 = 42.8, t1 = 43.6, s = "Sofi", d = V(-0.51, 0.30, -0.93), dist = 4.8, ly = -0.4, fov = 42, mov = "snap"},
+	{n = 52, t0 = 43.6, t1 = 44.6, p = V(41.72, 3.60, 24.85), cam = V(44.35, 4.40, 16.44), fov = 48, mov = "in"},
+	{n = 53, t0 = 44.6, t1 = 45.8, s = "MaxTraje", d = V(0.44, 0.25, 1.00), dist = 4.6, ly = -0.4, fov = 45, mov = "still"},
+	{n = 54, t0 = 45.8, t1 = 46.8, s = "Sofi", d = V(-2.13, 0.10, 0.50), dist = 3, ly = -0.3, fov = 42, mov = "in"},
+	{n = 55, t0 = 46.8, t1 = 47.6, s = "RamoNuevo", d = V(0.49, 0.45, -0.91), dist = 2.8, fov = 45, mov = "snap"},
+	{n = 56, t0 = 47.6, t1 = 48.5, s = "Luna", d = V(0.30, 0.12, -1.08), dist = 4, ly = -0.3, fov = 42, mov = "snap", dutch = 7},
+	{n = 57, t0 = 48.5, t1 = 50, p = V(41.87, 3.30, 24.84), cam = V(37.83, 6.00, 17.68), fov = 50, mov = "out"},
+	{n = 58, t0 = 50, t1 = 50.9, s = "Brad", d = V(-1.04, 0.35, -0.34), dist = 4.2, ly = -0.4, fov = 45, mov = "in"},
+	{n = 59, t0 = 50.9, t1 = 51.8, s = "Lambo", d = V(-0.51, 0.30, -0.93), dist = 13, ly = 1.2, fov = 50, mov = "still", shake = true},
+	{n = 60, t0 = 51.8, t1 = 52.8, s = "Brad", d = V(-0.64, 0.10, -0.78), dist = 3.4, ly = -0.3, fov = 42, mov = "snap", dutch = 6, shake = true},
+	{n = 61, t0 = 52.8, t1 = 53.8, p = V(25.92, 1.00, 38.87), cam = V(26.14, 2.40, 43.11), fov = 52, mov = "in"},
+	{n = 62, t0 = 53.8, t1 = 55, p = V(23.00, 2.40, 35.55), cam = V(23.62, 7.00, 26.67), fov = 55, mov = "out"},
+	{n = 63, t0 = 55, t1 = 60, p = V(32.68, 3.00, 30.82), cam = V(28.55, 12.00, 18.99), fov = 60, mov = "still", sky = true},
+}
+return P
+]]></ProtectedString></Properties></Item></Item><Item class="LocalScript" referent="RBX5"><Properties><string name="Name">Camara_Robux</string><ProtectedString name="Source"><![CDATA[-- Cámara del short "Me dejó por uno con Robux" (LocalScript en StarterPlayerScripts/Camara_Robux).
+-- Vertical por giro de 90°. Lluvia local en los planos con rain = true. Verde antes de T0, negro al final (marcas para la edición).
+local Players = game:GetService("Players")
+local RunService = game:GetService("RunService")
+local StarterGui = game:GetService("StarterGui")
+local UIS = game:GetService("UserInputService")
+local RS = game:GetService("ReplicatedStorage")
+local plr = Players.LocalPlayer
+local cam = workspace.CurrentCamera
+cam.CameraType = Enum.CameraType.Scriptable
+cam.CFrame = CFrame.lookAt(Vector3.new(20, 10, 20), Vector3.new(35, 3, 35)) * CFrame.Angles(0, 0, math.rad(90))
+pcall(function() StarterGui:SetCoreGuiEnabled(Enum.CoreGuiType.All, false) end)
+UIS.MouseIconEnabled = false
+if plr.Character then plr.Character:Destroy() end
+plr.CharacterAdded:Connect(function(c) task.wait() c:Destroy() end)
+local gui = Instance.new("ScreenGui") gui.IgnoreGuiInset = true gui.ResetOnSpawn = false gui.DisplayOrder = 100 gui.Parent = plr:WaitForChild("PlayerGui")
+local tapa = Instance.new("Frame") tapa.Size = UDim2.fromScale(1, 1) tapa.BorderSizePixel = 0 tapa.BackgroundColor3 = Color3.fromRGB(0, 255, 0) tapa.Parent = gui
+
+-- lluvia
+local lluvia = Instance.new("Part") lluvia.Name = "LluviaCam" lluvia.Anchored = true lluvia.CanCollide = false lluvia.CanQuery = false lluvia.Transparency = 1
+lluvia.Size = Vector3.new(60, 1, 60) lluvia.Parent = workspace
+local pe = Instance.new("ParticleEmitter")
+pe.Texture = "rbxasset://textures/particles/sparkles_main.dds"
+pe.Color = ColorSequence.new(Color3.fromRGB(210, 225, 255)) pe.LightEmission = 0.3
+pe.Size = NumberSequence.new(0.2) pe.Squash = NumberSequence.new(3.5)
+pe.Transparency = NumberSequence.new(0.35)
+pe.Speed = NumberRange.new(80, 95) pe.EmissionDirection = Enum.NormalId.Bottom pe.SpreadAngle = Vector2.new(4, 4)
+pe.Lifetime = NumberRange.new(0.5, 0.6) pe.Rate = 2400 pe.Orientation = Enum.ParticleOrientation.VelocityParallel
+pe.Enabled = false pe.Parent = lluvia
+
+local carpeta = RS:WaitForChild("ShortRobux")
+local Planos = require(carpeta:WaitForChild("Planos"))
+local S = Planos.planos
+local actores = workspace:WaitForChild("Actores")
+local props = workspace:WaitForChild("PropsRobux")
+local set = workspace:WaitForChild("SetRobux")
+repeat task.wait(0.1) until #actores:GetChildren() >= 5 and props:FindFirstChild("Pila")
+task.wait(0.5)
+carpeta.Listo:FireServer()
+local T0
+repeat T0 = workspace:GetAttribute("T0Robux") task.wait() until T0
+
+local function punto(sp)
+	if sp.s then
+		local a = actores:FindFirstChild(sp.s)
+		if a then local h = a:FindFirstChild("Head") if h then return h.Position end end
+		local pr = props:FindFirstChild(sp.s, true) or set:FindFirstChild(sp.s) or actores:FindFirstChild(sp.s, true)
+		if pr then if pr:IsA("Model") then return pr:GetPivot().Position end return pr.Position end
+	end
+	return sp.p or Vector3.zero
+end
+local ultimo = {}
+RunService:BindToRenderStep("CamRobux", Enum.RenderPriority.Camera.Value + 1, function()
+	local t = workspace:GetAttribute("Congelar") or (workspace:GetServerTimeNow() - T0)
+	if t < 0 then tapa.Visible = true tapa.BackgroundColor3 = Color3.fromRGB(0, 255, 0)
+	elseif t >= Planos.total then tapa.Visible = true tapa.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+	else tapa.Visible = false end
+	local tt = math.clamp(t, 0, Planos.total - 0.001)
+	local sp = S[1]
+	for _, x in ipairs(S) do if tt >= x.t0 then sp = x end end
+	local lt = tt - sp.t0
+	local du = sp.t1 - sp.t0
+	local u = math.clamp(lt / du, 0, 1)
+	local e = u * u * (3 - 2 * u)
+	local base = punto(sp)
+	if base.X ~= base.X or base.Y < -100 then base = ultimo[sp.n] or base end
+	if sp.lock and ultimo[sp.n] then base = ultimo[sp.n] end
+	ultimo[sp.n] = base
+	local objetivo = base + Vector3.new(0, sp.ly or 0, 0)
+	local k = 1
+	if sp.mov == "in" then k = 1 - 0.12 * e
+	elseif sp.mov == "out" then k = 1 + 0.14 * e
+	elseif sp.mov == "snap" then
+		if lt < 0.3 then k = 1.4 - 0.4 * (lt / 0.3) else k = 1 - 0.05 * (lt - 0.3) / math.max(du - 0.3, 0.1) end
+	end
+	local pos
+	if sp.cam then pos = objetivo + (sp.cam - objetivo) * k else pos = objetivo + sp.d.Unit * sp.dist * k end
+	if sp.sky then local ee = math.clamp(lt / 3.2, 0, 1) ee = ee * ee * (3 - 2 * ee) pos = pos + Vector3.new(0, 18 * ee, 0) objetivo = objetivo:Lerp(objetivo + Vector3.new(0, 160, 0) + (objetivo - pos) * Vector3.new(1, 0, 1) * 4, ee) end
+	local roll = 90 + (sp.dutch or 0)
+	if sp.mov == "whip" then roll = roll - 180 * (1 - u) ^ 3 end
+	local cf = CFrame.lookAt(pos, objetivo)
+	if sp.shake and lt > 0.05 then
+		local a = math.max(0, 0.6 - lt)
+		cf = cf * CFrame.new(math.sin(t * 70) * a * 0.4, math.sin(t * 53) * a * 0.4, 0)
+	end
+	cam.FieldOfView = sp.fov or 50
+	cam.CFrame = cf * CFrame.Angles(0, 0, math.rad(roll))
+	pe.Enabled = sp.rain == true
+	lluvia.CFrame = CFrame.new(pos + cf.LookVector * 14 + Vector3.new(0, 30, 0))
+end)
+]]></ProtectedString></Properties></Item><Item class="Script" referent="RBX6"><Properties><string name="Name">Director_Robux</string><ProtectedString name="Source"><![CDATA[-- Director del short "Me dejó por uno con Robux" (Script en ServerScriptService/Director_Robux)
+-- Casa2 = casa de Luna (marco local L(a, b): a = hacia la calle, b = costado). Banca de la plaza = lluvia.
+-- Kiosco "Pizza & Café" de Sofi junto a la Casa2 (workspace.SetRobux). Reparto: Max, Luna (Mia), Brad (Rico dorado), Sofi (Panadera).
+local RS = game:GetService("ReplicatedStorage")
+local SS = game:GetService("ServerStorage")
+local Players = game:GetService("Players")
+local RunService = game:GetService("RunService")
+local Lighting = game:GetService("Lighting")
+local carpeta = RS:WaitForChild("ShortRobux")
+local Planos = require(carpeta:WaitForChild("Planos"))
+local Listo, Cue = carpeta:WaitForChild("Listo"), carpeta:WaitForChild("Cue")
+Players.CharacterAutoLoads = false
+local V, C3 = Vector3.new, Color3.fromRGB
+local T0 = math.huge
+local function ahora() local c = workspace:GetAttribute("Congelar") if c then return c end if T0 == math.huge then return -10 end return workspace:GetServerTimeNow() - T0 end
+local rng = Random.new(7)
+local SET = workspace:WaitForChild("SetRobux")
+
+-- ===== marco de la Casa2 =====
+local n2 = V(-0.74, 0, -0.67).Unit
+local p2 = V(0.67, 0, -0.74).Unit
+local E2 = V(36.3, 0, 36.8) + n2 * 1.7
+local function L(a, b, y) return E2 + n2 * a + p2 * b + V(0, y or 0, 0) end
+local UP = V(0, 1, 0)
+local PARK = V(0, -300, 0)
+-- banca de la plaza
+local BS = V(10.5, 2.0, 18.2)                 -- encima del asiento
+local FB = V(-0.5, 0, -0.87).Unit            -- hacia dónde mira quien se sienta
+local SB = V(-FB.Z, 0, FB.X)                 -- costado de la banca
+local BMAX = BS + SB * (-1.0) + FB * 0.15    -- Max sentado (y = asiento)
+local BPIE = V(BMAX.X, 0, BMAX.Z) + FB * 1.35 -- Max de pie frente a la banca
+-- Casa8 (reparto de pizza)
+local puerta8 = workspace.Pueblo.Casa8.Puerta
+local n8 = (puerta8.CFrame.LookVector * V(1, 0, 1)).Unit
+local s8 = V(-n8.Z, 0, n8.X)
+local E8 = V(puerta8.Position.X, 0, puerta8.Position.Z) + n8 * 1.1
+local PAT1 = E8 + n8 * 6.5                    -- patinete se detiene
+local PAT0 = PAT1 + s8 * 18                   -- patinete arranca
+local MPUERTA = E8 + n8 * 1.6                 -- Max toca la puerta
+-- marcas Casa2
+local M1 = L(5.5, 0)                          -- Max con el ramo
+local MIN = L(10.0, 1.2)                      -- Max entra caminando
+local LU0, LUP, LU1 = L(-4.4, 0.5), L(-0.6, 0.5), L(1.6, 1.6)  -- Luna sale de la casa
+local BR0, BRP, BR1 = L(-6.2, -0.5), L(-0.6, -0.5), L(1.6, -1.6) -- Brad sale de la casa (detrás de Luna)
+local KSOFI = L(0.75, 12.5, 0.22)                 -- Sofi detrás del mostrador
+local KMAX = L(0.75, 15.6, 0.22)                  -- Max detrás del mostrador (lado del horno)
+local KCLI = L(3.55, 12.5)                    -- frente al mostrador (cliente)
+local AUTO1 = L(8.8, 2.0)                     -- auto de Max estacionado
+local AUTO0 = L(8.8, 30.0)
+local MBAJA = L(5.0, 3.0)                     -- Max después de bajar del auto
+local MPASO = L(5.25, 8.3)                    -- Max pasa junto a Luna
+local LBRAD = L(4.4, -3.0)                    -- Luna junto a Brad (acto 3)
+local LVIA = L(2.4, 0.6)
+local LFIN = L(3.0, 6.6)                      -- Luna frente a Max
+local BRLAMBO = L(6.6, -4.85)                 -- Brad limpiando el Lambo
+local LAMBO = L(9.5, -8.5)
+
+-- ===== preparación =====
+for _, nm in ipairs({"Actores", "PropsRobux"}) do local x = workspace:FindFirstChild(nm) if x then x:Destroy() end end
+local A = Instance.new("Folder") A.Name = "Actores" A.Parent = workspace
+local Pf = Instance.new("Folder") Pf.Name = "PropsRobux" Pf.Parent = workspace
+local ANIM6 = {idle = 180435571, cheer = 129423030, point = 128853357, wave = 128777973, laugh = 129423131, dance = 182435998, jump = 125750702, fall = 180436148, walk = 180426354, sit = 178130996}
+local ANIM15 = {idle = 507766388, walk = 507777826, cheer = 507770677, point = 507770453, wave = 507770239, laugh = 507770818, dance = 507771019, jump = 507765000, fall = 507767968, sit = 2506281703}
+local act = {}
+local function caraRoblox(m)
+	local h = m:FindFirstChild("Head") if not h then return end
+	for _, d in ipairs(h:GetChildren()) do if d:IsA("SurfaceGui") then d:Destroy() end end
+	for _, d in ipairs(m:GetDescendants()) do if d:IsA("BasePart") and string.find(string.lower(d.Name), "cara") then d:Destroy() end end
+	local hay = false
+	for _, d in ipairs(h:GetChildren()) do
+		if d:IsA("Decal") then d.Transparency = 0 if d.Texture == "" then d.Texture = "rbxasset://textures/face.png" end hay = true end
+	end
+	if not hay then
+		local dc = Instance.new("Decal") dc.Name = "face" dc.Face = Enum.NormalId.Front dc.Texture = "rbxasset://textures/face.png" dc.Parent = h
+	end
+end
+local function preparar(nombre, desde, ajuste)
+	local m = SS.Reparto[desde or nombre]:Clone()
+	m.Name = nombre
+	caraRoblox(m)
+	local pelo, cab = m:FindFirstChild("Pelo"), m:FindFirstChild("Head")
+	if pelo and cab and nombre:find("Max") then -- el flequillo no tapa los ojos
+		pelo.Size = V(pelo.Size.X, 0.2, pelo.Size.Z) pelo.CFrame = cab.CFrame * CFrame.new(0, 0.4, 0.14)
+	end
+	if ajuste then ajuste(m) end
+	local hum = m:FindFirstChildOfClass("Humanoid")
+	hum.DisplayDistanceType = Enum.HumanoidDisplayDistanceType.None
+	hum.RequiresNeck = false
+	hum:SetStateEnabled(Enum.HumanoidStateType.Dead, false)
+	local hrp = m.HumanoidRootPart
+	for _, p in ipairs(m:GetDescendants()) do if p:IsA("BasePart") then p.Anchored = (p == hrp) p.CanCollide = false p.CanQuery = false end end
+	local cf, size = m:GetBoundingBox()
+	local alt = hrp.Position.Y - (cf.Position.Y - size.Y / 2)
+	m.Parent = A
+	local animator = hum:FindFirstChildOfClass("Animator") or Instance.new("Animator", hum)
+	local tracks = {}
+	local ids = m:FindFirstChild("UpperTorso") and ANIM15 or ANIM6
+	for k, id in pairs(ids) do
+		local a = Instance.new("Animation") a.AnimationId = "rbxassetid://" .. id
+		local ok, tr = pcall(function() return animator:LoadAnimation(a) end)
+		if ok and tr then tracks[k] = tr end
+	end
+	local o = {m = m, hrp = hrp, alt = alt, tracks = tracks, r15 = (ids == ANIM15)}
+	act[nombre] = o
+	return o
+end
+local function anim(nm, nombre, loop)
+	local o = act[nm] if not o then return end
+	if o.actual then o.actual:Stop(0.15) o.actual = nil end
+	local tr = nombre and o.tracks[nombre]
+	if tr then tr.Looped = (loop ~= false) tr.Priority = Enum.AnimationPriority.Action tr:Play(0.15) o.actual = tr end
+end
+
+-- ===== utilidades =====
+local function suave(k) k = math.clamp(k, 0, 1) return k * k * (3 - 2 * k) end
+local function plano(v) v = v * V(1, 0, 1) if v.Magnitude < 0.01 then return n2 end return v.Unit end
+local function fijo(pos, mira) return CFrame.lookAt(pos, pos + plano(mira or n2)) end
+local function camina(a, b, t0, t1, t, mira)
+	local k = math.clamp((t - t0) / (t1 - t0), 0, 1)
+	local p = a:Lerp(b, k)
+	return CFrame.lookAt(p, p + plano(mira or (b - a)))
+end
+local function ruta(pts, t0, t1, t, mira) -- camina por varios puntos a velocidad pareja
+	local tot = 0 for i = 1, #pts - 1 do tot = tot + (pts[i + 1] - pts[i]).Magnitude end
+	local d = math.clamp((t - t0) / (t1 - t0), 0, 1) * tot
+	for i = 1, #pts - 1 do
+		local s = (pts[i + 1] - pts[i]).Magnitude
+		if d <= s or i == #pts - 1 then local p = pts[i]:Lerp(pts[i + 1], math.clamp(d / s, 0, 1)) return CFrame.lookAt(p, p + plano(mira or (pts[i + 1] - pts[i]))) end
+		d = d - s
+	end
+end
+local function arco(p0, p1, h, t0, dur, t, mira)
+	local k = math.clamp((t - t0) / dur, 0, 1)
+	local p = p0:Lerp(p1, k) + V(0, 4 * h * k * (1 - k), 0)
+	return CFrame.lookAt(p, p + plano(mira or (p1 - p0)))
+end
+-- sentado: la cadera queda sobre "asiento" (posición de la superficie del asiento)
+local SIT6, SIT15 = 1.05, 1.7
+local function sentado(nm, asiento, mira)
+	local o = act[nm]
+	local h = (o.r15 and SIT15 or SIT6) - o.alt
+	return CFrame.lookAt(asiento + V(0, h, 0), asiento + V(0, h, 0) + plano(mira))
+end
+local function parte(par, nm, s, cf, c, mat, shape)
+	local x = Instance.new("Part") x.Name = nm x.Size = s x.CFrame = cf x.Anchored = true x.CanCollide = false x.CanQuery = false x.CanTouch = false x.Color = c
+	x.Material = mat or Enum.Material.SmoothPlastic x.TopSurface = Enum.SurfaceType.Smooth x.BottomSurface = Enum.SurfaceType.Smooth
+	if shape then x.Shape = shape end
+	x.Parent = par return x
+end
+local CYL, BALL = Enum.PartType.Cylinder, Enum.PartType.Ball
+local function vert(p) return CFrame.new(p) * CFrame.Angles(0, 0, math.pi / 2) end
+local function nueva(nm, s, c, mat, shape)
+	local x = Instance.new("Part") x.Name = nm x.Size = s x.Color = c x.Material = mat or Enum.Material.SmoothPlastic
+	x.CanCollide = false x.CanQuery = false x.CanTouch = false
+	x.TopSurface = Enum.SurfaceType.Smooth x.BottomSurface = Enum.SurfaceType.Smooth if shape then x.Shape = shape end return x
+end
+local function soldar(bp, x, cf, par)
+	x.Anchored = false x.Massless = true x.CanCollide = false x.CanQuery = false
+	x.CFrame = cf x.Parent = par or bp.Parent
+	local w = Instance.new("WeldConstraint") w.Name = "Union" w.Part0 = bp w.Part1 = x w.Parent = x
+	return x
+end
+local function hand(nm, lado) local o = act[nm] if o.r15 then return lado .. "Hand" end return lado .. " Arm" end
+local visibles = {}
+local function ver(x, ...) local g = {} for _, d in ipairs(x:GetDescendants()) do if d:IsA("SurfaceGui") or d:IsA("PointLight") then table.insert(g, d) end end table.insert(visibles, {p = x, r = {...}, tr = x.Transparency, g = g}) return x end
+local function verTodo(lista, ...) for _, x in ipairs(lista) do ver(x, ...) end end
+-- burbujas de emoji (texto girado 90° porque la cámara va girada)
+local burbujas = {}
+local function burbuja(adornee, texto, t0, t1, alto)
+	local b = Instance.new("BillboardGui") b.Adornee = adornee b.AlwaysOnTop = true b.LightInfluence = 0
+	local r = math.max(1, utf8.len(texto) * 0.42)
+	b.Size = UDim2.fromScale(2.2, 2.2 * r) b.StudsOffsetWorldSpace = V(0, alto or 2.4, 0) b.Enabled = false
+	local l = Instance.new("TextLabel") l.AnchorPoint = Vector2.new(0.5, 0.5) l.Position = UDim2.fromScale(0.5, 0.5)
+	l.Size = UDim2.fromScale(r, 1 / r) l.Rotation = 90 l.BackgroundTransparency = 1 l.Text = texto l.TextScaled = true
+	l.Font = Enum.Font.FredokaOne l.TextColor3 = C3(255, 255, 255) l.TextStrokeTransparency = 0 l.TextStrokeColor3 = C3(20, 20, 20) l.Parent = b
+	b.Parent = Pf
+	table.insert(burbujas, {g = b, t0 = t0, t1 = t1})
+end
+
+-- ===== reparto =====
+local DORADO = C3(232, 186, 60)
+preparar("Max")
+preparar("MaxTraje", "Max", function(m)
+	for _, x in ipairs(m:GetChildren()) do
+		if x:IsA("BasePart") then
+			if x.Name == "Torso" or x.Name == "Left Arm" or x.Name == "Right Arm" or x.Name == "Faldon" then x.Color = C3(38, 38, 46) x.Material = Enum.Material.Fabric end
+			if x.Name == "Solapa" then x.Color = C3(18, 18, 22) end
+			if x.Name == "Boton" or x.Name == "Hebilla" then x.Color = DORADO x.Material = Enum.Material.Metal end
+			if x.Name == "Cinturon" then x.Color = C3(15, 15, 18) end
+			if x.Name == "Left Leg" or x.Name == "Right Leg" then x.Color = C3(30, 30, 36) end
+		end
+	end
+	local t = m.Torso
+	local camisa = nueva("Camisa", V(0.5, 0.9, 0.05), C3(250, 250, 250))
+	soldar(t, camisa, t.CFrame * CFrame.new(0, 0.45, -0.52), m)
+	local corbata = nueva("Corbata", V(0.22, 0.8, 0.06), C3(150, 40, 60))
+	soldar(t, corbata, t.CFrame * CFrame.new(0, 0.4, -0.55), m)
+	local reloj = nueva("Reloj", V(1.04, 0.25, 1.04), DORADO, Enum.Material.Metal)
+	soldar(m["Left Arm"], reloj, m["Left Arm"].CFrame * CFrame.new(0, -0.7, 0), m)
+end)
+preparar("Luna", "Mia")
+preparar("Sofi", "Panadera", function(m)
+	local t = m:FindFirstChild("UpperTorso")
+	local tag = nueva("Gafete", V(0.7, 0.32, 0.05), C3(250, 250, 250))
+	soldar(t, tag, t.CFrame * CFrame.new(0.42, 0.35, -t.Size.Z / 2 - 0.03), m)
+	local sg = Instance.new("SurfaceGui") sg.Face = Enum.NormalId.Front sg.CanvasSize = Vector2.new(200, 90) sg.Parent = tag
+	local l = Instance.new("TextLabel") l.Size = UDim2.fromScale(1, 1) l.BackgroundTransparency = 1 l.Text = "SOFI" l.Font = Enum.Font.FredokaOne l.TextScaled = true l.TextColor3 = C3(205, 45, 45) l.Parent = sg
+end)
+preparar("Brad", "Rico", function(m)
+	for _, x in ipairs(m:GetChildren()) do
+		if x:IsA("Shirt") or x:IsA("Pants") or x:IsA("ShirtGraphic") then x:Destroy() end
+	end
+	local piel = m.Head.Color
+	for _, x in ipairs(m:GetChildren()) do
+		if x:IsA("BasePart") and x.Name ~= "Head" and x.Name ~= "HumanoidRootPart" then
+			if x.Name:find("Hand") then x.Color = piel else x.Color = DORADO x.Material = Enum.Material.Foil end
+		end
+		if x:IsA("Accessory") then
+			local h = x:FindFirstChild("Handle")
+			if h and (x.Name:lower():find("hat") or x.Name:lower():find("cap") or x.Name:lower():find("visor")) then
+				h.Color = DORADO h.Material = Enum.Material.Foil
+				if h:IsA("MeshPart") then pcall(function() h.TextureID = "" end) end
+				local sm = h:FindFirstChildOfClass("SpecialMesh") if sm then sm.TextureId = "" sm.VertexColor = V(1, 0.8, 0.3) end
+			end
+		end
+	end
+	local ut, hd = m.UpperTorso, m.Head
+	-- cadenas de oro
+	for k = 0, 13 do
+		local ang = k / 14 * math.pi * 2
+		local r = 0.62
+		local p = ut.CFrame * CFrame.new(math.cos(ang) * r * 1.25, ut.Size.Y / 2 - 0.05 - math.max(0, math.sin(-ang)) * 0.55, math.sin(ang) * r * 0.85)
+		soldar(ut, nueva("Cadena", V(0.2, 0.2, 0.2), C3(255, 215, 80), Enum.Material.Neon, BALL), p, m)
+	end
+	local dij = nueva("Dije", V(0.45, 0.45, 0.12), C3(255, 215, 80), Enum.Material.Neon)
+	soldar(ut, dij, ut.CFrame * CFrame.new(0, ut.Size.Y / 2 - 0.62, -ut.Size.Z / 2 - 0.12), m)
+	local sg = Instance.new("SurfaceGui") sg.Face = Enum.NormalId.Front sg.CanvasSize = Vector2.new(100, 100) sg.Parent = dij
+	local l = Instance.new("TextLabel") l.Size = UDim2.fromScale(1, 1) l.BackgroundTransparency = 1 l.Text = "$" l.Font = Enum.Font.FredokaOne l.TextScaled = true l.TextColor3 = C3(120, 80, 10) l.Parent = sg
+	-- lentes oscuros
+	local z = -hd.Size.Z / 2 - 0.04
+	soldar(hd, nueva("Lente", V(0.42, 0.26, 0.06), C3(15, 15, 18), Enum.Material.Glass), hd.CFrame * CFrame.new(-0.24, 0.12, z), m)
+	soldar(hd, nueva("Lente", V(0.42, 0.26, 0.06), C3(15, 15, 18), Enum.Material.Glass), hd.CFrame * CFrame.new(0.24, 0.12, z), m)
+	soldar(hd, nueva("Puente", V(0.95, 0.07, 0.06), DORADO, Enum.Material.Metal), hd.CFrame * CFrame.new(0, 0.2, z), m)
+	-- reloj y anillos
+	local lh = m.LeftLowerArm
+	soldar(lh, nueva("Reloj", V(lh.Size.X + 0.12, 0.25, lh.Size.Z + 0.12), C3(255, 215, 80), Enum.Material.Neon), lh.CFrame * CFrame.new(0, -lh.Size.Y / 2 + 0.15, 0), m)
+	local rh = m.RightHand
+	soldar(rh, nueva("Anillo", V(0.18, 0.18, 0.18), C3(120, 220, 255), Enum.Material.Neon, BALL), rh.CFrame * CFrame.new(0, -0.1, -rh.Size.Z / 2 - 0.05), m)
+end)
+
+-- ===== utilería =====
+local function ramo(nm, nombre, marchito)
+	local h = act[nm].m[hand(nm, "Right")]
+	local bcf = h.CFrame * CFrame.new(0, -h.Size.Y / 2 + 0.05, -0.5) * CFrame.Angles(math.rad(-70), 0, 0)
+	local base = soldar(h, nueva(nombre, V(0.3, 1.1, 0.3), marchito and C3(110, 100, 60) or C3(70, 150, 70), Enum.Material.Grass), bcf, Pf)
+	local partes = {base}
+	local function pg(x, cf) x.Anchored = false x.Massless = true x.CanCollide = false x.CFrame = cf x.Parent = Pf
+		local w = Instance.new("WeldConstraint") w.Part0 = base w.Part1 = x w.Parent = x table.insert(partes, x) end
+	pg(nueva("Papel", V(0.8, 0.62, 0.8), C3(255, 235, 245), nil, BALL), bcf * CFrame.new(0, 0.45, 0))
+	local cols = marchito and {C3(120, 80, 70), C3(110, 90, 80), C3(130, 110, 70), C3(100, 75, 70), C3(115, 85, 75)}
+		or {C3(255, 60, 90), C3(255, 120, 170), C3(255, 210, 60), C3(220, 60, 120), C3(255, 90, 60)}
+	for i = 1, 5 do
+		local ang = i / 5 * math.pi * 2
+		local caida = marchito and CFrame.new(0, -0.25, 0) or CFrame.new()
+		pg(nueva("Flor", V(0.36, 0.36, 0.36), cols[i], nil, BALL), bcf * CFrame.new(math.cos(ang) * 0.24, 0.76, math.sin(ang) * 0.24) * caida)
+	end
+	pg(nueva("Flor", V(0.38, 0.38, 0.38), marchito and C3(105, 70, 65) or C3(255, 40, 70), nil, BALL), bcf * CFrame.new(0, 0.88, 0))
+	return base, partes
+end
+local function soltar(base, par, parte2, off) -- cambia el ramo de mano (o lo deja caer si parte2 es nil)
+	for _, w in ipairs(base:GetChildren()) do if w:IsA("WeldConstraint") then w:Destroy() end end
+	if parte2 then
+		base.CFrame = parte2.CFrame * off
+		local w = Instance.new("WeldConstraint") w.Part0 = parte2 w.Part1 = base w.Parent = base
+	else
+		base.CanCollide = true base.Massless = false
+		base.AssemblyLinearVelocity = V(rng:NextNumber(-1, 1), 2, rng:NextNumber(-1, 1)) + n2 * -1.5
+		base.AssemblyAngularVelocity = V(rng:NextNumber(-6, 6), 0, rng:NextNumber(-6, 6))
+	end
+end
+-- ramo del acto 1 (cae al suelo en 12.8)
+local ramo1, ramo1p = ramo("Max", "RamoMax")
+verTodo(ramo1p, 0, 14.0)
+-- ramo marchito sobre la banca
+local mar = parte(Pf, "Marchitas", V(0.3, 1.1, 0.3), CFrame.new(BS + SB * 1.4 + V(0, 0.18, 0)) * CFrame.Angles(0, 0.4, math.rad(84)), C3(110, 100, 60), Enum.Material.Grass)
+local marP = {mar}
+local mcf = mar.CFrame
+table.insert(marP, parte(Pf, "PapelM", V(0.8, 0.62, 0.8), mcf * CFrame.new(0, 0.45, 0), C3(225, 210, 205), nil, BALL))
+for i = 1, 5 do
+	local ang = i / 5 * math.pi * 2
+	table.insert(marP, parte(Pf, "FlorM", V(0.34, 0.34, 0.34), mcf * CFrame.new(math.cos(ang) * 0.24, 0.72, math.sin(ang) * 0.24), C3(115 + i * 4, 85, 70), nil, BALL))
+end
+for i = 1, 4 do table.insert(marP, parte(Pf, "Petalo", V(0.3, 0.05, 0.22), CFrame.new(BS + SB * (1.0 + i * 0.25) + FB * (0.6 + i * 0.15) - V(0, 1.95, 0)) * CFrame.Angles(0, i, 0), C3(140, 90, 80))) end
+verTodo(marP, 13.9, 20.05)
+-- charcos junto a la banca
+for i = 1, 4 do
+	local c = parte(Pf, "Charco", V(0.05, 1.6 + i * 0.4, 1.3 + i * 0.3), vert(V(BS.X, 0.06, BS.Z) + FB * (2.2 + i * 0.6) + SB * (i * 1.1 - 2.4)), C3(70, 90, 120), Enum.Material.Glass, CYL)
+	c.Transparency = 0.25 ver(c, 13.9, 20.05)
+end
+-- llaves del Lambo (Brad)
+local bh = act.Brad.m.LeftHand
+local llaves = soldar(bh, nueva("Llaves", V(0.22, 0.6, 0.12), C3(255, 215, 80), Enum.Material.Neon), bh.CFrame * CFrame.new(0, -bh.Size.Y / 2 - 0.35, -0.1), Pf)
+local llaveroP = {llaves}
+local fob = nueva("Fob", V(0.35, 0.5, 0.18), C3(25, 25, 25), Enum.Material.SmoothPlastic)
+fob.Anchored = false fob.Massless = true fob.CFrame = llaves.CFrame * CFrame.new(0, -0.45, 0) fob.Parent = Pf
+local wf = Instance.new("WeldConstraint") wf.Part0 = llaves wf.Part1 = fob wf.Parent = fob table.insert(llaveroP, fob)
+verTodo(llaveroP, 10.6, 14.0, 50.0, 52.4)
+-- masa de pizza (acto montaje)
+local masa = parte(Pf, "Masa", V(0.12, 2.2, 2.2), vert(KMAX + V(0, 6, 0)), C3(245, 225, 180), Enum.Material.SmoothPlastic, CYL)
+ver(masa, 20.0, 22.6)
+local salsa = parte(Pf, "Salsa", V(0.13, 1.7, 1.7), vert(KMAX + V(0, 6, 0)), C3(200, 50, 40), Enum.Material.SmoothPlastic, CYL)
+ver(salsa, 20.0, 22.6)
+-- caja de reparto en la espalda de Max y caja en la mano
+local mt = act.Max.m.Torso
+local mochila = soldar(mt, nueva("Mochila", V(1.9, 1.9, 1.3), C3(210, 45, 45)), mt.CFrame * CFrame.new(0, 0.3, 1.2), Pf)
+local sgm = Instance.new("SurfaceGui") sgm.Face = Enum.NormalId.Back sgm.CanvasSize = Vector2.new(200, 200) sgm.Parent = mochila
+local lm = Instance.new("TextLabel") lm.Size = UDim2.fromScale(1, 1) lm.BackgroundTransparency = 1 lm.Text = "🍕\nPIZZA" lm.Font = Enum.Font.FredokaOne lm.TextScaled = true lm.TextColor3 = C3(255, 255, 255) lm.Parent = sgm
+ver(mochila, 22.6, 25.4)
+local cajaM = soldar(act.Max.m["Right Arm"], nueva("CajaMano", V(1.7, 0.3, 1.7), C3(225, 190, 140), Enum.Material.Cardboard), act.Max.m["Right Arm"].CFrame * CFrame.new(-0.5, -1.15, -0.6), Pf)
+ver(cajaM, 24.3, 25.4)
+-- café que Sofi le pasa a Max
+local KF = SET.Kiosco
+local TOPK = 3.32
+local function enMostrador(b) return L(2.1, b, TOPK) end
+local cafe = parte(Pf, "Cafe", V(0.55, 0.42, 0.42), vert(enMostrador(13.3) + V(0, 0.27, 0)), C3(250, 250, 250), Enum.Material.SmoothPlastic, CYL)
+local cafeTapa = parte(Pf, "CafeTapa", V(0.08, 0.44, 0.44), vert(enMostrador(13.3) + V(0, 0.56, 0)), C3(120, 70, 40), Enum.Material.SmoothPlastic, CYL)
+ver(cafe, 25.4, 30.0) ver(cafeTapa, 25.4, 30.0)
+-- pila de Robux en el mostrador
+local pila = {}
+for i = 1, 14 do
+	local c = parte(Pf, (i == 1) and "Pila" or "Moneda", V(0.16, 0.62, 0.62), vert(L(2.75, 13.55 + ((i - 1) % 2) * 0.7, TOPK + 0.1 + math.floor((i - 1) / 2) * 0.17)), C3(255, 200, 50), Enum.Material.Metal, CYL)
+	table.insert(pila, c)
+end
+-- humo del Lambo
+local escapes = {}
+for _, x in ipairs(SET.Lambo:GetChildren()) do if x.Name == "Escape" then
+	local pe = Instance.new("ParticleEmitter") pe.Color = ColorSequence.new(C3(60, 60, 64)) pe.Size = NumberSequence.new(0.6, 2.6)
+	pe.Transparency = NumberSequence.new(0.2, 1) pe.Speed = NumberRange.new(2, 4) pe.SpreadAngle = Vector2.new(25, 25) pe.Lifetime = NumberRange.new(1.0, 1.8)
+	pe.EmissionDirection = Enum.NormalId.Right pe.Rate = 0 pe.Parent = x table.insert(escapes, pe)
+end end
+-- la puerta de la Casa2
+local puerta2 = workspace.Pueblo.Casa2.Puerta
+local P2CF = puerta2.CFrame
+local BISAGRA = P2CF * CFrame.new(-puerta2.Size.X / 2, 0, 0)
+parte(Pf, "InteriorOscuro", V(puerta2.Size.X - 0.2, puerta2.Size.Y - 0.2, 0.06), P2CF * CFrame.new(0, 0, 0.16), C3(20, 16, 14))
+-- el barril frente a la Casa2 estorba el paso de Max: se mueve junto a la pared
+local barril = workspace.Pueblo.Decorado:FindFirstChild("Barril")
+for _, x in ipairs(workspace.Pueblo.Decorado:GetChildren()) do
+	if x.Name == "Barril" then local p = x:IsA("Model") and x:GetPivot().Position or x.Position if (p - V(35, p.Y, 30)).Magnitude < 3 then barril = x end end
+end
+if barril then
+	local y = barril:IsA("Model") and barril:GetPivot().Y or barril.Position.Y
+	local dest = L(-1.3, 7.6) + V(0, y, 0)
+	if barril:IsA("Model") then barril:PivotTo(CFrame.new(dest)) else barril.CFrame = CFrame.new(dest) end
+end
+-- autos y patinete
+local lambo, amax, pat = SET.Lambo, SET.AutoMax, SET.Patinete
+local LAMBOCF = CFrame.lookAt(LAMBO, LAMBO + n2)
+local AMAXCF = CFrame.lookAt(AUTO1, AUTO1 - p2)
+local function asientoAuto(cf) return (cf * CFrame.new(-0.95, 2.12, 0.75)).Position end
+
+-- ===== lluvia: luz gris solo en la escena de la banca =====
+local CC = Lighting:FindFirstChildOfClass("ColorCorrectionEffect")
+local ATM = Lighting:FindFirstChildOfClass("Atmosphere")
+local luzOrig = {B = Lighting.Brightness, E = Lighting.ExposureCompensation}
+if CC then luzOrig.Sat, luzOrig.Tint, luzOrig.Br = CC.Saturation, CC.TintColor, CC.Brightness end
+if ATM then luzOrig.Haze, luzOrig.Den, luzOrig.Col = ATM.Haze, ATM.Density, ATM.Color end
+local function lluvia(on)
+	if on then
+		Lighting.Brightness = 1.4 Lighting.ExposureCompensation = -0.25
+		if CC then CC.Saturation = -0.35 CC.TintColor = C3(190, 205, 235) CC.Brightness = -0.04 end
+		if ATM then ATM.Haze = 2.4 ATM.Density = 0.42 ATM.Color = C3(170, 180, 195) end
+	else
+		Lighting.Brightness = luzOrig.B Lighting.ExposureCompensation = luzOrig.E
+		if CC then CC.Saturation = luzOrig.Sat CC.TintColor = luzOrig.Tint CC.Brightness = luzOrig.Br end
+		if ATM then ATM.Haze = luzOrig.Haze ATM.Density = luzOrig.Den ATM.Color = luzOrig.Col end
+	end
+end
+
+-- ===== burbujas =====
+burbuja(act.Max.m.Head, "💐", 0.9, 3.1)
+burbuja(act.Max.m.Head, "😳", 4.6, 5.6)
+burbuja(act.Max.m.Head, "💔", 9.6, 14.0)
+burbuja(act.Brad.m.Head, "😎", 11.0, 13.6)
+burbuja(act.Max.m.Head, "👍", 18.4, 20.0)
+burbuja(act.Sofi.m.Head, "😉", 28.8, 30.0)
+burbuja(act.MaxTraje.m.Head, "😎", 32.8, 33.8)
+burbuja(act.Luna.m.Head, "😍", 33.6, 37.4)
+burbuja(act.Sofi.m.Head, "😳", 42.8, 44.4)
+burbuja(act.Sofi.m.Head, "❤️", 46.8, 50.0)
+burbuja(act.Luna.m.Head, "😱", 47.6, 50.0)
+burbuja(act.Brad.m.Head, "😰", 51.8, 55.0)
+
+-- ===== props por cuadro =====
+local function props(t)
+	for _, e in ipairs(visibles) do
+		local on = false
+		for i = 1, #e.r, 2 do if t >= e.r[i] and t < e.r[i + 1] then on = true end end
+		if e.p.Parent then e.p.Transparency = on and e.tr or 1 for _, g in ipairs(e.g) do g.Enabled = on end end
+	end
+	for _, b in ipairs(burbujas) do b.g.Enabled = t >= b.t0 and t < b.t1 end
+	-- puerta de la casa de Luna
+	local ang = 0
+	if t >= 3.25 and t < 14 then ang = -1.65 * suave((t - 3.25) / 0.6) end
+	puerta2.CFrame = BISAGRA * CFrame.Angles(0, ang, 0) * CFrame.new(puerta2.Size.X / 2, 0, 0)
+	-- masa girando sobre la cabeza de Max
+	if t >= 20 and t < 22.6 then
+		local h = 6.2 + math.abs(math.sin((t - 20) * 3.4)) * 1.8
+		local cf = CFrame.new(KMAX + V(0, h, 0)) * CFrame.Angles(0, t * 9, 0) * CFrame.Angles(0, 0, math.pi / 2)
+		masa.CFrame = cf salsa.CFrame = cf * CFrame.new(0.02, 0, 0)
+	end
+	-- café se desliza de Sofi a Max
+	local kc = suave((t - 26.2) / 0.6)
+	local pc = enMostrador(13.3 + 2.0 * kc)
+	cafe.CFrame = vert(pc + V(0, 0.27, 0)) cafeTapa.CFrame = vert(pc + V(0, 0.56, 0))
+	-- pila de Robux crece
+	local nmon = (t < 25.4) and 0 or math.clamp(math.floor((t - 25.4) * 2.2) + 2, 0, #pila)
+	if t >= 29.4 and t < 30 then nmon = #pila end
+	for i, c in ipairs(pila) do c.Transparency = (i <= nmon) and 0 or 1 end
+	-- patinete
+	if t >= 22.6 and t < 25.4 then
+		local k = 1 - (1 - math.clamp((t - 22.6) / 1.5, 0, 1)) ^ 2
+		local p = PAT0:Lerp(PAT1, k)
+		pat:PivotTo(CFrame.lookAt(p, p - s8))
+	else pat:PivotTo(CFrame.new(PARK)) end
+	-- auto de Max llega
+	if t < 29.9 then amax:PivotTo(CFrame.new(PARK))
+	elseif t < 32.2 then
+		local k = 1 - (1 - math.clamp((t - 29.9) / 2.3, 0, 1)) ^ 2.2
+		local p = AUTO0:Lerp(AUTO1, k)
+		local cab = (t > 31.6 and t < 32.2) and CFrame.Angles(math.rad(-1.5) * math.sin((t - 31.6) * 10), 0, 0) or CFrame.new()
+		amax:PivotTo(CFrame.lookAt(p, p - p2) * cab)
+	else amax:PivotTo(AMAXCF) end
+	-- Lambo: visible en actos 1 y 3; tiembla al no prender
+	if (t >= 14 and t < 29.9) then lambo:PivotTo(CFrame.new(PARK))
+	else
+		local cf = LAMBOCF
+		if t >= 50.9 and t < 54.6 then
+			local a = (t < 52.2) and 1 or 0.55
+			cf = cf * CFrame.new(math.sin(t * 61) * 0.06 * a, math.abs(math.sin(t * 37)) * 0.1 * a, 0) * CFrame.Angles(math.sin(t * 47) * 0.015 * a, 0, math.sin(t * 53) * 0.02 * a)
+		end
+		lambo:PivotTo(cf)
+	end
+	local humo = (t >= 51.0 and t < 54.8)
+	for _, pe in ipairs(escapes) do pe.Rate = humo and ((math.floor(t * 3) % 2 == 0) and 30 or 6) or 0 end
+	-- llaves se balancean
+end
+
+-- ===== funciones de posición =====
+local F = {}
+F.Max = function(t)
+	if t < 1.0 then return camina(MIN, M1, 0, 1.0, t, -n2) end
+	if t < 14 then
+		local cf = fijo(M1, -n2)
+		if t >= 12.6 and t < 14 then cf = cf * CFrame.new(0, -0.05, 0) end
+		return cf
+	end
+	if t < 17.2 then return sentado("Max", BMAX, FB) end
+	if t < 17.45 then return camina(V(BMAX.X, 0, BMAX.Z), BPIE, 17.2, 17.45, t, FB) end
+	if t < 20 then return fijo(BPIE, FB) end
+	if t < 22.6 then return fijo(KMAX, n2) end
+	if t < 24.2 then
+		local k = 1 - (1 - math.clamp((t - 22.6) / 1.5, 0, 1)) ^ 2
+		local p = PAT0:Lerp(PAT1, k)
+		return CFrame.lookAt(p + V(0, 0.58, 0), p + V(0, 0.58, 0) - s8)
+	end
+	if t < 24.3 then return fijo(MPUERTA, -n8) end
+	if t < 25.4 then return fijo(MPUERTA, -n8) end
+	if t < 30 then return fijo(KMAX, n2) end
+	return CFrame.new(PARK)
+end
+F.MaxTraje = function(t)
+	if t < 29.9 then return CFrame.new(PARK) end
+	if t < 32.6 then
+		local k = 1 - (1 - math.clamp((t - 29.9) / 2.3, 0, 1)) ^ 2.2
+		local p = AUTO0:Lerp(AUTO1, k)
+		local cf = CFrame.lookAt(p, p - p2)
+		return sentado("MaxTraje", asientoAuto(cf), -p2)
+	end
+	if t < 33.2 then
+		local s = asientoAuto(AMAXCF)
+		return arco(V(s.X, 1.2, s.Z), MBAJA, 1.2, 32.6, 0.6, t, p2)
+	end
+	if t < 40.4 then
+		if t < 34.4 then return fijo(MBAJA, p2) end
+		local cf = fijo(MBAJA, p2 + n2 * 0.25)
+		return cf
+	end
+	if t < 42.8 then return ruta({MBAJA, MPASO, KCLI}, 40.4, 42.8, t) end
+	return fijo(KCLI, -n2)
+end
+F.Luna = function(t)
+	if t < 3.35 then return CFrame.new(PARK) end
+	if t < 4.7 then return ruta({LU0, LUP, LU1}, 3.35, 4.7, t) end
+	if t < 14 then
+		local cf = fijo(LU1, n2)
+		if t >= 8.2 and t < 11.8 then cf = fijo(LU1, n2 - p2 * 0.25) end
+		return cf
+	end
+	if t < 29.9 then return CFrame.new(PARK) end
+	if t < 31.4 then return fijo(LBRAD, -p2 + n2 * 0.3) end
+	if t < 33.6 then return fijo(LBRAD, p2 + n2 * 0.4) end
+	if t < 35.4 then return ruta({LBRAD, LVIA, LFIN}, 33.6, 35.4, t) end
+	if t < 40.4 then return fijo(LFIN, MBAJA - LFIN) end
+	if t < 55 then return fijo(LFIN, p2 + n2 * 0.15) end
+	return CFrame.new(PARK)
+end
+F.Brad = function(t)
+	if t < 3.35 then return CFrame.new(PARK) end
+	if t < 5.0 then return ruta({BR0, BRP, BR1}, 3.35, 5.0, t) end
+	if t < 14 then
+		if t >= 10.6 and t < 13.8 then return fijo(BR1, n2 + p2 * 0.2) end
+		return fijo(BR1, n2)
+	end
+	if t < 29.9 then return CFrame.new(PARK) end
+	if t < 31.4 then return fijo(BRLAMBO, -p2) end
+	if t < 49.6 then
+		if t < 40.4 then return fijo(BRLAMBO, p2 + n2 * 0.3) end
+		return fijo(BRLAMBO, -p2)
+	end
+	return sentado("Brad", asientoAuto(lambo:GetPivot()), n2)
+end
+F.Sofi = function(t)
+	if t < 20 or t >= 55 then return CFrame.new(PARK) end
+	if t >= 42.8 then return fijo(KSOFI, n2 + p2 * 0.05) end
+	return fijo(KSOFI, n2)
+end
+for nm, f in pairs(F) do act[nm].f = f end
+
+-- ===== eventos =====
+local eventos = {}
+local function ev(t, fn) table.insert(eventos, {t = t, fn = fn}) end
+local function a(t, nm, cual, loop) ev(t, function() anim(nm, cual, loop) end) end
+for _, nm in ipairs({"Max", "MaxTraje", "Luna", "Brad", "Sofi"}) do a(0, nm, "idle") end
+-- acto 1
+a(0, "Max", "walk") a(1.0, "Max", "idle") a(4.4, "Max", "point", false) a(5.2, "Max", "idle")
+a(3.35, "Luna", "walk") a(4.7, "Luna", "idle") a(3.35, "Brad", "walk") a(5.0, "Brad", "idle")
+a(5.7, "Brad", "point", false) a(6.6, "Brad", "idle") a(8.3, "Luna", "wave", false) a(9.4, "Luna", "idle")
+a(10.6, "Brad", "wave") a(12.3, "Brad", "laugh") a(13.8, "Brad", "idle")
+ev(12.8, function() soltar(ramo1) end)
+ev(13.9, function() lluvia(true) end)
+-- banca
+a(13.9, "Max", "sit") a(17.2, "Max", "idle") a(17.45, "Max", "wave", false) a(18.3, "Max", "point", false) a(19.4, "Max", "idle")
+ev(20.0, function() lluvia(false) end)
+-- montaje
+a(20.0, "Max", "cheer") a(20.0, "Sofi", "idle") a(22.6, "Max", "idle") a(24.4, "Max", "point") a(25.4, "Max", "idle")
+a(26.2, "Sofi", "point", false) a(27.0, "Sofi", "idle") a(28.6, "Max", "wave", false) a(29.4, "Max", "idle") 
+-- acto 3
+a(29.9, "MaxTraje", "sit") a(32.6, "MaxTraje", "jump", false) a(33.2, "MaxTraje", "idle")
+a(29.9, "Brad", "wave") a(31.4, "Brad", "idle") a(29.9, "Luna", "idle")
+a(33.6, "Luna", "walk") a(35.4, "Luna", "idle") a(35.9, "Luna", "wave", false) a(37.0, "Luna", "idle")
+a(40.4, "MaxTraje", "walk") a(42.8, "MaxTraje", "idle") a(43.4, "MaxTraje", "point", false) a(44.3, "MaxTraje", "idle")
+a(42.8, "Sofi", "idle") a(47.0, "Sofi", "cheer", false) a(48.2, "Sofi", "laugh") a(48.2, "MaxTraje", "laugh")
+a(47.6, "Luna", "point", false) a(48.6, "Luna", "idle")
+a(40.4, "Brad", "wave")
+a(49.6, "Brad", "sit")
+ev(32.7, function() -- Max saca un ramo nuevo del auto
+	local r, rp = ramo("MaxTraje", "RamoNuevo")
+	act.ramo2, act.ramo2p = r, rp
+end)
+ev(46.8, function()
+	local r = act.ramo2 if not r then return end
+	local sh = act.Sofi.m.RightHand
+	soltar(r, nil, sh, CFrame.new(0, -sh.Size.Y / 2, -0.5) * CFrame.Angles(math.rad(-70), 0, 0))
+end)
+ev(55.0, function() if act.ramo2p then for _, x in ipairs(act.ramo2p) do x.Transparency = 1 end end end)
+table.sort(eventos, function(x, y) return x.t < y.t end)
+
+-- ===== reloj =====
+local siguiente, nplano = 1, 0
+local hecho = false
+RunService.Heartbeat:Connect(function()
+	local t = ahora()
+	while siguiente <= #eventos and t >= eventos[siguiente].t do
+		local e = eventos[siguiente] siguiente = siguiente + 1
+		local ok, err = pcall(e.fn) if not ok then warn("Evento " .. e.t .. ": " .. tostring(err)) end
+	end
+	local ok, err = pcall(props, math.max(t, 0))
+	if not ok then warn("props: " .. tostring(err)) end
+	for nm, o in pairs(act) do
+		if type(o) == "table" and o.f and o.hrp and o.hrp.Parent and o.hrp.Anchored then
+			local ok2, cf = pcall(o.f, math.max(t, 0))
+			if ok2 then o.hrp.CFrame = cf + V(0, o.alt, 0) else warn(nm .. ": " .. tostring(cf)) o.f = nil end
+		end
+	end
+	if t >= 0 then
+		local P = Planos.planos
+		while nplano < #P and t >= P[nplano + 1].t0 do
+			nplano = nplano + 1
+			Cue:FireAllClients(nplano)
+			print(string.format("SHOT %d %.2f %.2f", nplano, P[nplano].t0, P[nplano].t1))
+		end
+		if t >= Planos.total and not hecho then hecho = true print("DONE") end
+	end
+end)
+
+Listo.OnServerEvent:Connect(function()
+	if T0 == math.huge then
+		T0 = workspace:GetServerTimeNow() + 1.0
+		workspace:SetAttribute("T0Robux", T0)
+		print("READY T0 fijado")
+	end
+end)
+print("DIRECTOR listo")
+]]></ProtectedString></Properties></Item><Item class="ModuleScript" referent="RBX8"><Properties><string name="Name">Constructor</string><ProtectedString name="Source"><![CDATA[-- Constructor del short "Me dejó por uno con Robux" (pegar en la barra de comandos y Ejecutar).
+-- Crea workspace.SetRobux: kiosco "Pizza & Café" junto a la Casa2, Lamborghini dorado de Brad (convertible),
+-- auto morado de Max (convertible) y patinete de reparto. Marco local de la Casa2: L(a, b) = E2 + n2*a + p2*b.
+local V, C3 = Vector3.new, Color3.fromRGB
+local old = workspace:FindFirstChild("SetRobux") if old then old:Destroy() end
+local S = Instance.new("Folder") S.Name = "SetRobux" S.Parent = workspace
+local n2 = V(-0.74, 0, -0.67).Unit
+local p2 = V(0.67, 0, -0.74).Unit
+local E2 = V(36.3, 0, 36.8) + n2 * 1.7
+local function L(a, b, y) return E2 + n2 * a + p2 * b + V(0, y or 0, 0) end
+local CYL, BALL = Enum.PartType.Cylinder, Enum.PartType.Ball
+local SM = Enum.Material.SmoothPlastic
+local function P(par, n, s, cf, c, mat, shape, cls)
+	local x = Instance.new(cls or "Part") x.Name = n x.Size = s x.CFrame = cf x.Anchored = true x.Color = c
+	x.CanCollide = false x.CanQuery = false x.CanTouch = false
+	x.Material = mat or SM x.TopSurface = Enum.SurfaceType.Smooth x.BottomSurface = Enum.SurfaceType.Smooth
+	if shape then x.Shape = shape end x.Parent = par return x
+end
+local function texto(part, cara, txt, col, fondo, canvas)
+	local sg = Instance.new("SurfaceGui") sg.Face = cara sg.CanvasSize = canvas or Vector2.new(600, 140) sg.LightInfluence = 0.6 sg.Parent = part
+	local t = Instance.new("TextLabel") t.Size = UDim2.fromScale(1, 1) t.BackgroundTransparency = fondo and 0 or 1
+	if fondo then t.BackgroundColor3 = fondo end
+	t.Text = txt t.Font = Enum.Font.FredokaOne t.TextScaled = true t.TextColor3 = col t.Parent = sg
+	return t
+end
+
+-- ===================== KIOSCO "PIZZA & CAFÉ" =====================
+local K = Instance.new("Model") K.Name = "Kiosco" K.Parent = S
+local KF = CFrame.lookAt(L(1, 14), L(1, 14) + n2) -- -Z local = hacia la calle, +X local = p2
+local function k(n, s, x, y, z, c, mat, shape, rot, cls)
+	return P(K, n, s, KF * CFrame.new(x, y, z) * (rot or CFrame.new()), c, mat, shape, cls)
+end
+local MAD, ROJO, CREMA, BLANCO = C3(150, 100, 60), C3(205, 45, 45), C3(250, 238, 215), C3(248, 248, 245)
+k("Piso", V(7.6, 0.2, 5.0), 0, 0.12, 0.4, C3(120, 85, 55), Enum.Material.WoodPlanks)
+k("MostradorFrente", V(7.2, 3.0, 0.5), 0, 1.6, -1.45, CREMA, Enum.Material.Plaster)
+k("FranjaRoja", V(7.25, 0.5, 0.52), 0, 2.4, -1.45, ROJO)
+k("Zocalo", V(7.25, 0.3, 0.55), 0, 0.3, -1.45, C3(90, 60, 40), Enum.Material.Wood)
+k("Cubierta", V(7.8, 0.2, 1.3), 0, 3.2, -1.35, MAD, Enum.Material.Wood)
+k("ParedFondo", V(7.6, 8.0, 0.4), 0, 4.1, 2.9, CREMA, Enum.Material.Plaster)
+k("ParedIzq", V(0.4, 8.0, 4.6), -3.6, 4.1, 0.6, CREMA, Enum.Material.Plaster)
+k("ParedDer", V(0.4, 8.0, 4.6), 3.6, 4.1, 0.6, CREMA, Enum.Material.Plaster)
+for i, x in ipairs({-3.6, 3.6}) do k("Poste", V(0.5, 8.2, 0.5), x, 4.1, -1.8, MAD, Enum.Material.Wood) end
+for i = 0, 6 do
+	local x = -3.3 + i * 1.1
+	k("Toldo", V(1.12, 0.25, 5.8), x, 8.25, 0.0, (i % 2 == 0) and ROJO or BLANCO, Enum.Material.Fabric, nil, CFrame.Angles(math.rad(-8), 0, 0))
+	k("Fleco", V(1.12, 0.45, 0.12), x, 7.75, -2.9, (i % 2 == 0) and ROJO or BLANCO, Enum.Material.Fabric)
+end
+local cartel = k("Cartel", V(6.4, 1.5, 0.3), 0, 9.35, -2.55, C3(40, 30, 28), Enum.Material.Wood)
+texto(cartel, Enum.NormalId.Front, "PIZZA & CAFÉ", C3(255, 215, 90))
+-- horno de pizza
+k("HornoBase", V(2.4, 2.6, 1.8), 2.2, 1.4, 1.75, C3(150, 70, 50), Enum.Material.Brick)
+k("HornoCupula", V(2.6, 2.2, 2.0), 2.2, 3.0, 1.85, C3(165, 80, 55), Enum.Material.Brick, BALL)
+k("HornoBoca", V(1.1, 0.7, 0.12), 2.2, 3.0, 0.86, C3(255, 120, 30), Enum.Material.Neon)
+k("Chimenea", V(0.6, 5.6, 0.6), 2.2, 6.6, 2.2, C3(120, 120, 125), Enum.Material.Metal)
+-- caja registradora y cafetera
+k("Caja", V(1.3, 0.7, 1.0), -1.5, 3.65, -1.2, C3(45, 45, 50), Enum.Material.Metal)
+k("CajaPantalla", V(0.9, 0.5, 0.08), -1.5, 4.25, -1.45, C3(90, 255, 140), Enum.Material.Neon, nil, CFrame.Angles(math.rad(-20), 0, 0))
+k("CajaCajon", V(1.2, 0.18, 0.05), -1.5, 3.45, -1.73, C3(70, 70, 75), Enum.Material.Metal)
+k("Cafetera", V(0.9, 1.3, 0.8), -2.9, 3.95, -1.05, C3(200, 200, 205), Enum.Material.Metal)
+k("CafeteraLuz", V(0.2, 0.2, 0.05), -2.9, 4.2, -1.47, C3(255, 60, 60), Enum.Material.Neon)
+for i = 0, 2 do k("CajaPizza", V(1.4, 0.26, 1.4), 2.7, 3.43 + i * 0.27, -1.2, (i % 2 == 0) and C3(225, 190, 140) or C3(210, 175, 125), Enum.Material.Cardboard) end
+local menu = k("Menu", V(3.2, 1.8, 0.1), -1.2, 6.0, 2.65, C3(35, 45, 40), Enum.Material.Slate)
+texto(menu, Enum.NormalId.Front, "PIZZA R$5\nCAFÉ R$2", BLANCO, nil, Vector2.new(400, 220))
+k("Repisa", V(3.0, 0.15, 0.7), -1.2, 4.6, 2.35, MAD, Enum.Material.Wood)
+for i = 0, 3 do k("Taza", V(0.4, 0.45, 0.4), -2.4 + i * 0.75, 4.9, 2.35, (i % 2 == 0) and BLANCO or ROJO, SM, CYL, CFrame.Angles(0, 0, math.pi / 2)) end
+for i, x in ipairs({-3.2, 3.2}) do
+	k("Maceta", V(0.9, 0.9, 0.9), x, 0.45, -2.4, C3(170, 90, 60), Enum.Material.Brick)
+	k("Planta", V(1.2, 1.2, 1.2), x, 1.3, -2.4, C3(70, 150, 70), Enum.Material.Grass, BALL)
+end
+
+-- ===================== AUTOS (convertibles) =====================
+local function auto(nombre, col, mat, franja)
+	local m = Instance.new("Model") m.Name = nombre m.Parent = S
+	local function a(n, s, x, y, z, c, mt, shape, rot, cls)
+		return P(m, n, s, CFrame.new(x, y, z) * (rot or CFrame.new()), c, mt, shape, cls)
+	end
+	local ch = a("Chasis", V(4.6, 1.0, 10.0), 0, 1.1, 0, col, mat)
+	a("Morro", V(4.6, 0.7, 3.2), 0, 1.95, -3.4, col, mat, nil, nil, "WedgePart")
+	a("Parabrisas", V(4.0, 1.1, 1.0), 0, 2.15, -1.45, C3(150, 200, 235), Enum.Material.Glass, nil, nil, "WedgePart").Transparency = 0.45
+	a("Trasera", V(4.6, 0.7, 3.0), 0, 1.95, 3.5, col, mat)
+	a("Interior", V(3.8, 0.3, 3.6), 0, 1.65, 0.4, C3(30, 28, 30), Enum.Material.Leather)
+	a("PuertaIzq", V(0.3, 0.7, 3.6), -2.15, 1.95, 0.4, col, mat)
+	a("PuertaDer", V(0.3, 0.7, 3.6), 2.15, 1.95, 0.4, col, mat)
+	for _, x in ipairs({-0.95, 0.95}) do
+		a("Asiento", V(1.5, 0.35, 1.5), x, 1.95, 0.7, C3(40, 32, 30), Enum.Material.Leather)
+		a("Respaldo", V(1.5, 1.5, 0.35), x, 2.7, 1.5, C3(40, 32, 30), Enum.Material.Leather, nil, CFrame.Angles(math.rad(-10), 0, 0))
+	end
+	a("Volante", V(0.12, 0.95, 0.95), -0.95, 2.55, -0.55, C3(25, 25, 25), SM, CYL, CFrame.Angles(0, math.pi / 2, 0) * CFrame.Angles(0, 0, math.rad(25)))
+	a("Aleron", V(4.4, 0.15, 1.0), 0, 3.0, 4.6, col, mat)
+	for _, x in ipairs({-1.6, 1.6}) do a("Soporte", V(0.2, 0.8, 0.2), x, 2.55, 4.6, C3(25, 25, 25), Enum.Material.Metal) end
+	for _, x in ipairs({-2.0, 2.0}) do for _, z in ipairs({-3.3, 3.3}) do
+		a("Rueda", V(0.9, 2.0, 2.0), x, 1.0, z, C3(25, 25, 25), Enum.Material.Rubber, CYL)
+		a("Rin", V(0.94, 1.15, 1.15), x, 1.0, z, (franja and C3(200, 200, 210)) or C3(250, 210, 80), Enum.Material.Metal, CYL)
+	end end
+	for _, x in ipairs({-1.55, 1.55}) do
+		a("Faro", V(1.0, 0.3, 0.1), x, 1.75, -5.03, C3(255, 255, 235), Enum.Material.Neon)
+		a("Calavera", V(1.1, 0.3, 0.1), x, 2.0, 5.03, C3(255, 40, 40), Enum.Material.Neon)
+	end
+	for _, x in ipairs({-0.7, 0.7}) do a("Escape", V(0.5, 0.45, 0.45), x, 0.85, 5.1, C3(150, 150, 155), Enum.Material.Metal, CYL, CFrame.Angles(0, math.pi / 2, 0)) end
+	if franja then
+		for _, x in ipairs({-0.45, 0.45}) do
+			a("Franja", V(0.5, 0.06, 10.02), x, 1.62, 0, franja, SM)
+			a("FranjaMorro", V(0.5, 0.06, 3.0), x, 2.3, -3.25, franja, SM, nil, CFrame.Angles(math.atan2(0.7, 3.2), 0, 0))
+		end
+	end
+	m.PrimaryPart = ch ch.PivotOffset = CFrame.new(0, -1.1, 0)
+	return m
+end
+local lambo = auto("Lambo", C3(232, 186, 60), Enum.Material.Foil, nil)
+lambo:PivotTo(CFrame.lookAt(L(9.5, -8.5), L(9.5, -8.5) + n2))
+local placa = P(lambo, "Placa", V(1.6, 0.5, 0.05), lambo.Chasis.CFrame * CFrame.new(0, 0.1, 5.03), C3(250, 250, 250))
+texto(placa, Enum.NormalId.Back, "BRAD$", C3(30, 30, 30), nil, Vector2.new(320, 100))
+local amax = auto("AutoMax", C3(105, 45, 170), Enum.Material.Metal, C3(245, 245, 245))
+amax:PivotTo(CFrame.lookAt(L(8.8, 2.0), L(8.8, 2.0) - p2))
+
+-- ===================== PATINETE DE REPARTO =====================
+local pt = Instance.new("Model") pt.Name = "Patinete" pt.Parent = S
+local function q(n, s, x, y, z, c, mt, shape, rot) return P(pt, n, s, CFrame.new(x, y, z) * (rot or CFrame.new()), c, mt, shape) end
+local deck = q("Deck", V(1.0, 0.25, 3.0), 0, 0.45, 0, C3(220, 50, 50))
+for _, z in ipairs({-1.4, 1.4}) do q("Rueda", V(0.3, 0.75, 0.75), 0, 0.38, z, C3(25, 25, 25), Enum.Material.Rubber, CYL) end
+q("Tubo", V(0.2, 3.4, 0.2), 0, 2.1, -1.35, C3(60, 60, 65), Enum.Material.Metal)
+q("Manubrio", V(1.8, 0.18, 0.18), 0, 3.8, -1.35, C3(60, 60, 65), Enum.Material.Metal)
+for _, x in ipairs({-0.8, 0.8}) do q("Puno", V(0.35, 0.24, 0.24), x, 3.8, -1.35, C3(25, 25, 25), Enum.Material.Rubber) end
+pt.PrimaryPart = deck deck.PivotOffset = CFrame.new(0, -0.45, 0)
+pt:PivotTo(CFrame.new(0, -300, 0))
+print("SETROBUX listo", #S:GetDescendants())
+
+return true
+]]></ProtectedString></Properties></Item></Item></roblox>

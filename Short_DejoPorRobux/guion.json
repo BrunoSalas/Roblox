@@ -1,0 +1,35 @@
+{
+ "titulo": "Me dejó por uno con Robux",
+ "titulo_en": "She left me for a guy with Robux",
+ "episodio": "short",
+ "protagonista": "Max",
+ "regla": "drama tipo Brookhaven: telenovela corta con giro final (el dinero de Brad era prestado)",
+ "voz": "Piper TTS en español",
+ "duracion_total": 60.0,
+ "reparto": {
+  "Max": "protagonista, look fedora café + bufanda morada + gabardina; traje nuevo = gabardina elegante, misma fedora",
+  "Luna": "la que lo deja",
+  "Brad": "avatar dorado lleno de accesorios caros, presume Lamborghini",
+  "Sofi": "la cajera que ayuda a Max"
+ },
+ "lineas": [
+  {"id": 1, "t0": 0, "t1": 3, "quien": "MAX", "texto": "Hoy le pido que sea mi novia.", "texto_en": "Today I'm asking her to be my girlfriend.",
+   "texto_pantalla": {"es": "Hoy le pido que sea mi novia 💐", "en": "Today I ask her out 💐"}, "efectos": ["whoosh"]},
+  {"id": 2, "t0": 3, "t1": 8, "quien": "MAX/BRA", "texto": "Max: ¿Luna? / Brad: ¿Y este quién es?", "texto_en": "Max: Luna? / Brad: Who's this guy?",
+   "texto_pantalla": {"es": "", "en": ""}, "efectos": ["puerta", "dun_dun"]},
+  {"id": 3, "t0": 8, "t1": 14, "quien": "LUN/BRA", "texto": "Luna: Lo siento, Max… él tiene casa de tres pisos y Lamborghini. / Brad: Tres pisos, bro.", "texto_en": "Luna: Sorry, Max… he has a 3-story house and a Lamborghini. / Brad: Three stories, bro.",
+   "texto_pantalla": {"es": "", "en": ""}, "efectos": ["llaves", "cha_ching"]},
+  {"id": 4, "t0": 14, "t1": 20, "quien": "MAX", "texto": "(lluvia, banca, flores marchitas) Max se sacude la fedora y pulgar: ¡Respawn y otra vez!", "texto_en": "Respawn and try again!",
+   "texto_pantalla": {"es": "", "en": ""}, "efectos": ["lluvia", "musica_triste"]},
+  {"id": 5, "t0": 20, "t1": 30, "quien": "SOF/MAX", "texto": "Pizzero, repartidor, cajero. Sofi: Invita la casa. ¡Tú puedes! / Max: Gracias, Sofi.", "texto_en": "Sofi: It's on the house. You got this! / Max: Thanks, Sofi.",
+   "texto_pantalla": {"es": "Día 47 juntando Robux…", "en": "Day 47 saving Robux…"}, "efectos": ["montaje", "caja_registradora"]},
+  {"id": 6, "t0": 30, "t1": 40, "quien": "LUN", "texto": "Max llega en auto nuevo y traje. Luna: Max… ¿siempre fuiste tan guapo?", "texto_en": "Max… were you always this handsome?",
+   "texto_pantalla": {"es": "", "en": ""}, "efectos": ["motor", "brillo"]},
+  {"id": 7, "t0": 40, "t1": 50, "quien": "MAX/SOF", "texto": "Max pasa de largo y le da las flores a Sofi. Max: Estuviste conmigo desde el día uno. / Sofi: ¿Para mí?", "texto_en": "Max: You were there since day one. / Sofi: For me?",
+   "texto_pantalla": {"es": "", "en": ""}, "efectos": ["whoosh", "sparkle"]},
+  {"id": 8, "t0": 50, "t1": 55, "quien": "BRA", "texto": "Brad: ¿Por qué no prende? (motor falla)", "texto_en": "Why won't it start?!",
+   "texto_pantalla": {"es": "Era alquilado 💀", "en": "It was a rental 💀"}, "efectos": ["motor_falla", "bonk"]},
+  {"id": 9, "t0": 55, "t1": 60, "quien": "", "texto": "Fade out", "texto_en": "",
+   "texto_pantalla": {"es": "¿Luna merecía una segunda oportunidad? 👇 / Suscríbete para más 🔔", "en": "Did Luna deserve a second chance? 👇 / Subscribe for more 🔔"}, "efectos": []}
+ ]
+}
