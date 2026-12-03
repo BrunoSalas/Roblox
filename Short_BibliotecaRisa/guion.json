@@ -1,0 +1,27 @@
+{
+ "titulo": "No te rías en la biblioteca | Max rompe las reglas #1",
+ "titulo_en": "Don't Laugh in the Library | Max Breaks the Rules #1",
+ "episodio": "short",
+ "serie": "Max rompe las reglas #1",
+ "protagonista": "Max",
+ "reparto": {
+  "Max": "detective (fedora café con banda morada, bufanda morada, gabardina), cuerpo articulado (RS.NoTocar.Max)",
+  "Leo": "el amigo payaso, camisa blanca (como en el café)",
+  "Bibliotecaria": "Abuela Tuca del reparto, con gafas y moño"
+ },
+ "regla": "En la biblioteca no se ríe... y Max no aguanta",
+ "voz": "sin voz; solo el llamado final '¡Suscríbete para ver más!' con Piper es_MX",
+ "versiones": ["es"],
+ "duracion_total": 32.5,
+ "lineas": [
+  {"id": 1, "t0": 0.0, "t1": 1.0, "accion": "Primer plano: Max con cachetes inflados aguantando la risa; cartel SILENCE detrás", "texto_pantalla": {"en": "DON'T LAUGH", "es": "NO TE RÍAS"}, "efectos": ["tictac"]},
+  {"id": 2, "t0": 1.0, "t1": 6.0, "accion": "A Leo se le cae un libro gordo en la cabeza; la bibliotecaria mira de reojo", "efectos": ["bonk"]},
+  {"id": 3, "t0": 6.0, "t1": 12.0, "accion": "Leo se pone el libro de sombrero con pose seria; Max tiembla", "texto_pantalla": {"en": "LAUGH LEVEL: 40%", "es": "NIVEL DE RISA: 40%"}, "efectos": ["tension"]},
+  {"id": 4, "t0": 12.0, "t1": 18.0, "accion": "La bibliotecaria camina hacia ellos; Leo congelado; Max se pone rojo", "texto_pantalla": {"en": "LAUGH LEVEL: 90%", "es": "NIVEL DE RISA: 90%"}, "efectos": ["pasos_lentos"]},
+  {"id": 5, "t0": 18.0, "t1": 22.0, "accion": "La bibliotecaria acerca su cara a la de Max... y ELLA estornuda", "efectos": ["achu"]},
+  {"id": 6, "t0": 22.0, "t1": 26.0, "accion": "Max explota de risa: se desarma, la onda tumba los estantes en dominó, lluvia de libros", "texto_pantalla": {"en": "100%", "es": "100%"}, "efectos": ["risa", "onda", "domino", "libros"]},
+  {"id": 7, "t0": 26.0, "t1": 28.6, "accion": "Silencio. Todo destrozado; la bibliotecaria señala el cartel; Max reaparece, se sacude el sombrero y pulgar a cámara", "efectos": ["silencio", "respawn"]},
+  {"id": 8, "t0": 28.6, "t1": 30.0, "accion": "Corte a Max inflando los cachetes otra vez (loop con el plano 1)", "texto_pantalla": {"en": "Would YOU laugh?", "es": "¿Te habrías reído?"}, "efectos": ["tictac"]},
+  {"id": 9, "t0": 30.0, "t1": 32.5, "accion": "Llamado a suscribirse sobre el último plano", "texto_pantalla": {"en": "SUBSCRIBE FOR MORE!", "es": "¡SUSCRÍBETE PARA VER MÁS!"}, "voz_es": "¡Suscríbete para ver más!", "efectos": ["pop"]}
+ ]
+}
