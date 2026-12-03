@@ -1,0 +1,19 @@
+{"titulo": "Cuando tienes Ctrl+Z en la vida real", "titulo_en": "When you get Ctrl+Z in real life", "episodio": "short",
+ "protagonista": "Max", "regla": "Cada vez que deshaces algo, algo se queda.", "voz": "Kokoro TTS (Max em_alex, Leo em_santa)", "duracion_total": 60.0,
+ "reparto": {"Max": "detective (fedora café, bufanda morada, gabardina), quiere la bienvenida perfecta", "Leo": "vecino nuevo, llega en el camión rojo, gafas de sol (llegada oficial)", "Noob": "gag de fondo (saludo militar)"},
+ "lineas": [
+  {"id": 1, "quien": "Max", "texto": "¿Control Zeta...? ¿Esto deshace cosas?", "texto_en": "Ctrl+Z…? Does this undo stuff?", "tts": "¿Control Zeta? | ¿Esto deshace cosas?"},
+  {"id": 2, "quien": "Max", "texto": "Vecino nuevo. Primera impresión. Tiene que ser perfecta.", "texto_en": "New neighbor. First impression. It has to be perfect.", "tts": "Vecino nuevo. | Primera impresión. | Tiene que ser perfecta.", "vel": 1.0},
+  {"id": 3, "quien": "Leo", "texto": "¡Qué tal!", "texto_en": "Hey!"},
+  {"id": 4, "quien": "Leo", "texto": "¡Mis gafas!", "texto_en": "My glasses!"},
+  {"id": 5, "quien": "Max", "texto": "Hey... bienvenido.", "texto_en": "Hey… welcome.", "tts": "Jei... | bienvenido."},
+  {"id": 6, "quien": "Max", "quien2": "Leo", "texto": "Bienvenido al barrio.", "texto_en": "Welcome to the neighborhood."},
+  {"id": 7, "quien": "Leo", "texto": "...¿Ya nos conocíamos?", "texto_en": "…Have we met before?"},
+  {"id": 8, "quien": "Max", "texto": "...No.", "texto_en": "…No.", "vel": 0.9},
+  {"id": 9, "quien": "Max", "texto": "Bienvenido al barrio, vecino.", "texto_en": "Welcome to the neighborhood, neighbor.", "vel": 0.95},
+  {"id": 10, "quien": "Leo", "texto": "Bro... qué buena bienvenida.", "texto_en": "Bro… that was a great welcome.", "tts": "Bro... | qué buena bienvenida."},
+  {"id": 11, "quien": "Leo", "texto": "...¿Y esos tres camiones?", "texto_en": "…Why are there three trucks?"},
+  {"id": 12, "quien": "Max", "texto": "...Bienvenido al barrio.", "texto_en": "…Welcome to the neighborhood.", "vel": 0.88},
+  {"id": 13, "quien": "Leo", "texto": "Me agradas.", "texto_en": "I like you."},
+  {"id": 14, "quien": "Max", "texto": "¡Suscríbete para ver más!", "texto_en": "SUBSCRIBE FOR MORE!"}
+ ]}

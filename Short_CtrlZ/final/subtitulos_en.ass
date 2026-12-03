@@ -1,0 +1,43 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Archivo Black,78,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,1,0,0,0,100,100,0,0,1,6,2,2,90,170,560,1
+Style: Top,Archivo Black,104,&H0033D7FF,&H00FFFFFF,&H00000000,&H64000000,1,0,0,0,100,100,2,0,1,8,3,8,70,70,250,1
+Style: Red,Archivo Black,120,&H003030FF,&H00FFFFFF,&H00000000,&H64000000,1,0,0,0,100,100,2,0,1,9,3,8,70,70,300,1
+Style: Cta,Archivo Black,130,&H0033D7FF,&H00FFFFFF,&H00000000,&H64000000,1,0,0,0,100,100,2,0,1,9,4,5,70,70,0,1
+Style: Ask,Archivo Black,96,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,1,0,0,0,100,100,0,0,1,7,3,5,80,80,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:02.50,Top,,0,0,0,,{\fad(60,150)}WHEN YOU GET CTRL+Z\NIN REAL LIFE
+Dialogue: 0,0:00:13.00,0:00:13.90,Top,,0,0,0,,{\fscx130\fscy130\t(0,120,\fscx100\fscy100)\fad(0,120)}UNDO #1
+Dialogue: 0,0:00:17.60,0:00:18.50,Top,,0,0,0,,{\fscx130\fscy130\t(0,120,\fscx100\fscy100)\fad(0,120)}UNDO #2
+Dialogue: 0,0:00:24.40,0:00:25.05,Top,,0,0,0,,{\fscx130\fscy130\t(0,120,\fscx100\fscy100)\fad(0,120)}UNDO #3
+Dialogue: 0,0:00:25.10,0:00:26.10,Top,,0,0,0,,{\fscx130\fscy130\t(0,120,\fscx100\fscy100)\fad(0,120)}UNDO #4
+Dialogue: 0,0:00:27.30,0:00:28.20,Top,,0,0,0,,{\fscx130\fscy130\t(0,120,\fscx100\fscy100)\fad(0,120)}UNDO #9
+Dialogue: 0,0:00:29.50,0:00:30.40,Top,,0,0,0,,{\fscx130\fscy130\t(0,120,\fscx100\fscy100)\fad(0,120)}UNDO #17
+Dialogue: 0,0:00:31.70,0:00:32.60,Top,,0,0,0,,{\fscx130\fscy130\t(0,120,\fscx100\fscy100)\fad(0,120)}UNDO #26
+Dialogue: 0,0:00:34.00,0:00:35.10,Top,,0,0,0,,{\fscx130\fscy130\t(0,120,\fscx100\fscy100)\fad(0,120)}UNDO #27
+Dialogue: 0,0:00:56.20,0:00:58.00,Top,,0,0,0,,{\fad(60,150)}MAX & LEO — DAY 1
+Dialogue: 0,0:00:47.80,0:00:49.40,Red,,0,0,0,,{\fscx140\fscy140\t(0,150,\fscx100\fscy100)}UNDO FAILED
+Dialogue: 0,0:00:01.30,0:00:03.90,Sub,,0,0,0,,{\fad(60,60)}Ctrl+Z…? Does this undo stuff?
+Dialogue: 0,0:00:05.00,0:00:07.10,Sub,,0,0,0,,{\fad(60,60)}New neighbor. First impression.
+Dialogue: 0,0:00:07.10,0:00:09.20,Sub,,0,0,0,,{\fad(60,60)}It has to be perfect.
+Dialogue: 0,0:00:09.60,0:00:10.40,Sub,,0,0,0,,{\fad(60,60)}Hey!
+Dialogue: 0,0:00:11.60,0:00:12.50,Sub,,0,0,0,,{\fad(60,60)}My glasses!
+Dialogue: 0,0:00:15.00,0:00:16.60,Sub,,0,0,0,,{\fad(60,60)}Hey… welcome.
+Dialogue: 0,0:00:19.00,0:00:20.40,Sub,,0,0,0,,{\fad(60,60)}Welcome to the neighborhood.
+Dialogue: 0,0:00:21.70,0:00:23.20,Sub,,0,0,0,,{\fad(60,60)}…Have we met before?
+Dialogue: 0,0:00:23.60,0:00:24.30,Sub,,0,0,0,,{\fad(60,60)}…No.
+Dialogue: 0,0:00:35.20,0:00:37.00,Sub,,0,0,0,,{\fad(60,60)}Welcome to the neighborhood, neighbor.
+Dialogue: 0,0:00:38.60,0:00:41.00,Sub,,0,0,0,,{\fad(60,60)}Bro… that was a great welcome.
+Dialogue: 0,0:00:45.60,0:00:47.20,Sub,,0,0,0,,{\fad(60,60)}…Why are there three trucks?
+Dialogue: 0,0:00:50.60,0:00:52.10,Sub,,0,0,0,,{\fad(60,60)}…Welcome to the neighborhood.
+Dialogue: 0,0:00:53.00,0:00:54.10,Sub,,0,0,0,,{\fad(60,60)}I like you.
+Dialogue: 0,0:00:56.60,0:00:58.00,Ask,,0,0,0,,{\fad(200,0)}What would YOU undo?
+Dialogue: 0,0:00:58.00,0:01:00.00,Cta,,0,0,0,,{\fscx40\fscy40\t(0,180,\fscx115\fscy115)\t(180,320,\fscx100\fscy100)}SUBSCRIBE\NFOR MORE!
