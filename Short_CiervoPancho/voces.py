@@ -2,6 +2,7 @@
 import wave, io, sys, numpy as np
 from piper import PiperVoice, SynthesisConfig
 MOD = sys.argv[1]  # ruta a es_MX-claude-high.onnx
+SOLO = {int(a) for a in sys.argv[2:]}  # opcional: ids a regenerar
 LINEAS = [
  (1, "Esto... ¿no es un sueño, verdad?", 1.0),
  (2, "Lo perdí. Soy un genio.", 0.95),
@@ -12,9 +13,11 @@ LINEAS = [
  (7, "¿Me estabas protegiendo todo este tiempo?", 0.95),
  (8, "Te voy a llamar Pancho.", 0.95),
  (9, "O... como tú quieras.", 1.05),
+ (10, "¡Suscríbete para ver más!", 0.95),
 ]
 V = PiperVoice.load(MOD); SR = 44100; TONO = 1.06
 for i, tx, esc in LINEAS:
+    if SOLO and i not in SOLO: continue
     b = io.BytesIO()
     with wave.open(b, "wb") as w: V.synthesize_wav(tx, w, syn_config=SynthesisConfig(length_scale=esc))
     b.seek(0); w = wave.open(b); sr = w.getframerate()

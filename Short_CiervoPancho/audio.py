@@ -1,6 +1,6 @@
 # Mezcla de audio de "Max y el ciervo que no se va": voz Piper + SFX sincronizados + música generada
 import numpy as np, wave
-SR=48000; DUR=39.5; N=int(SR*DUR)
+SR=48000; DUR=41.9; N=int(SR*DUR)
 rng=np.random.default_rng(5)
 mix=np.zeros((N,2))
 def t2i(t): return int(t*SR)
@@ -118,7 +118,10 @@ def voz(i,t,g=0.9):
     for dly,att in [(0.031,0.12),(0.057,0.08),(0.09,0.05)]:
         d=int(dly*SR); out[d:]+=v[:-d]*att
     add(out,t,g)
-for i,tm in [(1,2.3),(2,7.7),(3,10.0),(4,12.3),(5,17.9),(6,23.3),(7,28.6),(8,32.0),(9,35.0)]: voz(i,tm)
+for i,tm in [(1,2.3),(2,7.7),(3,10.0),(4,12.3),(5,17.9),(6,23.3),(7,28.6),(8,32.0),(9,35.0),(10,39.45)]: voz(i,tm)
+# campanita del llamado a suscribirse (39.3)
+for k,f in enumerate((1047,1319,1568)):
+    t=tt(0.6); add(np.sin(2*np.pi*f*t)*np.exp(-t*6),39.3+0.07*k,0.05)
 # ---------- master ----------
 fade=np.ones(N); nf=int(0.8*SR); fade[-nf:]=np.linspace(1,0,nf); mix*=fade[:,None]
 vm=np.concatenate([mix[t2i(a):t2i(b)] for a,b in [(2.4,3.9),(12.4,16.4),(23.4,25.2),(32.1,33.3)]]).mean(1)
