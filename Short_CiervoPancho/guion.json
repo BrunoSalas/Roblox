@@ -1,0 +1,87 @@
+{
+ "titulo": "Max y el ciervo que no se va",
+ "titulo_en": "Max and the deer that won't leave",
+ "protagonista": "Max",
+ "voz": "Piper es_MX-claude-high (TTS)",
+ "duracion_total": 39.5,
+ "regla": "En el bosque de noche, lo que más miedo da puede ser quien te cuida",
+ "textos_pantalla": [
+  {
+   "t": 0.15,
+   "en": "NIGHT 1 OF 99"
+  },
+  {
+   "t": 30.8,
+   "en": "NIGHT 2 OF 99"
+  },
+  {
+   "t": 36.4,
+   "en": "Is Pancho a friend or a foe?"
+  }
+ ],
+ "lineas": [
+  {
+   "id": 1,
+   "quien": "Max",
+   "inicio": 2.3,
+   "texto": "Esto... ¿no es un sueño, verdad?",
+   "texto_en": "...This isn't a dream, is it?"
+  },
+  {
+   "id": 2,
+   "quien": "Max",
+   "inicio": 7.7,
+   "texto": "Lo perdí. Soy un genio.",
+   "texto_en": "I lost him. I'm a genius."
+  },
+  {
+   "id": 3,
+   "quien": "Max",
+   "inicio": 10.0,
+   "texto": "Ok... no soy un genio.",
+   "texto_en": "...Ok, I'm not a genius."
+  },
+  {
+   "id": 4,
+   "quien": "Max",
+   "inicio": 12.3,
+   "texto": "Mira: tú te quedas en tu lado del bosque, y yo en el mío. ¿Trato?",
+   "texto_en": "Look: you stay on your side of the forest... and I stay on mine. Deal?"
+  },
+  {
+   "id": 5,
+   "quien": "Max",
+   "inicio": 17.9,
+   "texto": "Era mi único mapa.",
+   "texto_en": "...That was my only map."
+  },
+  {
+   "id": 6,
+   "quien": "Max",
+   "inicio": 23.3,
+   "texto": "Bueno... fue un placer, ciervo.",
+   "texto_en": "Well... it was a pleasure, deer."
+  },
+  {
+   "id": 7,
+   "quien": "Max",
+   "inicio": 28.6,
+   "texto": "¿Me estabas protegiendo todo este tiempo?",
+   "texto_en": "Were you protecting me this whole time?"
+  },
+  {
+   "id": 8,
+   "quien": "Max",
+   "inicio": 32.0,
+   "texto": "Te voy a llamar Pancho.",
+   "texto_en": "I'm gonna call you Pancho."
+  },
+  {
+   "id": 9,
+   "quien": "Max",
+   "inicio": 35.0,
+   "texto": "O... como tú quieras.",
+   "texto_en": "...Or whatever you want."
+  }
+ ]
+}
