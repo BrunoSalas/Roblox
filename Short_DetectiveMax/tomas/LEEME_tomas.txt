@@ -1,0 +1,21 @@
+{"titulo": "Detective Max: ¿Quién se comió la última pizza?", "titulo_en": "Detective Max: Who ate the last pizza?", "episodio": "short",
+ "protagonista": "Max", "voz": "Kokoro TTS (Max em_alex, Leo em_santa, Nico em_alex agudo y rápido)", "duracion_total": 58,
+ "reparto": {"Max": "detective convencido (fedora café, bufanda morada, gabardina); culpable sin darse cuenta",
+             "Leo": "amigo de Max, dueño de la pizza, se indigna", "Nico": "vecino nervioso (personaje nuevo, propuesta)"},
+ "lineas": [
+  {"id": 1, "quien": "Leo", "texto": "¡¿Quién se comió la última?!", "texto_en": "WHO ATE THE LAST SLICE?!", "vel": 1.05},
+  {"id": 2, "quien": "Max", "texto": "Nadie sale de esta casa.", "texto_en": "Nobody leaves this house.", "vel": 0.86},
+  {"id": 3, "quien": "Max", "texto": "¿Dónde estabas a las 8:15?", "texto_en": "Where were you at 8:15?", "tts": "¿Dónde estabas... a las ocho y quince?", "vel": 0.92},
+  {"id": 4, "quien": "Nico", "texto": "¡Llegué hace dos minutos!", "texto_en": "I got here two minutes ago!"},
+  {"id": 5, "quien": "Max", "texto": "Exactamente lo que diría un culpable.", "texto_en": "Exactly what a guilty person would say.", "vel": 0.9},
+  {"id": 6, "quien": "Max", "texto": "Tus zapatos... huelen a queso.", "texto_en": "Your shoes… smell like cheese.", "tts": "Tus zapatos... | huelen a queso.", "vel": 0.9},
+  {"id": 7, "quien": "Leo", "texto": "¡Son nuevos!", "texto_en": "They're brand new!"},
+  {"id": 8, "quien": "Max", "texto": "Nuevos... y con queso.", "texto_en": "New… and cheesy.", "tts": "Nuevos... | y con queso.", "vel": 0.88},
+  {"id": 9, "quien": "Nico", "texto": "Eh... Max, tu bufan—", "texto_en": "Uh… Max, your scarf—", "tts": "Eh... | Max, tu bufan"},
+  {"id": 10, "quien": "Max", "texto": "¡Silencio en la sala!", "texto_en": "Silence in the room!", "vel": 1.0},
+  {"id": 11, "quien": "Max", "texto": "El culpable tenía hambre...", "texto_en": "The culprit was hungry…", "vel": 0.88},
+  {"id": 12, "quien": "Max", "texto": "Tenía acceso a la cocina...", "texto_en": "Had access to the kitchen…", "vel": 0.9},
+  {"id": 13, "quien": "Max", "texto": "Y tiene... ¡CARA DE CULPABLE!", "texto_en": "And has… a GUILTY FACE!", "tts": "Y tiene... | ¡cara de culpable!", "vel": 1.0},
+  {"id": 14, "quien": "Max", "texto": "Caso cerrado.", "texto_en": "Case closed.", "vel": 0.82},
+  {"id": 15, "quien": "Max", "texto": "¡Suscríbete para ver más!", "texto_en": "SUBSCRIBE FOR MORE!", "vel": 1.0}
+ ]}
