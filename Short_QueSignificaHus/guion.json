@@ -1,0 +1,192 @@
+{
+ "titulo": "¿Qué significa hus hus hus?",
+ "episodio": "short",
+ "formato": "In This Town + meme HUS HUS HUS (como respuesta)",
+ "protagonista": "Max",
+ "regla": "En el pueblo todo se contesta con «hus hus hus»; Max descubre que significa «te toca a ti»",
+ "voz": "Piper es_MX-claude-high con tono por personaje; solo español",
+ "duracion_total": 49.5,
+ "textos_pantalla": [
+  {
+   "t0": 2.5,
+   "t1": 4.2,
+   "es": "HUS HUS HUS"
+  },
+  {
+   "t0": 44.2,
+   "t1": 46.6,
+   "es": "¿Y tú qué crees que significa?"
+  },
+  {
+   "t0": 46.8,
+   "t1": 49.5,
+   "es": "¡SUSCRÍBETE PARA VER MÁS!"
+  }
+ ],
+ "lineas": [
+  {
+   "id": 1,
+   "quien": "Max",
+   "inicio": 0.2,
+   "max": 2.3,
+   "texto": "En este pueblo, nadie dice sí...",
+   "sub": "En este pueblo nadie dice «sí»...",
+   "tts": "En este pueblo... | nadie dice sí..."
+  },
+  {
+   "id": 2,
+   "quien": "Todos",
+   "inicio": 2.5,
+   "max": 1.6,
+   "texto": "¡Hus hus hus!",
+   "sub": "¡HUS HUS HUS!"
+  },
+  {
+   "id": 3,
+   "quien": "Panadera",
+   "inicio": 4.4,
+   "max": 1.3,
+   "texto": "¿Pan calientito?",
+   "sub": "¿Pan calientito?"
+  },
+  {
+   "id": 4,
+   "quien": "Vecino1",
+   "inicio": 5.8,
+   "max": 1.2,
+   "texto": "Hus hus hus.",
+   "sub": "Hus hus hus."
+  },
+  {
+   "id": 5,
+   "quien": "Alcalde",
+   "inicio": 7.3,
+   "max": 1.6,
+   "texto": "¿Arreglamos la fuente?",
+   "sub": "¿Arreglamos la fuente?"
+  },
+  {
+   "id": 6,
+   "quien": "Todos",
+   "inicio": 9.1,
+   "max": 1.3,
+   "texto": "Hus hus hus.",
+   "sub": "Hus hus hus."
+  },
+  {
+   "id": 7,
+   "quien": "Max",
+   "inicio": 10.8,
+   "max": 2.9,
+   "texto": "Yo llegué ayer... y no entiendo nada.",
+   "sub": "Yo llegué ayer... y no entiendo nada.",
+   "tts": "Yo llegué ayer... | y no entiendo nada."
+  },
+  {
+   "id": 8,
+   "quien": "Max",
+   "inicio": 14.0,
+   "max": 1.3,
+   "texto": "¿Me da mi carta?",
+   "sub": "¿Me da mi carta?"
+  },
+  {
+   "id": 9,
+   "quien": "Cartero",
+   "inicio": 15.4,
+   "max": 1.2,
+   "texto": "Hus hus hus.",
+   "sub": "Hus hus hus."
+  },
+  {
+   "id": 10,
+   "quien": "Max",
+   "inicio": 18.0,
+   "max": 2.7,
+   "texto": "¿Es sí? ¿Es no? ¿Es luego?",
+   "sub": "¿Es sí? ¿Es no? ¿Es «luego»?",
+   "tts": "¿Es sí? | ¿Es no? | ¿Es luego?"
+  },
+  {
+   "id": 11,
+   "quien": "Abuela",
+   "inicio": 21.0,
+   "max": 1.7,
+   "texto": "¿Quieres probar mi chile?",
+   "sub": "¿Quieres probar mi chile?"
+  },
+  {
+   "id": 12,
+   "quien": "Max",
+   "inicio": 22.8,
+   "max": 1.2,
+   "texto": "¡Hus hus hus!",
+   "sub": "¡Hus hus hus!"
+  },
+  {
+   "id": 13,
+   "quien": "Max",
+   "inicio": 27.0,
+   "max": 1.6,
+   "texto": "¡Respawn y otra vez!",
+   "sub": "¡Respawn y otra vez!"
+  },
+  {
+   "id": 14,
+   "quien": "Alcalde",
+   "inicio": 29.4,
+   "max": 2.3,
+   "texto": "¿Quién cuida el pueblo esta noche?",
+   "sub": "¿Quién cuida el pueblo esta noche?"
+  },
+  {
+   "id": 15,
+   "quien": "Max",
+   "inicio": 32.0,
+   "max": 1.2,
+   "texto": "¡Hus hus hus!",
+   "sub": "¡Hus hus hus!"
+  },
+  {
+   "id": 16,
+   "quien": "Todos",
+   "inicio": 33.6,
+   "max": 1.3,
+   "texto": "¡Hus hus hus!",
+   "sub": "¡Hus hus hus!"
+  },
+  {
+   "id": 17,
+   "quien": "Max",
+   "inicio": 39.0,
+   "max": 2.4,
+   "texto": "Ahora ya sé lo que significa...",
+   "sub": "Ahora ya sé lo que significa...",
+   "tts": "Ahora ya sé... | lo que significa."
+  },
+  {
+   "id": 18,
+   "quien": "Max",
+   "inicio": 41.8,
+   "max": 1.6,
+   "texto": "Te toca a ti.",
+   "sub": "«Te toca a ti»."
+  },
+  {
+   "id": 19,
+   "quien": "Max",
+   "inicio": 44.2,
+   "max": 2.2,
+   "texto": "¿Y tú qué crees que significa?",
+   "sub": "¿Y tú qué crees que significa?"
+  },
+  {
+   "id": 20,
+   "quien": "Max",
+   "inicio": 46.8,
+   "max": 2.0,
+   "texto": "¡Suscríbete para ver más!",
+   "sub": "¡Suscríbete para ver más!"
+  }
+ ]
+}

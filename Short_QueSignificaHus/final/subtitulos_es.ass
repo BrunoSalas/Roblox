@@ -1,0 +1,35 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Arial Black,76,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,1,0,0,0,100,100,0,0,1,7,2,2,80,140,560,1
+Style: Top,Arial Black,110,&H0033D7FF,&H00FFFFFF,&H00000000,&H64000000,1,0,0,0,100,100,2,0,1,10,4,8,50,50,300,1
+Style: Cta,Arial Black,118,&H0033D7FF,&H00FFFFFF,&H00000000,&H64000000,1,0,0,0,100,100,2,0,1,9,4,8,60,60,300,1
+Style: Ask,Arial Black,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,1,0,0,0,100,100,0,0,1,7,3,8,80,80,280,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:02.50,0:00:04.20,Top,,0,0,0,,{\fscx40\fscy40\t(0,150,\fscx115\fscy115)\t(150,300,\fscx100\fscy100)\fad(0,200)}{\fs170}HUS HUS HUS
+Dialogue: 0,0:00:00.20,0:00:02.75,Sub,,0,0,0,,{\fad(60,60)}En este pueblo nadie dice «sí»...
+Dialogue: 0,0:00:04.40,0:00:05.95,Sub,,0,0,0,,{\fad(60,60)}¿Pan calientito?
+Dialogue: 0,0:00:05.80,0:00:07.25,Sub,,0,0,0,,{\fad(60,60)}{\fs104\c&H0033D7FF&}HUS HUS HUS.
+Dialogue: 0,0:00:07.30,0:00:09.15,Sub,,0,0,0,,{\fad(60,60)}¿Arreglamos la fuente?
+Dialogue: 0,0:00:09.10,0:00:10.65,Sub,,0,0,0,,{\fad(60,60)}{\fs104\c&H0033D7FF&}HUS HUS HUS.
+Dialogue: 0,0:00:10.80,0:00:13.95,Sub,,0,0,0,,{\fad(60,60)}Yo llegué ayer... y no entiendo nada.
+Dialogue: 0,0:00:14.00,0:00:15.55,Sub,,0,0,0,,{\fad(60,60)}¿Me da mi carta?
+Dialogue: 0,0:00:15.40,0:00:16.85,Sub,,0,0,0,,{\fad(60,60)}{\fs104\c&H0033D7FF&}HUS HUS HUS.
+Dialogue: 0,0:00:18.00,0:00:20.95,Sub,,0,0,0,,{\fad(60,60)}¿Es sí? ¿Es no? ¿Es «luego»?
+Dialogue: 0,0:00:21.00,0:00:22.95,Sub,,0,0,0,,{\fad(60,60)}¿Quieres probar mi chile?
+Dialogue: 0,0:00:22.80,0:00:24.25,Sub,,0,0,0,,{\fad(60,60)}{\fs104\c&H0033D7FF&}¡HUS HUS HUS!
+Dialogue: 0,0:00:27.00,0:00:28.85,Sub,,0,0,0,,{\fad(60,60)}¡Respawn y otra vez!
+Dialogue: 0,0:00:29.40,0:00:31.95,Sub,,0,0,0,,{\fad(60,60)}¿Quién cuida el pueblo esta noche?
+Dialogue: 0,0:00:32.00,0:00:33.45,Sub,,0,0,0,,{\fad(60,60)}{\fs104\c&H0033D7FF&}¡HUS HUS HUS!
+Dialogue: 0,0:00:33.60,0:00:35.15,Sub,,0,0,0,,{\fad(60,60)}{\fs104\c&H0033D7FF&}¡HUS HUS HUS!
+Dialogue: 0,0:00:39.00,0:00:41.65,Sub,,0,0,0,,{\fad(60,60)}Ahora ya sé lo que significa...
+Dialogue: 0,0:00:41.80,0:00:43.65,Sub,,0,0,0,,{\fad(60,60)}«Te toca a ti».
+Dialogue: 0,0:00:44.20,0:00:46.70,Ask,,0,0,0,,{\fad(250,0)}¿Y tú qué crees\Nque significa?
+Dialogue: 0,0:00:46.80,0:00:49.50,Cta,,0,0,0,,{\fscx40\fscy40\t(0,180,\fscx115\fscy115)\t(180,320,\fscx100\fscy100)}¡SUSCRÍBETE\NPARA VER MÁS!
