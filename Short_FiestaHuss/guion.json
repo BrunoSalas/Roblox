@@ -1,0 +1,16 @@
+{"titulo": "En este pueblo todos salen de fiesta… menos yo", "titulo_en": "Everybody goes out partying… except me", "episodio": "short",
+ "formato": "Huss Huss Huss (giro: la fiesta es para Max)", "protagonista": "Max",
+ "voz": "Kokoro TTS (Max em_alex, Leo em_santa, vecinos mezcla); subtítulos en inglés",
+ "reparto": {"Max": "fedora café, bufanda morada, gabardina; orgulloso", "Leo": "mejor amigo; infla 200 globos para el Spawn Day de Max", "Vecinos": "extras de la fiesta"},
+ "lineas": [
+  {"id": 1, "quien": "Max", "texto": "En este pueblo... todos salen de fiesta. Menos yo.", "tts": "En este pueblo... | todos salen de fiesta. | Menos yo.", "texto_en": "In this town… everybody goes out partying. Except me.", "vel": 0.86},
+  {"id": 2, "quien": "Max", "texto": "¿Quién entrena a estas horas?", "texto_en": "Who trains at this hour?", "vel": 0.92},
+  {"id": 3, "quien": "Max", "texto": "Llegó antes que yo.", "texto_en": "He beat me here.", "vel": 0.9},
+  {"id": 4, "quien": "Max", "texto": "Ese ritmo... es alguien que no se rinde.", "tts": "Ese ritmo... | es alguien que no se rinde.", "texto_en": "That rhythm… someone who never gives up.", "vel": 0.88},
+  {"id": 5, "quien": "Leo", "texto": "¿¡Max!? ¡Tenías que llegar en diez minutos!", "tts": "¿¡Max!? | ¡Tenías que llegar en diez minutos!", "texto_en": "Max?! You were supposed to show up in ten minutes!", "vel": 1.08},
+  {"id": 6, "quien": "Vecinos", "texto": "¡SORPRESA!", "texto_en": "SURPRISE!", "vel": 1.0},
+  {"id": 7, "quien": "Max", "texto": "...Sabía que era una trampa.", "texto_en": "…I knew it was a trap.", "vel": 0.9},
+  {"id": 8, "quien": "Leo", "texto": "No lo sabías.", "texto_en": "No, you didn't.", "vel": 0.95},
+  {"id": 10, "quien": "Max", "texto": "En este pueblo todos salen de fiesta. Hasta yo.", "tts": "En este pueblo todos salen de fiesta. | Hasta yo.", "texto_en": "In this town, everybody goes out partying. Even me.", "vel": 0.92},
+  {"id": 11, "quien": "Max", "texto": "¡Suscríbete para ver más!", "texto_en": "SUBSCRIBE FOR MORE!", "vel": 1.0}
+ ]}
