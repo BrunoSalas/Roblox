@@ -1,0 +1,96 @@
+{
+ "titulo": "Cuando robas el huevo MÁS GRANDE del servidor",
+ "titulo_en": "When you steal the BIGGEST egg in the server",
+ "episodio": "short",
+ "formato": "WHEN + tendencia Steal an Egg",
+ "protagonista": "Max",
+ "regla": "Lo más grande no siempre trae lo mejor: Max roba el huevo gigante y sale la mascota más diminuta",
+ "voz": "Piper es_MX-claude-high (TTS); subtítulos en inglés quemados",
+ "duracion_total": 47.6,
+ "textos_pantalla": [
+  {
+   "t0": 0.2,
+   "t1": 3.3,
+   "es": "CUANDO ROBAS EL HUEVO MÁS GRANDE DEL SERVIDOR",
+   "en": "WHEN YOU STEAL THE BIGGEST EGG IN THE SERVER"
+  },
+  {
+   "t0": 43.2,
+   "t1": 45.3,
+   "es": "¿Tú lo admitirías?",
+   "en": "Would YOU admit it?"
+  },
+  {
+   "t0": 45.3,
+   "t1": 47.6,
+   "es": "¡SUSCRÍBETE PARA VER MÁS!",
+   "en": "SUBSCRIBE FOR MORE!"
+  }
+ ],
+ "lineas": [
+  {
+   "id": 1,
+   "quien": "Max",
+   "inicio": 0.5,
+   "max": 1.0,
+   "texto": "Fácil.",
+   "texto_en": "Easy."
+  },
+  {
+   "id": 2,
+   "quien": "Max",
+   "inicio": 5.7,
+   "max": 2.9,
+   "texto": "Bueno... un poquito... menos fácil.",
+   "texto_en": "Okay... slightly... less easy."
+  },
+  {
+   "id": 3,
+   "quien": "Max",
+   "inicio": 10.5,
+   "max": 1.6,
+   "texto": "No. No. No.",
+   "texto_en": "Nope. Nope. Nope."
+  },
+  {
+   "id": 4,
+   "quien": "Max",
+   "inicio": 18.4,
+   "max": 1.9,
+   "texto": "No. Digas. Nada.",
+   "texto_en": "Don't. Say. Anything."
+  },
+  {
+   "id": 5,
+   "quien": "Max",
+   "inicio": 28.3,
+   "max": 1.4,
+   "texto": "...Valió la pena.",
+   "texto_en": "...Worth it."
+  },
+  {
+   "id": 6,
+   "quien": "Max",
+   "inicio": 38.7,
+   "max": 1.7,
+   "texto": "...Ese era el plan.",
+   "texto_en": "...That was the plan."
+  },
+  {
+   "id": 7,
+   "quien": "Max",
+   "inicio": 43.4,
+   "max": 1.6,
+   "texto": "¿Tú lo admitirías?",
+   "texto_en": "Would YOU admit it?"
+  },
+  {
+   "id": 8,
+   "quien": "Max",
+   "inicio": 45.5,
+   "max": 1.8,
+   "texto": "¡Suscríbete para ver más!",
+   "texto_en": "Subscribe for more!"
+  }
+ ]
+}

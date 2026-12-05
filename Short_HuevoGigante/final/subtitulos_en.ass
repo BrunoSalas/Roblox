@@ -1,0 +1,24 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Archivo Black,78,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,6,2,2,70,120,560,1
+Style: Top,Archivo Black,92,&H0033D7FF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,2,0,1,8,3,8,60,60,240,1
+Style: Cta,Archivo Black,118,&H0033D7FF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,2,0,1,9,4,8,60,60,250,1
+Style: Ask,Archivo Black,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,7,3,8,80,80,230,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.20,0:00:03.30,Top,,0,0,0,,{\fad(80,250)}WHEN YOU STEAL\NTHE BIGGEST EGG\NIN THE SERVER
+Dialogue: 0,0:00:00.50,0:00:01.85,Sub,,0,0,0,,{\fad(60,60)}Easy.
+Dialogue: 0,0:00:05.70,0:00:08.95,Sub,,0,0,0,,{\fad(60,60)}Okay... slightly... less easy.
+Dialogue: 0,0:00:10.50,0:00:12.45,Sub,,0,0,0,,{\fad(60,60)}Nope. Nope. Nope.
+Dialogue: 0,0:00:18.40,0:00:20.65,Sub,,0,0,0,,{\fad(60,60)}Don't. Say. Anything.
+Dialogue: 0,0:00:28.30,0:00:30.05,Sub,,0,0,0,,{\fad(60,60)}...Worth it.
+Dialogue: 0,0:00:38.70,0:00:40.75,Sub,,0,0,0,,{\fad(60,60)}...That was the plan.
+Dialogue: 0,0:00:43.20,0:00:45.30,Ask,,0,0,0,,{\fad(250,0)}Would YOU\Nadmit it?
+Dialogue: 0,0:00:45.30,0:00:47.60,Cta,,0,0,0,,{\fscx40\fscy40\t(0,180,\fscx115\fscy115)\t(180,320,\fscx100\fscy100)}SUBSCRIBE\NFOR MORE!
