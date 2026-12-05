@@ -1,0 +1,191 @@
+{
+ "titulo": "En este pueblo, todos salen de fiesta... menos yo",
+ "titulo_en": "In this town, everyone parties... except me",
+ "episodio": "short",
+ "formato": "In This Town + meme HUS HUS HUS",
+ "protagonista": "Max",
+ "regla": "El pueblo vive de fiesta; Max entrena fútbol solo (hus hus hus) y gana el partido que salva la fiesta",
+ "voz": "Piper es_MX-claude-high (TTS); subtítulos en inglés quemados",
+ "duracion_total": 52.5,
+ "textos_pantalla": [
+  {
+   "t0": 0.3,
+   "t1": 2.3,
+   "es": "EN ESTE PUEBLO TODOS SALEN DE FIESTA...",
+   "en": "IN THIS TOWN, EVERYONE PARTIES..."
+  },
+  {
+   "t0": 2.4,
+   "t1": 3.9,
+   "es": "...MENOS YO",
+   "en": "...EXCEPT ME"
+  },
+  {
+   "t0": 20.0,
+   "t1": 24.0,
+   "es": "PARTIDO: PUEBLO vs CIUDAD - EL QUE PIERDA SE QUEDA SIN FIESTA",
+   "en": "TOWN vs CITY - LOSER LOSES THE PARTY"
+  },
+  {
+   "t0": 29.9,
+   "t1": 31.7,
+   "es": "PUEBLO 0 - 3 CIUDAD",
+   "en": "TOWN 0 - 3 CITY"
+  },
+  {
+   "t0": 39.3,
+   "t1": 41.0,
+   "es": "PUEBLO 4 - 3 CIUDAD",
+   "en": "TOWN 4 - 3 CITY"
+  },
+  {
+   "t0": 47.8,
+   "t1": 50.0,
+   "es": "¿Tú te quedarías en la fiesta?",
+   "en": "Would YOU stay at the party?"
+  },
+  {
+   "t0": 50.0,
+   "t1": 52.5,
+   "es": "¡SUSCRÍBETE PARA VER MÁS!",
+   "en": "SUBSCRIBE FOR MORE!"
+  }
+ ],
+ "lineas": [
+  {
+   "id": 1,
+   "quien": "Max",
+   "inicio": 0.3,
+   "max": 2.0,
+   "texto": "En este pueblo, todos salen de fiesta...",
+   "texto_en": "In this town, everyone goes out partying...",
+   "duracion": 1.98
+  },
+  {
+   "id": 2,
+   "quien": "Max",
+   "inicio": 2.4,
+   "max": 1.3,
+   "texto": "...menos yo.",
+   "texto_en": "...except me.",
+   "duracion": 0.68
+  },
+  {
+   "id": 3,
+   "quien": "Max",
+   "inicio": 5.0,
+   "max": 2.6,
+   "texto": "Hus hus hus. Hus hus hus.",
+   "texto_en": "Huss huss huss. Huss huss huss.",
+   "duracion": 1.64
+  },
+  {
+   "id": 4,
+   "quien": "Max",
+   "inicio": 9.0,
+   "max": 2.6,
+   "texto": "Hus hus hus. Hus hus hus.",
+   "texto_en": "Huss huss huss. Huss huss huss.",
+   "duracion": 1.53
+  },
+  {
+   "id": 5,
+   "quien": "Max",
+   "inicio": 12.6,
+   "max": 1.6,
+   "texto": "Se burlaban de mí.",
+   "texto_en": "They laughed at me.",
+   "duracion": 0.98
+  },
+  {
+   "id": 6,
+   "quien": "Max",
+   "inicio": 16.6,
+   "max": 2.4,
+   "texto": "Hus hus hus.",
+   "texto_en": "Huss huss huss.",
+   "duracion": 0.84
+  },
+  {
+   "id": 7,
+   "quien": "Max",
+   "inicio": 20.2,
+   "max": 2.6,
+   "texto": "Hasta que llegó el partido más importante.",
+   "texto_en": "Until the most important match came.",
+   "duracion": 2.23
+  },
+  {
+   "id": 8,
+   "quien": "Max",
+   "inicio": 32.0,
+   "max": 1.6,
+   "texto": "¡Hus hus hus!",
+   "texto_en": "HUSS HUSS HUSS!",
+   "duracion": 0.74
+  },
+  {
+   "id": 9,
+   "quien": "Max",
+   "inicio": 33.8,
+   "max": 1.6,
+   "texto": "¡Hus hus hus!",
+   "texto_en": "HUSS HUSS HUSS!",
+   "duracion": 0.65
+  },
+  {
+   "id": 10,
+   "quien": "Max",
+   "inicio": 35.7,
+   "max": 1.6,
+   "texto": "¡HUS HUS HUS!",
+   "texto_en": "HUSS HUSS HUSS!",
+   "duracion": 0.67
+  },
+  {
+   "id": 11,
+   "quien": "Max",
+   "inicio": 39.3,
+   "max": 1.4,
+   "texto": "¡Goool!",
+   "texto_en": "GOOOAL!",
+   "duracion": 0.45
+  },
+  {
+   "id": 12,
+   "quien": "Max",
+   "inicio": 41.6,
+   "max": 2.0,
+   "texto": "Ahora la fiesta es por mí.",
+   "texto_en": "Now the party is for me.",
+   "duracion": 1.49
+  },
+  {
+   "id": 13,
+   "quien": "Max",
+   "inicio": 46.1,
+   "max": 2.4,
+   "texto": "Hus hus hus.",
+   "texto_en": "Huss huss huss.",
+   "duracion": 0.84
+  },
+  {
+   "id": 14,
+   "quien": "Max",
+   "inicio": 47.8,
+   "max": 2.0,
+   "texto": "¿Tú te quedarías en la fiesta?",
+   "texto_en": "Would you stay at the party?",
+   "duracion": 1.58
+  },
+  {
+   "id": 15,
+   "quien": "Max",
+   "inicio": 50.0,
+   "max": 1.8,
+   "texto": "¡Suscríbete para ver más!",
+   "texto_en": "Subscribe for more!",
+   "duracion": 1.36
+  }
+ ]
+}
