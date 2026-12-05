@@ -123,12 +123,15 @@ Copia `Director_plantilla.lua` y `Camara_plantilla.lua`, instálalos (`ServerScr
 - **Caras** (SurfaceGui en un plano soldado a la cabeza; sirve en cabezas clásicas): `Caras.poner(m, "feliz|normal|sorpresa|sospecha|preocupado|miedo|decidido")`, `Caras.parpadear(m, bool)`.
 - **Desarme de Max:** `RequiresNeck = false`, estado Dead apagado, destruir Motor6D/Welds y dar velocidades; reaparece clonando de Reparto con un anillo de neón.
 - **Reglas de posición (evitan rehacer):** ningún extra a menos de 4 studs de una marca de Max ni sobre la línea cámara→sujeto; en anillos de vecinos deja un hueco donde actúa Max; piezas planas sobre el suelo nunca coplanares con él (súbelas 0.02–0.1 para que no parpadeen).
+- **Cero choques (OBLIGATORIO antes de grabar):** ningún personaje atraviesa a otro personaje ni al entorno (paredes, puertas, setos, globos, muebles), ni queda bajo el piso. Usa la revisión automática de la escena (`E.revisar`, como en `Escena_RigFiesta.lua` / `Revisar_Fiesta.lua`) con paso de 0.05 s y corrige hasta que diga **CHOQUES 0** y **CAMARA problemas 0**. Cuerpos articulados: cuenta ~4 studs de ancho con brazos; deja ≥4 studs entre personajes con brazos en alto y pasillos de ≥4 studs. Si un personaje sale por una puerta junto a otro, el que espera da un paso al costado.
+- **Estado inicial:** cada pieza móvil del set guarda su `CFrame` original en un atributo `CF0` al construirse, y la escena parte siempre de ahí (la revisión en modo edición deja piezas movidas).
+- **Vidrio:** no uses material `Glass` en ventanas por las que mira la cámara: oculta las caras (SurfaceGui) de los personajes detrás. Usa `SmoothPlastic` transparente.
 - **Cámara:** CameraType Scriptable desde el primer cuadro, CoreGui y cursor apagados, personaje propio destruido. Vertical a resolución completa girando la cámara: `CFrame.lookAt(pos, objetivo) * CFrame.Angles(0, 0, rad(90 + dutch))`; compón para cuadro alto (sujeto centrado, cabeza en el tercio superior).
 - **Marcas:** cuadro **verde** antes de T0; al terminar, **tarjeta negra con "CONTINUARÁ..."** (TextLabel FredokaOne blanco, `Rotation = 90`, tamaño `(alto*0.85, ancho*0.16)`): es la marca de fin y el cierre del video.
 
 ## Paso 5 — Prueba rápida (una ronda)
 
-Ctrl+S → Play → en un solo `computer_batch`, zooms de la vista a escala 0.35 cada ~1.5 s (dos lotes cubren 56 s) + zoom a la Salida. Busca pies hundidos o flotando, solapes, alguien tapando al sujeto, cámara dentro de paredes, cuadros vacíos u oscuros. Confirma `READY T0 fijado`, todas las `SHOT` y `DONE` sin errores. Detén Play, corrige con parches y repite solo lo afectado.
+Primero la revisión de choques (debe dar CHOQUES 0 y CAMARA problemas 0). Luego Ctrl+S → Play → en un solo `computer_batch`, zooms de la vista a escala 0.35 cada ~1.5 s (dos lotes cubren 56 s) + zoom a la Salida. Revisa que las caras se vean en cada plano (de frente o 3/4, nunca la nuca). Busca pies hundidos o flotando, solapes, alguien tapando al sujeto, cámara dentro de paredes, cuadros vacíos u oscuros. Confirma `READY T0 fijado`, todas las `SHOT` y `DONE` sin errores. Detén Play, corrige con parches y repite solo lo afectado.
 
 ## Paso 6 — Grabar con OBS
 
@@ -145,7 +148,7 @@ Ctrl+S → Play → en un solo `computer_batch`, zooms de la vista a escala 0.35
 3. Del cuadro verde a tamaño completo saca el rectángulo de la vista (bbox del verde). Recorte 9:16 centrado: `CW = round(alto_vista / 0.5625)`, `CX = x0 + (ancho_vista − CW)/2` (de paso quita los botones de Roblox de la esquina).
 4. `python3 post.py toma.mkv F0 FN CX CY CW CH`: corta, `transpose=2` (cielo a la derecha → arriba; verifícalo con un cuadro), 1080x1920 a 30 fps, música y efectos generados por código (lista `EFECTOS` con los tiempos reales del Director; nunca audio de Roblox fuera de Roblox), subtítulos ASS (Archivo Black blanca con borde, centro-bajo fuera de los botones de YouTube; reglas arriba en amarillo; pregunta final al centro; al final el llamado "SUBSCRIBE FOR MORE!" con la voz en español "¡Suscríbete para ver más!", ver regla 5 del universo) + `subtitulos_en.srt`, y 2.6 s de tarjeta "CONTINUARÁ..." con "TO BE CONTINUED..." debajo. Con voz real: voz por línea; si fue improvisada, pide la transcripción (Whisper o CapCut), no inventes subtítulos.
 5. Revisa una tira de 9 cuadros (gancho, reglas, desarme, respawn, giro, final, tarjeta).
-6. Versión de entrega ≤ 25 MB (`-crf 21 -maxrate 3200k -bufsize 6400k`; el puente no sube más de 25 MB): súbela a `final\short_final.mp4` (+ `.srt`, `.ass`, `post.py`) con device_commit_files y envíala al chat.
+6. Versión de entrega ≤ 25 MB (`-crf 21 -maxrate 3200k -bufsize 6400k`; el puente no sube más de 25 MB): súbela a `final\short_final.mp4` (+ `.srt`, `.ass`, `post.py`) con device_commit_files y envíala al chat **junto con la miniatura** (ver Paso 8).
 
 ## Paso 8 — Guardar y cerrar
 
@@ -172,7 +175,10 @@ Ctrl+S → Play → en un solo `computer_batch`, zooms de la vista a escala 0.35
      - Después restaura el lugar: detén Play y en Edit devuelve las piezas, la luz y los scripts a su estado original. Borra los actores temporales y no guardes el `.rbxl`.
      - Encima pon 2–4 palabras grandes en el tercio superior (Arial Black, blanco o amarillo con borde negro grueso) que no repitan el título. Deja libre el tercio inferior, donde YouTube pone sus botones.
      - Verifica tamaño, dimensiones y peso con Python antes de entregarla, y envíala al chat junto al video.
+     - **Pasar la miniatura (SIEMPRE):** cada video que se genere se entrega con su miniatura. En el mensaje final manda `final\short_final.mp4` y `final\miniatura.jpg` juntos en el mismo envío de archivos (SendUserFile), además de guardarlos en `final\`. Un video sin su miniatura enviada al chat no está terminado.
+     - Si no hay forma de capturar la pantalla con PowerShell, arma la pose de la miniatura en Play con su propia cámara fija, grábala unos segundos con OBS y saca el cuadro de esa toma (sigue siendo una pose creada para la miniatura, no un cuadro del video).
 - **No publiques nada** en YouTube, TikTok ni Roblox sin pedido explícito.
+- **Entrega final al chat:** video + miniatura + título/descripción, siempre juntos.
 
 ## Reglas generales
 
