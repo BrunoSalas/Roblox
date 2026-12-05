@@ -1,0 +1,458 @@
+[
+ {
+  "n": 1,
+  "t0": 0,
+  "t1": 0.9,
+  "dur": 0.9,
+  "cuadro": "Cielo -> Max cayendo hacia el pueblo (cenital desde arriba)",
+  "mov": "in"
+ },
+ {
+  "n": 2,
+  "t0": 0.9,
+  "t1": 1.8,
+  "dur": 0.9,
+  "cuadro": "Max se estrella en la plaza y se desarma en piezas",
+  "mov": "snap"
+ },
+ {
+  "n": 3,
+  "t0": 1.8,
+  "t1": 3.0,
+  "dur": 1.2,
+  "cuadro": "General del pueblo: vecinos con un '1' blanco sobre la cabeza",
+  "mov": "out"
+ },
+ {
+  "n": 4,
+  "t0": 3.0,
+  "t1": 3.8,
+  "dur": 0.8,
+  "cuadro": "Anillo de neon: Max reaparece",
+  "mov": "in"
+ },
+ {
+  "n": 5,
+  "t0": 3.8,
+  "t1": 4.75,
+  "dur": 0.95,
+  "cuadro": "Primer plano de Max: '∞' sobre el casco, pulgar a camara",
+  "mov": "still"
+ },
+ {
+  "n": 6,
+  "t0": 4.75,
+  "t1": 5.6,
+  "dur": 0.85,
+  "cuadro": "Cara del Vecino1 con su '1'",
+  "mov": "in"
+ },
+ {
+  "n": 7,
+  "t0": 5.6,
+  "t1": 6.4,
+  "dur": 0.8,
+  "cuadro": "Cara de la Panadera con su '1'",
+  "mov": "in"
+ },
+ {
+  "n": 8,
+  "t0": 6.4,
+  "t1": 7.3,
+  "dur": 0.9,
+  "cuadro": "Cara del Cartero con su '1' (dutch)",
+  "mov": "in"
+ },
+ {
+  "n": 9,
+  "t0": 7.3,
+  "t1": 8.4,
+  "dur": 1.1,
+  "cuadro": "Fila de vecinos mirando a Max con sus '1'",
+  "mov": "out"
+ },
+ {
+  "n": 10,
+  "t0": 8.4,
+  "t1": 9.3,
+  "dur": 0.9,
+  "cuadro": "Vecino caminando lentisimo por la acera",
+  "mov": "in"
+ },
+ {
+  "n": 11,
+  "t0": 9.3,
+  "t1": 10.2,
+  "dur": 0.9,
+  "cuadro": "Ninos sentados quietos junto a una pelota",
+  "mov": "still"
+ },
+ {
+  "n": 12,
+  "t0": 10.2,
+  "t1": 11.0,
+  "dur": 0.8,
+  "cuadro": "Parque: trampolin con cinta amarilla",
+  "mov": "in"
+ },
+ {
+  "n": 13,
+  "t0": 11.0,
+  "t1": 11.9,
+  "dur": 0.9,
+  "cuadro": "Detalle: candado y cartel 'CLOSED' en el trampolin",
+  "mov": "snap"
+ },
+ {
+  "n": 14,
+  "t0": 11.9,
+  "t1": 13.6,
+  "dur": 1.7,
+  "cuadro": "El trampolin solo, polvo, el pueblo de fondo",
+  "mov": "out"
+ },
+ {
+  "n": 15,
+  "t0": 13.6,
+  "t1": 14.6,
+  "dur": 1.0,
+  "cuadro": "Abuela Tuca en la mecedora con TRES cascos apilados",
+  "mov": "in"
+ },
+ {
+  "n": 16,
+  "t0": 14.6,
+  "t1": 15.5,
+  "dur": 0.9,
+  "cuadro": "Cara de la Abuela con los cascos",
+  "mov": "still"
+ },
+ {
+  "n": 17,
+  "t0": 15.5,
+  "t1": 16.6,
+  "dur": 1.1,
+  "cuadro": "Cartero caminando a paso de tortuga con su bolsa",
+  "mov": "in"
+ },
+ {
+  "n": 18,
+  "t0": 16.6,
+  "t1": 17.6,
+  "dur": 1.0,
+  "cuadro": "Detalle: los pies del Cartero avanzando",
+  "mov": "whip"
+ },
+ {
+  "n": 19,
+  "t0": 17.6,
+  "t1": 18.6,
+  "dur": 1.0,
+  "cuadro": "Max cae del techo de una casa",
+  "mov": "in"
+ },
+ {
+  "n": 20,
+  "t0": 18.6,
+  "t1": 19.4,
+  "dur": 0.8,
+  "cuadro": "Max se desarma en el suelo",
+  "mov": "snap"
+ },
+ {
+  "n": 21,
+  "t0": 19.4,
+  "t1": 20.3,
+  "dur": 0.9,
+  "cuadro": "Reaparece, se sacude el casco",
+  "mov": "in"
+ },
+ {
+  "n": 22,
+  "t0": 20.3,
+  "t1": 21.2,
+  "dur": 0.9,
+  "cuadro": "Vecinos con cara de sospecha (dutch)",
+  "mov": "in"
+ },
+ {
+  "n": 23,
+  "t0": 21.2,
+  "t1": 22.2,
+  "dur": 1.0,
+  "cuadro": "Cara de la Panadera: sospecha",
+  "mov": "still"
+ },
+ {
+  "n": 24,
+  "t0": 22.2,
+  "t1": 23.2,
+  "dur": 1.0,
+  "cuadro": "Max: pulgar a camara, '¡Respawn y otra vez!'",
+  "mov": "in"
+ },
+ {
+  "n": 25,
+  "t0": 23.2,
+  "t1": 24.2,
+  "dur": 1.0,
+  "cuadro": "Plano general: nadie se mueve, silencio",
+  "mov": "out"
+ },
+ {
+  "n": 26,
+  "t0": 24.2,
+  "t1": 25.2,
+  "dur": 1.0,
+  "cuadro": "Grillo / farol: silencio incomodo, Max baja el pulgar",
+  "mov": "still"
+ },
+ {
+  "n": 27,
+  "t0": 25.2,
+  "t1": 26.2,
+  "dur": 1.0,
+  "cuadro": "Alcalde sube al escenario con megafono",
+  "mov": "in"
+ },
+ {
+  "n": 28,
+  "t0": 26.2,
+  "t1": 27.2,
+  "dur": 1.0,
+  "cuadro": "Cartel 'TOWN PARTY - OLD BRIDGE'",
+  "mov": "snap"
+ },
+ {
+  "n": 29,
+  "t0": 27.2,
+  "t1": 28.3,
+  "dur": 1.1,
+  "cuadro": "El puente viejo de madera sobre el rio, con guirnaldas",
+  "mov": "in"
+ },
+ {
+  "n": 30,
+  "t0": 28.3,
+  "t1": 29.7,
+  "dur": 1.4,
+  "cuadro": "Vecinos caminando lento hacia el puente",
+  "mov": "out"
+ },
+ {
+  "n": 31,
+  "t0": 29.7,
+  "t1": 30.6,
+  "dur": 0.9,
+  "cuadro": "Fiesta en el puente: vecinos con cheer",
+  "mov": "in"
+ },
+ {
+  "n": 32,
+  "t0": 30.6,
+  "t1": 31.5,
+  "dur": 0.9,
+  "cuadro": "Detalle: tabla del puente con grieta",
+  "mov": "in"
+ },
+ {
+  "n": 33,
+  "t0": 31.5,
+  "t1": 32.8,
+  "dur": 1.3,
+  "cuadro": "Cara de Max: preocupado",
+  "mov": "still"
+ },
+ {
+  "n": 34,
+  "t0": 32.8,
+  "t1": 33.4,
+  "dur": 0.6,
+  "cuadro": "¡CRAC! el puente se parte (shake, whip)",
+  "mov": "whip"
+ },
+ {
+  "n": 35,
+  "t0": 33.4,
+  "t1": 34.4,
+  "dur": 1.0,
+  "cuadro": "Tablas caen al agua (cenital)",
+  "mov": "out"
+ },
+ {
+  "n": 36,
+  "t0": 34.4,
+  "t1": 35.4,
+  "dur": 1.0,
+  "cuadro": "Vecinos colgando de la baranda, pies al aire (dutch)",
+  "mov": "in"
+ },
+ {
+  "n": 37,
+  "t0": 35.4,
+  "t1": 36.4,
+  "dur": 1.0,
+  "cuadro": "Los '1' parpadean en rojo",
+  "mov": "snap"
+ },
+ {
+  "n": 38,
+  "t0": 36.4,
+  "t1": 37.9,
+  "dur": 1.5,
+  "cuadro": "Cara de la Abuela colgando: miedo",
+  "mov": "in"
+ },
+ {
+  "n": 39,
+  "t0": 37.9,
+  "t1": 38.8,
+  "dur": 0.9,
+  "cuadro": "Max corre hacia el parque",
+  "mov": "in"
+ },
+ {
+  "n": 40,
+  "t0": 38.8,
+  "t1": 39.7,
+  "dur": 0.9,
+  "cuadro": "Max tropieza con una piedra",
+  "mov": "snap"
+ },
+ {
+  "n": 41,
+  "t0": 39.7,
+  "t1": 40.6,
+  "dur": 0.9,
+  "cuadro": "Max se desarma en el camino",
+  "mov": "out"
+ },
+ {
+  "n": 42,
+  "t0": 40.6,
+  "t1": 41.3,
+  "dur": 0.7,
+  "cuadro": "Anillo de neon, reaparece",
+  "mov": "in"
+ },
+ {
+  "n": 43,
+  "t0": 41.3,
+  "t1": 42.0,
+  "dur": 0.7,
+  "cuadro": "Max se sacude el casco, decidido",
+  "mov": "still"
+ },
+ {
+  "n": 44,
+  "t0": 42.0,
+  "t1": 42.9,
+  "dur": 0.9,
+  "cuadro": "Max empuja el trampolin, ruedas giran",
+  "mov": "in"
+ },
+ {
+  "n": 45,
+  "t0": 42.9,
+  "t1": 43.8,
+  "dur": 0.9,
+  "cuadro": "Trampolin llega debajo del puente",
+  "mov": "out"
+ },
+ {
+  "n": 46,
+  "t0": 43.8,
+  "t1": 44.6,
+  "dur": 0.8,
+  "cuadro": "Abuela se suelta (cenital)",
+  "mov": "in"
+ },
+ {
+  "n": 47,
+  "t0": 44.6,
+  "t1": 45.7,
+  "dur": 1.1,
+  "cuadro": "Abuela rebota en el trampolin, cara feliz",
+  "mov": "snap"
+ },
+ {
+  "n": 48,
+  "t0": 45.7,
+  "t1": 46.8,
+  "dur": 1.1,
+  "cuadro": "Vecinos rebotando uno tras otro",
+  "mov": "in"
+ },
+ {
+  "n": 49,
+  "t0": 46.8,
+  "t1": 47.8,
+  "dur": 1.0,
+  "cuadro": "Atardecer/noche: todo el pueblo saltando en el trampolin",
+  "mov": "out"
+ },
+ {
+  "n": 50,
+  "t0": 47.8,
+  "t1": 48.8,
+  "dur": 1.0,
+  "cuadro": "Caras felices rebotando",
+  "mov": "in"
+ },
+ {
+  "n": 51,
+  "t0": 48.8,
+  "t1": 49.8,
+  "dur": 1.0,
+  "cuadro": "Max mira, sonrie",
+  "mov": "still"
+ },
+ {
+  "n": 52,
+  "t0": 49.8,
+  "t1": 50.8,
+  "dur": 1.0,
+  "cuadro": "Manana: Max se despierta en la plaza",
+  "mov": "in"
+ },
+ {
+  "n": 53,
+  "t0": 50.8,
+  "t1": 51.6,
+  "dur": 0.8,
+  "cuadro": "Detalle: sobre su casco el '∞'...",
+  "mov": "in"
+ },
+ {
+  "n": 54,
+  "t0": 51.6,
+  "t1": 52.6,
+  "dur": 1.0,
+  "cuadro": "...cambia a '1' (golpe)",
+  "mov": "snap"
+ },
+ {
+  "n": 55,
+  "t0": 52.6,
+  "t1": 54.9,
+  "dur": 2.3,
+  "cuadro": "Cara de Max: sorpresa, camara sube al cielo (loop)",
+  "mov": "out"
+ },
+ {
+  "n": 56,
+  "t0": 54.9,
+  "t1": 56.2,
+  "dur": 1.3,
+  "cuadro": "Max hace pulgar a camara: SUBSCRIBE FOR MORE!",
+  "mov": "in"
+ },
+ {
+  "n": 57,
+  "t0": 56.2,
+  "t1": 57.5,
+  "dur": 1.3,
+  "cuadro": "Camara sube al cielo (loop con el plano 1)",
+  "mov": "out"
+ }
+]

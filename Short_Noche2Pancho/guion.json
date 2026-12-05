@@ -1,0 +1,27 @@
+{
+ "titulo": "Noche 2 de 99: que no se apague el fuego",
+ "titulo_en": "Night 2 of 99: Keep the fire alive",
+ "episodio": "short",
+ "serie": "99 Nights con Max y Pancho (secuela de Short_CiervoPancho)",
+ "protagonista": "Max",
+ "regla": "Si el fuego se apaga, vienen los lobos",
+ "voz": "Piper es_MX-claude-high (TTS), tono 1.06; subtítulos en inglés",
+ "cierre": "amanecer, Night 3 of 99, pregunta + llamado a suscribirse",
+ "duracion_total": 40.0,
+ "textos_pantalla": [
+  {"t0": 0.15, "t1": 2.5, "en": "NIGHT 2 OF 99"},
+  {"t0": 2.6, "t1": 5.8, "en": "RULE: IF THE FIRE DIES, THEY COME"},
+  {"t0": 34.0, "t1": 35.4, "en": "NIGHT 3 OF 99"},
+  {"t0": 35.4, "t1": 37.6, "en": "Should Max share the fire with the wolf?"},
+  {"t0": 37.6, "t1": 40.0, "en": "SUBSCRIBE FOR MORE!"}
+ ],
+ "lineas": [
+  {"id": 1, "quien": "Max", "inicio": 2.6, "texto": "Regla del bosque: si el fuego se apaga... vienen ellos.", "texto_en": "Forest rule: if the fire dies... they come."},
+  {"id": 2, "quien": "Max", "inicio": 6.2, "texto": "Solo necesito leña. Fácil.", "texto_en": "I just need firewood. Easy."},
+  {"id": 3, "quien": "Max", "inicio": 11.5, "texto": "Pancho, tú vigila el fuego. ¿Trato?", "texto_en": "Pancho, you watch the fire. Deal?"},
+  {"id": 4, "quien": "Max", "inicio": 16.9, "texto": "¿Pancho? Dime que esos ojos son tuyos.", "texto_en": "...Pancho? Tell me those eyes are yours."},
+  {"id": 5, "quien": "Max", "inicio": 21.8, "texto": "¡Respawn y otra vez!", "texto_en": "Respawn and try again!"},
+  {"id": 6, "quien": "Max", "inicio": 31.3, "texto": "Ok... tú eres el genio.", "texto_en": "Ok... you're the genius."},
+  {"id": 7, "quien": "Max", "inicio": 37.6, "texto": "¡Suscríbete para la próxima noche!", "texto_en": "SUBSCRIBE FOR MORE!"}
+ ]
+}

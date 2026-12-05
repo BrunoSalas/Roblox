@@ -1,0 +1,174 @@
+{
+ "titulo": "En este pueblo, todos tienen un solo respawn",
+ "titulo_en": "In this town, everyone gets ONE respawn",
+ "episodio": "short",
+ "formato": "In This Town (tendencia >1M)",
+ "protagonista": "Max",
+ "regla": "Cada vecino tiene un solo respawn; Max tiene infinitos",
+ "voz": "Piper es_MX-claude-high (TTS), tono 1.06; subtítulos en español",
+ "duracion_total": 57.5,
+ "textos_pantalla": [
+  {
+   "t0": 0.3,
+   "t1": 3.0,
+   "en": "IN THIS TOWN, EVERYONE GETS ONE RESPAWN",
+   "es": "EN ESTE PUEBLO, TODOS TIENEN UN SOLO RESPAWN"
+  },
+  {
+   "t0": 42.6,
+   "t1": 45.8,
+   "en": "RULE: FALLING IS OK IF SOMEONE CATCHES YOU",
+   "es": "REGLA: CAER ESTÁ BIEN SI ALGUIEN TE ATRAPA"
+  },
+  {
+   "t0": 52.8,
+   "t1": 54.9,
+   "en": "What would YOU do with only one respawn?",
+   "es": "¿Qué harías tú con un solo respawn?"
+  },
+  {
+   "t0": 55.0,
+   "t1": 57.5,
+   "en": "SUBSCRIBE FOR MORE!",
+   "es": "¡SUSCRÍBETE PARA VER MÁS!"
+  }
+ ],
+ "lineas": [
+  {
+   "id": 1,
+   "quien": "Max",
+   "inicio": 0.3,
+   "duracion": 2.69,
+   "texto": "En este pueblo, todos nacen con un solo respawn.",
+   "texto_en": "In this town, everyone is born with one respawn."
+  },
+  {
+   "id": 2,
+   "quien": "Max",
+   "inicio": 3.15,
+   "duracion": 1.6,
+   "texto": "Yo tengo infinitos.",
+   "texto_en": "I have infinite."
+  },
+  {
+   "id": 3,
+   "quien": "Max",
+   "inicio": 5.0,
+   "duracion": 3.24,
+   "texto": "Aquí cada vecino lleva su número en la cabeza: un uno.",
+   "texto_en": "Every neighbor wears their number: a one."
+  },
+  {
+   "id": 4,
+   "quien": "Max",
+   "inicio": 8.45,
+   "duracion": 5.09,
+   "texto": "Por eso nadie corre, nadie salta, y el trampolín del parque está cerrado desde siempre.",
+   "texto_en": "So nobody runs, nobody jumps... and the park trampoline has been closed forever."
+  },
+  {
+   "id": 5,
+   "quien": "Max",
+   "inicio": 13.75,
+   "duracion": 3.82,
+   "texto": "La Abuela Tuca usa tres cascos. El Cartero reparte a dos por hora.",
+   "texto_en": "Grandma Tuca wears three helmets. The mailman walks at 2 mph."
+  },
+  {
+   "id": 6,
+   "quien": "Max",
+   "inicio": 17.8,
+   "duracion": 4.39,
+   "texto": "Y a mí, que me caigo veinte veces al día, me miran como si hiciera trampa.",
+   "texto_en": "And me? I fall twenty times a day. They look at me like I'm cheating."
+  },
+  {
+   "id": 7,
+   "quien": "Max",
+   "inicio": 22.4,
+   "duracion": 2.48,
+   "texto": "¡Respawn y otra vez!... y nadie aplaude.",
+   "texto_en": "Respawn and try again!... nobody claps."
+  },
+  {
+   "id": 8,
+   "quien": "Max",
+   "inicio": 25.3,
+   "duracion": 4.46,
+   "texto": "Hasta que un día, el Alcalde organiza la fiesta del pueblo en el puente viejo.",
+   "texto_en": "Until one day, the Mayor threw the town party on the old bridge."
+  },
+  {
+   "id": 9,
+   "quien": "Max",
+   "inicio": 30.0,
+   "duracion": 2.64,
+   "texto": "Todos celebran. Solo yo escucho que cruje.",
+   "texto_en": "Everyone celebrates. Only I hear it creak."
+  },
+  {
+   "id": 10,
+   "quien": "Max",
+   "inicio": 32.9,
+   "duracion": 4.96,
+   "texto": "¡Crac! Se rompe. Todos quedan colgando. Si caen, se acabó su único respawn.",
+   "texto_en": "CRACK. Everyone's hanging. If they fall, that's their only respawn."
+  },
+  {
+   "id": 11,
+   "quien": "Max",
+   "inicio": 38.1,
+   "duracion": 2.48,
+   "texto": "Corro al trampolín... me tropiezo, me desarmo.",
+   "texto_en": "I run for the trampoline... trip... fall apart."
+  },
+  {
+   "id": 12,
+   "quien": "Max",
+   "inicio": 40.8,
+   "duracion": 1.22,
+   "texto": "¡Respawn y otra vez!",
+   "texto_en": "Respawn and try again!"
+  },
+  {
+   "id": 13,
+   "quien": "Max",
+   "inicio": 42.3,
+   "duracion": 3.4,
+   "texto": "Lo empujo justo debajo. Uno a uno, se sueltan... y rebotan.",
+   "texto_en": "I push it right underneath. One by one, they let go... and bounce."
+  },
+  {
+   "id": 14,
+   "quien": "Max",
+   "inicio": 46.0,
+   "duracion": 3.6,
+   "texto": "Esa noche, el pueblo con un solo respawn... saltó por primera vez.",
+   "texto_en": "That night, the one-respawn town... jumped for the first time."
+  },
+  {
+   "id": 15,
+   "quien": "Max",
+   "inicio": 49.9,
+   "duracion": 2.38,
+   "texto": "Pero esta mañana, mi número dice... uno.",
+   "texto_en": "But this morning, my number says... one."
+  },
+  {
+   "id": 16,
+   "quien": "Max",
+   "inicio": 52.8,
+   "duracion": 1.98,
+   "texto": "¿Qué harías tú con un solo respawn?",
+   "texto_en": "What would YOU do with only one respawn?"
+  },
+  {
+   "id": 17,
+   "quien": "Max",
+   "inicio": 55.0,
+   "duracion": 1.42,
+   "texto": "¡Suscríbete para ver más!",
+   "texto_en": "SUBSCRIBE FOR MORE!"
+  }
+ ]
+}
