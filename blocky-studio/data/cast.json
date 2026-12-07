@@ -1,0 +1,142 @@
+{
+ "max": {
+  "skin": "#f0c49c",
+  "hair": {
+   "style": "explorerHat",
+   "color": "#6e462a",
+   "hat": "#845a3c",
+   "band": "#7630b0"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "explorer",
+    "color": "#8a5a3a",
+    "lapel": "#543828",
+    "shirt": "#341c4a",
+    "buttons": "#e8b63e",
+    "stud": "#f8f8f8",
+    "belt": "#2d1e18"
+   },
+   "sleeves": {
+    "color": "#8a5a3a",
+    "cuff": "#543828"
+   },
+   "legs": {
+    "color": "#7c543a",
+    "shoes": "#4e3220"
+   }
+  },
+  "scarf": {
+   "color": "#7630b0",
+   "color2": "#9650d2"
+  }
+ },
+ "abuelaTuca": {
+  "skin": "#b98562",
+  "hair": {
+   "style": "bun",
+   "color": "#e6e2da"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "stripes",
+    "color": "#3a7a5a",
+    "color2": "#d8eadf",
+    "bands": 6
+   },
+   "sleeves": {
+    "color": "#3a7a5a"
+   },
+   "legs": {
+    "color": "#4a4a40",
+    "shoes": "#f2f0ee"
+   }
+  }
+ },
+ "panadera": {
+  "skin": "#f0d0b0",
+  "hair": {
+   "style": "beanie",
+   "color": "#f4f2ee"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "plain",
+    "color": "#f4f2ee"
+   },
+   "sleeves": {
+    "color": "#f4f2ee",
+    "length": 0.4
+   },
+   "legs": {
+    "color": "#6a5a4a"
+   }
+  }
+ },
+ "cartero": {
+  "skin": "#8a5a3a",
+  "hair": {
+   "style": "rainHat",
+   "color": "#2b3a67"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "coat",
+    "color": "#2b3a67",
+    "trim": "#d8c070"
+   },
+   "sleeves": {
+    "color": "#2b3a67"
+   },
+   "legs": {
+    "color": "#2b2726"
+   }
+  }
+ },
+ "alcalde": {
+  "skin": "#d9a27a",
+  "hair": {
+   "style": "sidePart",
+   "color": "#3a2a22"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "plaid",
+    "color": "#6a2a3a",
+    "color2": "#3a1420"
+   },
+   "sleeves": {
+    "color": "#6a2a3a"
+   },
+   "legs": {
+    "color": "#2a2a30",
+    "shoes": "#141826"
+   }
+  }
+ },
+ "maxObra": {
+  "skin": "#e0ac84",
+  "hair": {
+   "style": "hardHat",
+   "color": "#f5c518"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "hoodie",
+    "color": "#1fb5a8",
+    "stud": "#f6f4ef"
+   },
+   "sleeves": {
+    "color": "#1fb5a8"
+   },
+   "legs": {
+    "color": "#f07a24",
+    "shoes": "#f2f0ee"
+   }
+  },
+  "back": {
+   "kind": "wrench",
+   "color": "#9aa3ad"
+  }
+ }
+}

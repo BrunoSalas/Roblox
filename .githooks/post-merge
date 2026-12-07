@@ -1,0 +1,5 @@
+#!/bin/sh
+# Despues de cada "git pull": vuelve a configurar lo que haya cambiado (skill, npm, Python).
+root="$(git rev-parse --show-toplevel)"
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File "$root/setup.ps1" -Auto
+exit 0

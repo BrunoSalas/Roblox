@@ -1,0 +1,49 @@
+{
+ "max": {
+  "skin": "#e0ac84",
+  "hair": {
+   "style": "hardHat",
+   "color": "#f5c518"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "hoodie",
+    "color": "#1fb5a8",
+    "stud": "#f6f4ef"
+   },
+   "sleeves": {
+    "color": "#1fb5a8"
+   },
+   "legs": {
+    "color": "#f07a24",
+    "shoes": "#f2f0ee"
+   }
+  },
+  "back": {
+   "kind": "wrench",
+   "color": "#9aa3ad"
+  }
+ },
+ "nana": {
+  "skin": "#b98562",
+  "hair": {
+   "style": "tufts",
+   "color": "#e6e2da"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "stripes",
+    "color": "#7a4a9a",
+    "color2": "#e8d8f0",
+    "bands": 6
+   },
+   "sleeves": {
+    "color": "#7a4a9a"
+   },
+   "legs": {
+    "color": "#4a3a50",
+    "shoes": "#f2f0ee"
+   }
+  }
+ }
+}

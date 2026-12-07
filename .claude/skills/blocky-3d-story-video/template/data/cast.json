@@ -1,0 +1,18 @@
+{
+  "max":        { "skin": "#e0ac84", "hair": { "style": "hardHat", "color": "#f5c518" },
+                  "outfit": { "torso": { "kind": "hoodie", "color": "#1fb5a8", "stud": "#f6f4ef" },
+                              "sleeves": { "color": "#1fb5a8" }, "legs": { "color": "#f07a24", "shoes": "#f2f0ee" } },
+                  "back": { "kind": "wrench", "color": "#9aa3ad" } },
+  "abuelaTuca": { "skin": "#b98562", "hair": { "style": "bun", "color": "#e6e2da" },
+                  "outfit": { "torso": { "kind": "stripes", "color": "#7a4a9a", "color2": "#e8d8f0", "bands": 6 },
+                              "sleeves": { "color": "#7a4a9a" }, "legs": { "color": "#4a3a50", "shoes": "#f2f0ee" } } },
+  "panadera":   { "skin": "#f0d0b0", "hair": { "style": "beanie", "color": "#f4f2ee" },
+                  "outfit": { "torso": { "kind": "plain", "color": "#f4f2ee" },
+                              "sleeves": { "color": "#f4f2ee", "length": 0.4 }, "legs": { "color": "#6a5a4a" } } },
+  "cartero":    { "skin": "#8a5a3a", "hair": { "style": "rainHat", "color": "#2b3a67" },
+                  "outfit": { "torso": { "kind": "coat", "color": "#2b3a67", "trim": "#d8c070" },
+                              "sleeves": { "color": "#2b3a67" }, "legs": { "color": "#2b2726" } } },
+  "alcalde":    { "skin": "#d9a27a", "hair": { "style": "sidePart", "color": "#3a2a22" },
+                  "outfit": { "torso": { "kind": "plaid", "color": "#6a2a3a", "color2": "#3a1420" },
+                              "sleeves": { "color": "#6a2a3a" }, "legs": { "color": "#2a2a30", "shoes": "#141826" } } }
+}

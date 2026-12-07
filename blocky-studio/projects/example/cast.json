@@ -1,0 +1,56 @@
+{
+ "max": {
+  "skin": "#f0c49c",
+  "hair": {
+   "style": "explorerHat",
+   "color": "#6e462a",
+   "hat": "#845a3c",
+   "band": "#7630b0"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "explorer",
+    "color": "#8a5a3a",
+    "lapel": "#543828",
+    "shirt": "#341c4a",
+    "buttons": "#e8b63e",
+    "stud": "#f8f8f8",
+    "belt": "#2d1e18"
+   },
+   "sleeves": {
+    "color": "#8a5a3a",
+    "cuff": "#543828"
+   },
+   "legs": {
+    "color": "#7c543a",
+    "shoes": "#4e3220"
+   }
+  },
+  "scarf": {
+   "color": "#7630b0",
+   "color2": "#9650d2"
+  }
+ },
+ "nana": {
+  "skin": "#b98562",
+  "hair": {
+   "style": "tufts",
+   "color": "#e6e2da"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "stripes",
+    "color": "#7a4a9a",
+    "color2": "#e8d8f0",
+    "bands": 6
+   },
+   "sleeves": {
+    "color": "#7a4a9a"
+   },
+   "legs": {
+    "color": "#4a3a50",
+    "shoes": "#f2f0ee"
+   }
+  }
+ }
+}

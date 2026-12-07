@@ -1,0 +1,6 @@
+#!/bin/sh
+# Igual que post-merge, para "git pull --rebase".
+[ "$1" = "rebase" ] || exit 0
+root="$(git rev-parse --show-toplevel)"
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File "$root/setup.ps1" -Auto
+exit 0
