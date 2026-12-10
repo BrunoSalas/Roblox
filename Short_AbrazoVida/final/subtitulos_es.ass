@@ -1,0 +1,56 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Archivo Black,78,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,6,2,2,70,130,560,1
+Style: Regla,Archivo Black,84,&H0033D7FF,&H00FFFFFF,&H00000000,&H64000000,1,0,0,0,100,100,1,0,1,8,3,8,60,60,230,1
+Style: Top,Archivo Black,84,&H0033D7FF,&H00FFFFFF,&H00000000,&H64000000,1,0,0,0,100,100,1,0,1,8,3,5,70,70,0,1
+Style: Cta,Archivo Black,108,&H0033D7FF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,2,0,1,9,4,8,60,60,250,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:04.01,Sub,,0,0,0,,{\fad(60,60)}En este pueblo, cada\Nabrazo te da una vida.
+Dialogue: 0,0:00:04.40,0:00:05.17,Sub,,0,0,0,,{\fad(60,60)}Y yo...
+Dialogue: 0,0:00:05.21,0:00:06.91,Sub,,0,0,0,,{\fad(60,60)}tengo solo una.
+Dialogue: 0,0:00:07.30,0:00:12.01,Sub,,0,0,0,,{\fad(60,60)}Todos aquí andan con diez,\Nveinte, cincuenta corazones.
+Dialogue: 0,0:00:12.40,0:00:15.32,Sub,,0,0,0,,{\fad(60,60)}Porque se abrazan\Ntodo el tiempo.
+Dialogue: 0,0:00:15.36,0:00:18.81,Sub,,0,0,0,,{\fad(60,60)}En la escuela, en la\Ncasa, en la calle.
+Dialogue: 0,0:00:19.40,0:00:22.71,Sub,,0,0,0,,{\fad(60,60)}Yo nunca tuve a nadie\Nque me abrazara.
+Dialogue: 0,0:00:23.30,0:00:26.48,Sub,,0,0,0,,{\fad(60,60)}Y si te caes con\Nun solo corazón...
+Dialogue: 0,0:00:26.52,0:00:27.31,Sub,,0,0,0,,{\fad(60,60)}se acabó.
+Dialogue: 0,0:00:27.80,0:00:29.73,Sub,,0,0,0,,{\fad(60,60)}Por eso yo\Nno corro.
+Dialogue: 0,0:00:29.77,0:00:30.62,Sub,,0,0,0,,{\fad(60,60)}No salto.
+Dialogue: 0,0:00:30.66,0:00:31.51,Sub,,0,0,0,,{\fad(60,60)}No juego.
+Dialogue: 0,0:00:32.20,0:00:35.91,Sub,,0,0,0,,{\fad(60,60)}Hasta que un día vi a\Nalguien igual que yo.
+Dialogue: 0,0:00:36.40,0:00:37.79,Sub,,0,0,0,,{\fad(60,60)}Cero corazones.
+Dialogue: 0,0:00:37.83,0:00:39.61,Sub,,0,0,0,,{\fad(60,60)}Se estaba\Napagando.
+Dialogue: 0,0:00:40.10,0:00:41.52,Sub,,0,0,0,,{\fad(60,60)}Nadie la miraba.
+Dialogue: 0,0:00:41.56,0:00:43.61,Sub,,0,0,0,,{\fad(60,60)}Todos pasaban\Nde largo.
+Dialogue: 0,0:00:44.20,0:00:45.20,Sub,,0,0,0,,{\fad(60,60)}Y yo pensé:
+Dialogue: 0,0:00:45.24,0:00:46.62,Sub,,0,0,0,,{\fad(60,60)}si la abrazo...
+Dialogue: 0,0:00:46.66,0:00:48.61,Sub,,0,0,0,,{\fad(60,60)}pierdo mi\Núnica vida.
+Dialogue: 0,0:00:49.00,0:00:51.23,Sub,,0,0,0,,{\fad(60,60)}Pero si no\Nla abrazo...
+Dialogue: 0,0:00:51.27,0:00:52.31,Sub,,0,0,0,,{\fad(60,60)}desaparece.
+Dialogue: 0,0:00:53.00,0:00:54.91,Sub,,0,0,0,,{\fad(60,60)}Así que la abracé.
+Dialogue: 0,0:00:56.60,0:00:58.63,Sub,,0,0,0,,{\fad(60,60)}Mi corazón\Npasó a ella.
+Dialogue: 0,0:00:58.67,0:01:00.61,Sub,,0,0,0,,{\fad(60,60)}Y yo me quedé\Nen cero.
+Dialogue: 0,0:01:01.20,0:01:03.11,Sub,,0,0,0,,{\fad(60,60)}Empecé a\Ndesaparecer.
+Dialogue: 0,0:01:03.15,0:01:04.41,Sub,,0,0,0,,{\fad(60,60)}Y estaba bien.
+Dialogue: 0,0:01:05.20,0:01:06.62,Sub,,0,0,0,,{\fad(60,60)}Pero entonces...
+Dialogue: 0,0:01:06.66,0:01:08.91,Sub,,0,0,0,,{\fad(60,60)}ella me abrazó\Nde vuelta.
+Dialogue: 0,0:01:09.40,0:01:10.91,Sub,,0,0,0,,{\fad(60,60)}Y me dio dos.
+Dialogue: 0,0:01:11.60,0:01:16.61,Sub,,0,0,0,,{\fad(60,60)}Nadie me había dicho que un\Nabrazo de verdad vale el doble.
+Dialogue: 0,0:01:17.20,0:01:19.61,Sub,,0,0,0,,{\fad(60,60)}La gente empezó\Na mirarnos.
+Dialogue: 0,0:01:20.10,0:01:21.60,Sub,,0,0,0,,{\fad(60,60)}Y uno por uno...
+Dialogue: 0,0:01:21.64,0:01:23.71,Sub,,0,0,0,,{\fad(60,60)}vinieron a\Nabrazarnos.
+Dialogue: 0,0:01:24.40,0:01:27.81,Sub,,0,0,0,,{\fad(60,60)}Ahora tengo cuarenta\Ny siete corazones.
+Dialogue: 0,0:01:28.40,0:01:31.64,Sub,,0,0,0,,{\fad(60,60)}Pero el que más\Ncuido es el primero.
+Dialogue: 0,0:01:31.68,0:01:32.91,Sub,,0,0,0,,{\fad(60,60)}El que regalé.
+Dialogue: 3,0:00:00.35,0:00:03.90,Regla,,0,0,0,,{\fscx40\fscy40\t(0,170,\fscx112\fscy112)\t(170,300,\fscx100\fscy100)\fad(0,200)}REGLA: CADA ABRAZO\N= UNA VIDA
+Dialogue: 3,0:01:11.80,0:01:16.40,Regla,,0,0,0,,{\fscx40\fscy40\t(0,170,\fscx112\fscy112)\t(170,300,\fscx100\fscy100)\fad(0,200)}UN ABRAZO DE VERDAD\NVALE EL DOBLE
+Dialogue: 3,0:01:33.60,0:01:37.40,Top,,0,0,0,,{\fad(150,150)}Y TÚ...\N¿A QUIÉN LE DARÍAS\NTU ÚLTIMA VIDA?
+Dialogue: 3,0:01:37.60,0:01:40.00,Cta,,0,0,0,,{\fscx40\fscy40\t(0,180,\fscx115\fscy115)\t(180,320,\fscx100\fscy100)}¡SUSCRÍBETE\NPARA VER MÁS!

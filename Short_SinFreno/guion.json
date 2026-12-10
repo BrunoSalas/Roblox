@@ -1,0 +1,109 @@
+{
+ "titulo": "Max no tiene freno",
+ "titulo_en": "Max has no brakes",
+ "episodio": "short",
+ "formato": "Comedia física: botón SPEED x10, Max no puede frenar, da la vuelta a toda la pista y choca contra el muro del lobby",
+ "protagonista": "Max",
+ "voz": "Kokoro TTS (Max em_alex -1, Leo em_santa +1 relajado); subtítulos en inglés",
+ "reparto": {
+  "Max": "detective (fedora, bufanda morada, gabardina)",
+  "Leo": "su mejor amigo, con un vaso de jugo"
+ },
+ "pregunta": "¿Tú también habrías pisado el botón?",
+ "lineas": [
+  {
+   "id": 1,
+   "quien": "Max",
+   "texto": "Velocidad por diez... ¿qué podría salir mal?",
+   "tts": "Velocidad por diez... | ¿qué podría salir mal?",
+   "texto_en": "Speed x10… what could go wrong?",
+   "inicio": 0.3,
+   "dur": 3.05
+  },
+  {
+   "id": 2,
+   "quien": "Leo",
+   "texto": "¿Max? ¡Max! ¿Dónde está el freno?",
+   "tts": "¿Max? | ¡Max! | ¿Dónde está el freno?",
+   "texto_en": "Max? MAX! Where are the brakes?",
+   "vel": 1.12,
+   "inicio": 4.8,
+   "dur": 2.77
+  },
+  {
+   "id": 3,
+   "quien": "Max",
+   "texto": "¡Esto es increíble!",
+   "texto_en": "This is amazing!",
+   "vel": 1.1,
+   "inicio": 7.7,
+   "dur": 1.14
+  },
+  {
+   "id": 4,
+   "quien": "Max",
+   "texto": "¡ESTO ES INCREÍBLE!",
+   "tts": "¡Esto es increíble!",
+   "texto_en": "THIS IS AMAZING!",
+   "vel": 1.2,
+   "inicio": 10.0,
+   "dur": 1.01
+  },
+  {
+   "id": 5,
+   "quien": "Max",
+   "texto": "...esto es un problema.",
+   "tts": "esto es un problema.",
+   "texto_en": "…this is a problem.",
+   "vel": 0.95,
+   "inicio": 12.6,
+   "dur": 1.42
+  },
+  {
+   "id": 6,
+   "quien": "Max",
+   "texto": "¡Plan B! ¡Plan C! ¡No hay plan!",
+   "tts": "¡Plan B! | ¡Plan C! | ¡No hay plan!",
+   "texto_en": "Plan B! Plan C! There's NO plan!",
+   "vel": 1.2,
+   "inicio": 14.6,
+   "dur": 2.47
+  },
+  {
+   "id": 7,
+   "quien": "Max",
+   "texto": "Récord personal.",
+   "texto_en": "Personal record.",
+   "vel": 0.95,
+   "inicio": 22.4,
+   "dur": 1.15
+  },
+  {
+   "id": 8,
+   "quien": "Leo",
+   "texto": "Ni siquiera saliste del lobby.",
+   "texto_en": "You didn't even leave the lobby.",
+   "inicio": 23.9,
+   "dur": 1.93
+  },
+  {
+   "id": 9,
+   "quien": "Max",
+   "texto": "¿Tú también habrías pisado el botón?",
+   "texto_en": "Would YOU have stepped on it?",
+   "vel": 1.08,
+   "inicio": 26.3,
+   "dur": 1.94
+  },
+  {
+   "id": 10,
+   "quien": "Max",
+   "texto": "¡Suscríbete para ver más!",
+   "texto_en": "SUBSCRIBE FOR MORE!",
+   "vel": 1.1,
+   "inicio": 28.7,
+   "dur": 1.42
+  }
+ ],
+ "duracion_total": 31.0
+}

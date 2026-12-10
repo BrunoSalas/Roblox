@@ -1,0 +1,218 @@
+{
+ "titulo": "Cuando la policía te pide Robux",
+ "titulo_en": "When the police ask for Robux",
+ "episodio": "short",
+ "formato": "Parodia (coima en carretera) en stream en vivo, giro: el único viewer es el comisario",
+ "protagonista": "Max",
+ "voz": "Kokoro TTS (Max em_alex -1, Chávez em_santa -2.5, Ramos em_alex -4 rápido, TTS del stream ef_dora robótica); subtítulos en inglés",
+ "reparto": {
+  "Max": "en scooter, transmitiendo en vivo (1 viewer)",
+  "Chavez": "suboficial serio con libreta y bigote",
+  "Ramos": "suboficial sonriente con POS",
+  "ComisarioTorres": "solo aparece en el chat y en las donaciones (TTS)"
+ },
+ "pregunta": "¿Tú habrías pagado la coima?",
+ "lineas": [
+  {
+   "id": 1,
+   "quien": "Max",
+   "texto": "Hola a mi único viewer. Día tres recorriendo servidores. Cero problemas.",
+   "tts": "Hola a mi único viewer. | Día tres recorriendo servidores. | Cero problemas.",
+   "texto_en": "Hi to my one and only viewer. Day 3 touring servers. Zero problems.",
+   "vel": 1.18,
+   "inicio": 0.3,
+   "dur": 4.58
+  },
+  {
+   "id": 2,
+   "quien": "Chavez",
+   "texto": "Buenas tardes, joven. Su SOAR.",
+   "tts": "Buenas tardes, joven. | Su SOAR.",
+   "texto_en": "Good afternoon, young man. Your SOAR.",
+   "vel": 1.0,
+   "inicio": 6.3,
+   "dur": 2.32
+  },
+  {
+   "id": 3,
+   "quien": "Max",
+   "texto": "¿Mi qué?",
+   "texto_en": "My what?",
+   "inicio": 8.8,
+   "dur": 0.6
+  },
+  {
+   "id": 4,
+   "quien": "Ramos",
+   "texto": "Seguro Obligatorio Anti-Ragdoll. Si se cae, ¿quién paga los studs?",
+   "tts": "Seguro Obligatorio Anti Ragdoll. | Si se cae, ¿quién paga los studs?",
+   "texto_en": "Mandatory Anti-Ragdoll Insurance. If you fall, who pays for the studs?",
+   "vel": 1.2,
+   "inicio": 9.6,
+   "dur": 3.77
+  },
+  {
+   "id": 5,
+   "quien": "Chavez",
+   "texto": "Sin SOAR, sin casco... y la scooter tiene demasiado estilo.",
+   "tts": "Sin SOAR, sin casco... | y la scooter tiene demasiado estilo.",
+   "texto_en": "No SOAR, no helmet… and the scooter has way too much style.",
+   "vel": 1.1,
+   "inicio": 14.0,
+   "dur": 3.68
+  },
+  {
+   "id": 6,
+   "quien": "Chavez",
+   "texto": "Multa: mil doscientos Robux. Y la scooter, al depósito.",
+   "tts": "Multa: | mil doscientos Robux. | Y la scooter, al depósito.",
+   "texto_en": "Fine: 1,200 Robux. And the scooter goes to the impound lot.",
+   "vel": 1.12,
+   "inicio": 17.9,
+   "dur": 4.06
+  },
+  {
+   "id": 7,
+   "quien": "Ramos",
+   "texto": "Peeero... podemos colaborar. Doscientos cincuenta y aquí no pasó nada.",
+   "tts": "Peeero... | podemos colaborar. | Doscientos cincuenta, y aquí no pasó nada.",
+   "texto_en": "Buuut… we can work something out. 250 and nothing happened here.",
+   "vel": 1.2,
+   "inicio": 22.2,
+   "dur": 4.39
+  },
+  {
+   "id": 8,
+   "quien": "Ramos",
+   "texto": "Aceptamos Robux, gift card, todo.",
+   "texto_en": "We take Robux, gift cards, everything.",
+   "vel": 1.2,
+   "inicio": 26.75,
+   "dur": 1.77
+  },
+  {
+   "id": 9,
+   "quien": "Max",
+   "texto": "¿Tienen POS para coimas?",
+   "tts": "¿Tienen P O S para coimas?",
+   "texto_en": "You have a card machine for bribes?",
+   "inicio": 28.7,
+   "dur": 1.71
+  },
+  {
+   "id": 10,
+   "quien": "Ramos",
+   "texto": "Modernización, joven.",
+   "texto_en": "Modernization, young man.",
+   "inicio": 30.55,
+   "dur": 1.29
+  },
+  {
+   "id": 11,
+   "quien": "Max",
+   "texto": "Solo tengo cien.",
+   "texto_en": "I only have 100.",
+   "inicio": 32.2,
+   "dur": 1.15
+  },
+  {
+   "id": 12,
+   "quien": "Ramos",
+   "texto": "¿Y ese sombrerito?",
+   "texto_en": "And that little hat?",
+   "inicio": 33.5,
+   "dur": 1.2
+  },
+  {
+   "id": 13,
+   "quien": "Max",
+   "texto": "La fedora no se negocia.",
+   "texto_en": "The fedora is not negotiable.",
+   "inicio": 34.85,
+   "dur": 1.53
+  },
+  {
+   "id": 14,
+   "quien": "Ramos",
+   "texto": "Oiga, oiga... apague su cámara.",
+   "tts": "Oiga, oiga... | apague su cámara.",
+   "texto_en": "Hey, hey… turn off your camera.",
+   "vel": 1.1,
+   "inicio": 36.6,
+   "dur": 2.27
+  },
+  {
+   "id": 15,
+   "quien": "Max",
+   "texto": "Tranquilo, jefe. Solo me ve una persona.",
+   "tts": "Tranquilo, jefe. | Solo me ve una persona.",
+   "texto_en": "Relax, chief. Only one person is watching.",
+   "vel": 1.08,
+   "inicio": 39.0,
+   "dur": 2.86
+  },
+  {
+   "id": 16,
+   "quien": "Ramos",
+   "texto": "Ah. Una persona no es nadie.",
+   "tts": "Ah. | Una persona no es nadie.",
+   "texto_en": "Oh. One person is nobody.",
+   "vel": 1.1,
+   "inicio": 42.0,
+   "dur": 2.1
+  },
+  {
+   "id": 17,
+   "quien": "TTS",
+   "texto": "Para que pague la multa. Chávez. Ramos. A mi oficina. Ahora.",
+   "tts": "Para que pague la multa. | Chávez. | Ramos. | A mi oficina. | Ahora.",
+   "texto_en": "To pay the fine. Chávez. Ramos. My office. NOW.",
+   "vel": 1.05,
+   "inicio": 44.9,
+   "dur": 5.17
+  },
+  {
+   "id": 18,
+   "quien": "Max",
+   "texto": "¿Y el depósito?",
+   "texto_en": "What about the impound lot?",
+   "inicio": 51.0,
+   "dur": 1.1
+  },
+  {
+   "id": 19,
+   "quien": "TTS",
+   "texto": "Y tú, joven. Saca tu SOAR.",
+   "tts": "Y tú, joven. | Saca tu SOAR.",
+   "texto_en": "And you, young man. Get your SOAR.",
+   "inicio": 52.8,
+   "dur": 2.38
+  },
+  {
+   "id": 20,
+   "quien": "Max",
+   "texto": "Día tres. Cero problemas.",
+   "tts": "Día tres. | Cero problemas.",
+   "texto_en": "Day 3. Zero problems.",
+   "inicio": 55.6,
+   "dur": 2.14
+  },
+  {
+   "id": 21,
+   "quien": "Max",
+   "texto": "¿Tú habrías pagado la coima?",
+   "texto_en": "Would YOU have paid the bribe?",
+   "inicio": 57.95,
+   "dur": 1.64
+  },
+  {
+   "id": 22,
+   "quien": "Max",
+   "texto": "¡Suscríbete para ver más!",
+   "texto_en": "SUBSCRIBE FOR MORE!",
+   "inicio": 59.75,
+   "dur": 1.57
+  }
+ ],
+ "duracion_total": 61.8
+}
