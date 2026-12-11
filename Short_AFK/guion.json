@@ -1,0 +1,111 @@
+{
+ "titulo": "¡SI TE QUEDAS AFK, ALGUIEN MÁS TE JUEGA!!!",
+ "episodio": "short",
+ "protagonista": "Max",
+ "regla": "Si te quedas quieto 60 segundos, alguien más te juega",
+ "voz": "Kokoro TTS (Max em_alex, Leo em_santa); todo en español",
+ "pregunta": "¿Y quién me está jugando a mí?",
+ "duracion_total": 42.5,
+ "lineas": [
+  {
+   "id": 1,
+   "quien": "Max",
+   "texto": "En este pueblo, si te quedas quieto 60 segundos… alguien más te juega.",
+   "tts": "En este pueblo, si te quedas quieto sesenta segundos... | alguien más te juega.",
+   "inicio": 0.3,
+   "fin": 5.1
+  },
+  {
+   "id": 2,
+   "quien": "Max",
+   "texto": "Por eso aquí nadie descansa.",
+   "inicio": 5.4,
+   "fin": 7.3
+  },
+  {
+   "id": 3,
+   "quien": "Max",
+   "texto": "Yo nunca me he quedado AFK. Ni una vez.",
+   "tts": "Yo nunca me he quedado a efe ka. | Ni una vez.",
+   "inicio": 7.6,
+   "fin": 10.8
+  },
+  {
+   "id": 4,
+   "quien": "Max",
+   "texto": "Pero un día, Leo se distrajo.",
+   "inicio": 11.1,
+   "fin": 13.0
+  },
+  {
+   "id": 5,
+   "quien": "Max",
+   "texto": "Y ya no era Leo.",
+   "inicio": 15.0,
+   "fin": 16.3
+  },
+  {
+   "id": 6,
+   "quien": "Leo",
+   "texto": "Hola, Max. Qué lindo día.",
+   "tts": "Hola, Max. | Qué lindo día.",
+   "fx": "robot",
+   "inicio": 17.7,
+   "fin": 20.3
+  },
+  {
+   "id": 7,
+   "quien": "Max",
+   "texto": "Leo nunca dice «qué lindo día».",
+   "tts": "Leo nunca dice: qué lindo día.",
+   "inicio": 20.6,
+   "fin": 22.5
+  },
+  {
+   "id": 8,
+   "quien": "Max",
+   "texto": "Solo había una forma de traerlo de vuelta.",
+   "inicio": 22.8,
+   "fin": 25.3
+  },
+  {
+   "id": 9,
+   "quien": "Max",
+   "texto": "Quedarme AFK yo también.",
+   "tts": "Quedarme a efe ka, yo también.",
+   "inicio": 27.6,
+   "fin": 29.5
+  },
+  {
+   "id": 10,
+   "quien": "Max",
+   "texto": "¡Leo! ¡Muévete!",
+   "tts": "¡Leo! | ¡Muévete!",
+   "inicio": 29.8,
+   "fin": 31.3
+  },
+  {
+   "id": 11,
+   "quien": "Leo",
+   "texto": "Gracias, Max.",
+   "inicio": 33.4,
+   "fin": 34.4
+  },
+  {
+   "id": 12,
+   "quien": "Max",
+   "texto": "…¿Y quién me está jugando a mí?",
+   "tts": "Y quién... | me está jugando a mí?",
+   "fx": "susurro",
+   "inicio": 36.8,
+   "fin": 39.7
+  },
+  {
+   "id": 13,
+   "quien": "Max",
+   "texto": "¡Suscríbete para ver más!",
+   "inicio": 40.1,
+   "fin": 41.8
+  }
+ ]
+}

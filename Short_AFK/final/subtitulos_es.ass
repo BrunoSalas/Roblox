@@ -1,0 +1,33 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Archivo Black,78,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,6,2,2,70,130,560,1
+Style: Regla,Archivo Black,84,&H0033D7FF,&H00FFFFFF,&H00000000,&H64000000,1,0,0,0,100,100,1,0,1,8,3,8,60,60,230,1
+Style: Top,Archivo Black,80,&H0033D7FF,&H00FFFFFF,&H00000000,&H64000000,1,0,0,0,100,100,1,0,1,8,3,2,60,60,500,1
+Style: Cta,Archivo Black,108,&H0033D7FF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,2,0,1,9,4,8,60,60,250,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:03.70,Sub,,0,0,0,,{\fad(60,60)}En este pueblo, si te\Nquedas quieto 60 segundos…
+Dialogue: 0,0:00:03.74,0:00:05.21,Sub,,0,0,0,,{\fad(60,60)}alguien más\Nte juega.
+Dialogue: 0,0:00:05.40,0:00:07.37,Sub,,0,0,0,,{\fad(60,60)}Por eso aquí\Nnadie descansa.
+Dialogue: 0,0:00:07.60,0:00:09.93,Sub,,0,0,0,,{\fad(60,60)}Yo nunca me he\Nquedado AFK.
+Dialogue: 0,0:00:09.97,0:00:10.89,Sub,,0,0,0,,{\fad(60,60)}Ni una vez.
+Dialogue: 0,0:00:11.10,0:00:13.08,Sub,,0,0,0,,{\fad(60,60)}Pero un día,\NLeo se distrajo.
+Dialogue: 0,0:00:15.00,0:00:16.36,Sub,,0,0,0,,{\fad(60,60)}Y ya no era Leo.
+Dialogue: 0,0:00:17.70,0:00:18.79,Sub,,0,0,0,,{\fad(60,60)}Hola, Max.
+Dialogue: 0,0:00:18.83,0:00:20.38,Sub,,0,0,0,,{\fad(60,60)}Qué lindo día.
+Dialogue: 0,0:00:20.60,0:00:22.60,Sub,,0,0,0,,{\fad(60,60)}Leo nunca dice\N«qué lindo día».
+Dialogue: 0,0:00:22.80,0:00:25.39,Sub,,0,0,0,,{\fad(60,60)}Solo había una forma\Nde traerlo de vuelta.
+Dialogue: 0,0:00:27.60,0:00:29.61,Sub,,0,0,0,,{\fad(60,60)}Quedarme AFK\Nyo también.
+Dialogue: 0,0:00:29.80,0:00:30.34,Sub,,0,0,0,,{\fad(60,60)}¡Leo!
+Dialogue: 0,0:00:30.38,0:00:31.40,Sub,,0,0,0,,{\fad(60,60)}¡Muévete!
+Dialogue: 0,0:00:33.40,0:00:34.51,Sub,,0,0,0,,{\fad(60,60)}Gracias, Max.
+Dialogue: 3,0:00:00.35,0:00:05.10,Regla,,0,0,0,,{\fscx40\fscy40\t(0,170,\fscx112\fscy112)\t(170,300,\fscx100\fscy100)\fad(0,200)}SI TE QUEDAS QUIETO 60 s\NALGUIEN MÁS TE JUEGA
+Dialogue: 3,0:00:36.80,0:00:39.85,Top,,0,0,0,,{\fad(150,150)}...¿Y QUIÉN\NME ESTÁ JUGANDO\NA MÍ?
+Dialogue: 3,0:00:40.10,0:00:42.50,Cta,,0,0,0,,{\fscx40\fscy40\t(0,180,\fscx115\fscy115)\t(180,320,\fscx100\fscy100)}¡SUSCRÍBETE\NPARA VER MÁS!

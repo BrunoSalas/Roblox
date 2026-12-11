@@ -1,0 +1,82 @@
+{
+ "titulo": "¡AQUÍ, SI MIENTES, TU NOMBRE CAMBIA!!!",
+ "protagonista": "Max",
+ "regla": "Si mientes, el nombre sobre tu cabeza cambia",
+ "voz": "Kokoro (Max em_alex, Leo em_santa, V2 ef_dora)",
+ "lineas": [
+  {
+   "id": 1,
+   "quien": "Max",
+   "texto": "Aquí, si mientes, tu nombre cambia.",
+   "inicio": 0.3,
+   "fin": 2.4
+  },
+  {
+   "id": 2,
+   "quien": "V2",
+   "texto": "Yo no me comí tu torta.",
+   "inicio": 3.6,
+   "fin": 5.0
+  },
+  {
+   "id": 3,
+   "quien": "Leo",
+   "texto": "Yo nunca me caigo en los obbys.",
+   "tts": "Yo nunca me caigo en los obis.",
+   "inicio": 7.4,
+   "fin": 9.1
+  },
+  {
+   "id": 4,
+   "quien": "Max",
+   "texto": "Yo nunca miento.",
+   "inicio": 11.3,
+   "fin": 12.5
+  },
+  {
+   "id": 5,
+   "quien": "Leo",
+   "texto": "¿Te gusta mi sombrero nuevo?",
+   "inicio": 14.0,
+   "fin": 15.7
+  },
+  {
+   "id": 6,
+   "quien": "Max",
+   "texto": "…Sí. Me encanta.",
+   "tts": "Sí... | me encanta.",
+   "inicio": 16.2,
+   "fin": 17.9
+  },
+  {
+   "id": 7,
+   "quien": "Leo",
+   "texto": "…¿En serio?",
+   "tts": "En serio?",
+   "inicio": 20.0,
+   "fin": 20.8
+  },
+  {
+   "id": 8,
+   "quien": "Max",
+   "texto": "¡Es precioso!",
+   "inicio": 21.0,
+   "fin": 22.0
+  },
+  {
+   "id": 9,
+   "quien": "Max",
+   "texto": "¿Tú le dirías la verdad?",
+   "inicio": 24.6,
+   "fin": 26.1
+  },
+  {
+   "id": 10,
+   "quien": "Max",
+   "texto": "¡Suscríbete para ver más!",
+   "inicio": 26.5,
+   "fin": 28.1
+  }
+ ],
+ "duracion_total": 29.0
+}

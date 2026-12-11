@@ -1,0 +1,41 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Archivo Black,78,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,6,2,2,70,130,560,1
+Style: Regla,Archivo Black,84,&H0033D7FF,&H00FFFFFF,&H00000000,&H64000000,1,0,0,0,100,100,1,0,1,8,3,8,60,60,230,1
+Style: Top,Archivo Black,80,&H0033D7FF,&H00FFFFFF,&H00000000,&H64000000,1,0,0,0,100,100,1,0,1,8,3,8,60,60,200,1
+Style: Cta,Archivo Black,108,&H0033D7FF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,2,0,1,9,4,8,60,60,250,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:02.88,Sub,,0,0,0,,{\fad(60,60)}Aquí todos aparecen\Ncon su mejor amigo.
+Dialogue: 0,0:00:03.90,0:00:05.87,Sub,,0,0,0,,{\fad(60,60)}Yo aparecí solo.
+Dialogue: 0,0:00:06.40,0:00:09.44,Sub,,0,0,0,,{\fad(60,60)}Cuando apareces, tu\Namigo ya está a tu lado.
+Dialogue: 0,0:00:09.48,0:00:10.00,Sub,,0,0,0,,{\fad(60,60)}Siempre.
+Dialogue: 0,0:00:10.80,0:00:11.87,Sub,,0,0,0,,{\fad(60,60)}Yo esperé.
+Dialogue: 0,0:00:11.91,0:00:12.65,Sub,,0,0,0,,{\fad(60,60)}Un día.
+Dialogue: 0,0:00:12.69,0:00:13.87,Sub,,0,0,0,,{\fad(60,60)}Una semana.
+Dialogue: 0,0:00:14.60,0:00:17.41,Sub,,0,0,0,,{\fad(60,60)}Cada Spawn Day vuelvo\Nal spawn con dos vasos.
+Dialogue: 0,0:00:18.40,0:00:19.13,Sub,,0,0,0,,{\fad(60,60)}Uno...
+Dialogue: 0,0:00:19.17,0:00:19.91,Sub,,0,0,0,,{\fad(60,60)}dos...
+Dialogue: 0,0:00:19.95,0:00:21.19,Sub,,0,0,0,,{\fad(60,60)}tres años.
+Dialogue: 0,0:00:22.20,0:00:24.49,Sub,,0,0,0,,{\fad(60,60)}La gente ya me\Nmira con lástima.
+Dialogue: 0,0:00:25.20,0:00:27.09,Sub,,0,0,0,,{\fad(60,60)}Este año casi\Nno vengo.
+Dialogue: 0,0:00:28.80,0:00:29.40,Sub,,0,0,0,,{\fad(60,60)}¡Perdón!
+Dialogue: 0,0:00:29.44,0:00:31.31,Sub,,0,0,0,,{\fad(60,60)}¡Se me cayó\Nel internet!
+Dialogue: 0,0:00:31.80,0:00:33.03,Sub,,0,0,0,,{\fad(60,60)}Llegaste tarde.
+Dialogue: 0,0:00:33.50,0:00:34.16,Sub,,0,0,0,,{\fad(60,60)}¿Cuánto?
+Dialogue: 0,0:00:35.00,0:00:35.98,Sub,,0,0,0,,{\fad(60,60)}Tres años.
+Dialogue: 0,0:00:37.40,0:00:38.41,Sub,,0,0,0,,{\fad(60,60)}...¿Me perdonas?
+Dialogue: 0,0:00:39.80,0:00:41.89,Sub,,0,0,0,,{\fad(60,60)}Trajiste tu\Npropio vaso, ¿no?
+Dialogue: 0,0:00:42.40,0:00:42.91,Sub,,0,0,0,,{\fad(60,60)}No.
+Dialogue: 0,0:00:43.60,0:00:45.39,Sub,,0,0,0,,{\fad(60,60)}Menos mal que\Ntraje dos.
+Dialogue: 3,0:00:00.35,0:00:03.60,Regla,,0,0,0,,{\fscx40\fscy40\t(0,170,\fscx112\fscy112)\t(170,300,\fscx100\fscy100)\fad(0,200)}AQUÍ TODOS APARECEN\NCON SU MEJOR AMIGO
+Dialogue: 3,0:00:18.40,0:00:21.60,Regla,,0,0,0,,{\fscx40\fscy40\t(0,170,\fscx112\fscy112)\t(170,300,\fscx100\fscy100)\fad(0,200)}TRES AÑOS ESPERANDO
+Dialogue: 3,0:00:46.60,0:00:49.96,Top,,0,0,0,,{\fad(150,150)}Y TÚ...\N¿CUÁNTO ESPERARÍAS\NA TU MEJOR AMIGO?
+Dialogue: 3,0:00:50.40,0:00:53.00,Cta,,0,0,0,,{\fscx40\fscy40\t(0,180,\fscx115\fscy115)\t(180,320,\fscx100\fscy100)}¡SUSCRÍBETE\NPARA VER MÁS!

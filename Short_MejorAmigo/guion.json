@@ -1,0 +1,144 @@
+{
+ "titulo": "¡TODOS APARECEN CON SU MEJOR AMIGO… EL MÍO NUNCA APARECIÓ!!!",
+ "episodio": "short",
+ "formato": "Regla del pueblo, Max excepción; origen de Leo",
+ "protagonista": "Max",
+ "regla": "Todos aparecen en el spawn de a dos, con su mejor amigo",
+ "voz": "Kokoro TTS (Max em_alex -1 st, Leo em_santa -1.5 st); todo en español",
+ "pregunta": "¿Cuánto esperarías a tu mejor amigo?",
+ "duracion_total": 53.0,
+ "lineas": [
+  {
+   "id": 1,
+   "quien": "Max",
+   "texto": "Aquí todos aparecen con su mejor amigo.",
+   "inicio": 0.3,
+   "fin": 3.4
+  },
+  {
+   "id": 2,
+   "quien": "Max",
+   "texto": "Yo aparecí solo.",
+   "tts": "Yo... | aparecí solo.",
+   "inicio": 3.9,
+   "fin": 5.9
+  },
+  {
+   "id": 3,
+   "quien": "Max",
+   "texto": "Cuando apareces, tu amigo ya está a tu lado. Siempre.",
+   "tts": "Cuando apareces, tu amigo ya está a tu lado. | Siempre.",
+   "inicio": 6.4,
+   "fin": 10.2
+  },
+  {
+   "id": 4,
+   "quien": "Max",
+   "texto": "Yo esperé. Un día. Una semana.",
+   "tts": "Yo esperé. | Un día. | Una semana.",
+   "inicio": 10.8,
+   "fin": 14.0
+  },
+  {
+   "id": 5,
+   "quien": "Max",
+   "texto": "Cada Spawn Day vuelvo al spawn con dos vasos.",
+   "inicio": 14.6,
+   "fin": 17.8
+  },
+  {
+   "id": 6,
+   "quien": "Max",
+   "texto": "Uno... dos... tres años.",
+   "tts": "Uno... | dos... | tres años.",
+   "inicio": 18.4,
+   "fin": 21.6
+  },
+  {
+   "id": 7,
+   "quien": "Max",
+   "texto": "La gente ya me mira con lástima.",
+   "inicio": 22.2,
+   "fin": 24.6
+  },
+  {
+   "id": 8,
+   "quien": "Max",
+   "texto": "Este año casi no vengo.",
+   "inicio": 25.2,
+   "fin": 27.0
+  },
+  {
+   "id": 9,
+   "quien": "Leo",
+   "texto": "¡Perdón! ¡Se me cayó el internet!",
+   "tts": "¡Perdón! | ¡Se me cayó el internet!",
+   "inicio": 28.8,
+   "fin": 31.2
+  },
+  {
+   "id": 10,
+   "quien": "Max",
+   "texto": "Llegaste tarde.",
+   "inicio": 31.8,
+   "fin": 33.0
+  },
+  {
+   "id": 11,
+   "quien": "Leo",
+   "texto": "¿Cuánto?",
+   "inicio": 33.5,
+   "fin": 34.4
+  },
+  {
+   "id": 12,
+   "quien": "Max",
+   "texto": "Tres años.",
+   "inicio": 35.0,
+   "fin": 36.4
+  },
+  {
+   "id": 13,
+   "quien": "Leo",
+   "texto": "...¿Me perdonas?",
+   "inicio": 37.4,
+   "fin": 39.0
+  },
+  {
+   "id": 14,
+   "quien": "Max",
+   "texto": "Trajiste tu propio vaso, ¿no?",
+   "inicio": 39.8,
+   "fin": 41.9
+  },
+  {
+   "id": 15,
+   "quien": "Leo",
+   "texto": "No.",
+   "inicio": 42.4,
+   "fin": 43.0
+  },
+  {
+   "id": 16,
+   "quien": "Max",
+   "texto": "Menos mal que traje dos.",
+   "inicio": 43.6,
+   "fin": 45.6
+  },
+  {
+   "id": 17,
+   "quien": "Max",
+   "texto": "Y tú... ¿cuánto esperarías a tu mejor amigo?",
+   "tts": "Y tú... | ¿cuánto esperarías a tu mejor amigo?",
+   "inicio": 46.6,
+   "fin": 50.0
+  },
+  {
+   "id": 18,
+   "quien": "Max",
+   "texto": "¡Suscríbete para ver más!",
+   "inicio": 50.4,
+   "fin": 52.4
+  }
+ ]
+}
