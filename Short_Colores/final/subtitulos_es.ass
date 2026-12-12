@@ -1,0 +1,38 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Archivo Black,78,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,6,2,2,70,130,560,1
+Style: Regla,Archivo Black,84,&H0033D7FF,&H00FFFFFF,&H00000000,&H64000000,1,0,0,0,100,100,1,0,1,8,3,8,60,60,230,1
+Style: Top,Archivo Black,80,&H0033D7FF,&H00FFFFFF,&H00000000,&H64000000,1,0,0,0,100,100,1,0,1,8,3,2,60,60,500,1
+Style: Cta,Archivo Black,108,&H0033D7FF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,2,0,1,9,4,8,60,60,250,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:02.13,Sub,,0,0,0,,{\fad(60,60)}Cada vez que\Nalguien te olvida…
+Dialogue: 0,0:00:02.17,0:00:03.16,Sub,,0,0,0,,{\fad(60,60)}pierdes un color.
+Dialogue: 0,0:00:03.80,0:00:04.79,Sub,,0,0,0,,{\fad(60,60)}¡Hola, Beto!
+Dialogue: 0,0:00:05.10,0:00:05.66,Sub,,0,0,0,,{\fad(60,60)}¿Perdón…
+Dialogue: 0,0:00:05.70,0:00:06.49,Sub,,0,0,0,,{\fad(60,60)}te conozco?
+Dialogue: 0,0:00:07.40,0:00:07.73,Sub,,0,0,0,,{\fad(60,60)}¿Max?
+Dialogue: 0,0:00:07.77,0:00:08.61,Sub,,0,0,0,,{\fad(60,60)}No me suena.
+Dialogue: 0,0:00:09.20,0:00:09.96,Sub,,0,0,0,,{\fad(60,60)}Uno por uno…
+Dialogue: 0,0:00:10.00,0:00:11.69,Sub,,0,0,0,,{\fad(60,60)}todos me fueron\Nolvidando.
+Dialogue: 0,0:00:12.40,0:00:12.68,Sub,,0,0,0,,{\fad(60,60)}¡Max!
+Dialogue: 0,0:00:12.72,0:00:14.22,Sub,,0,0,0,,{\fad(60,60)}¿Por qué estás\Ntan gris?
+Dialogue: 0,0:00:14.60,0:00:17.47,Sub,,0,0,0,,{\fad(60,60)}Leo era el único que\Ntodavía decía mi nombre.
+Dialogue: 0,0:00:18.20,0:00:18.36,Sub,,0,0,0,,{\fad(60,60)}Eh…
+Dialogue: 0,0:00:18.40,0:00:19.59,Sub,,0,0,0,,{\fad(60,60)}¿cómo te llamabas?
+Dialogue: 0,0:00:21.00,0:00:22.81,Sub,,0,0,0,,{\fad(60,60)}Tú me regalaste\Nesta bufanda.
+Dialogue: 0,0:00:22.85,0:00:23.65,Sub,,0,0,0,,{\fad(60,60)}¿Te acuerdas?
+Dialogue: 0,0:00:24.00,0:00:25.35,Sub,,0,0,0,,{\fad(60,60)}…La bufanda\Nmorada.
+Dialogue: 0,0:00:25.39,0:00:25.72,Sub,,0,0,0,,{\fad(60,60)}¡Max!
+Dialogue: 0,0:00:26.60,0:00:28.21,Sub,,0,0,0,,{\fad(60,60)}Gracias por\Nacordarte.
+Dialogue: 3,0:00:00.35,0:00:03.35,Regla,,0,0,0,,{\fscx40\fscy40\t(0,170,\fscx112\fscy112)\t(170,300,\fscx100\fscy100)\fad(0,200)}SI TE OLVIDAN,\NPIERDES UN COLOR
+Dialogue: 3,0:00:03.45,0:00:05.00,Regla,,0,0,0,,{\fscx40\fscy40\t(0,170,\fscx112\fscy112)\t(170,300,\fscx100\fscy100)\fad(0,200)}UNA SEMANA ANTES
+Dialogue: 3,0:00:28.80,0:00:31.47,Top,,0,0,0,,{\fad(150,150)}¿QUIÉN NUNCA\NTE OLVIDARÍA?
+Dialogue: 3,0:00:31.70,0:00:34.50,Cta,,0,0,0,,{\fscx40\fscy40\t(0,180,\fscx115\fscy115)\t(180,320,\fscx100\fscy100)}¡SUSCRÍBETE\NPARA VER MÁS!

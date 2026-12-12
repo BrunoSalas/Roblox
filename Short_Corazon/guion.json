@@ -1,0 +1,107 @@
+{
+ "titulo": "Leo me dio su único corazón… y nunca me lo dijo",
+ "protagonista": "Max",
+ "regla": "Todos nacen con un solo corazón; si lo regalas te vas apagando, y solo se regala una vez",
+ "voz": "Kokoro (Max em_alex, Leo em_santa, V2 ef_dora)",
+ "lineas": [
+  {
+   "id": 1,
+   "quien": "Max",
+   "texto": "Leo se está apagando… y nadie me dice por qué.",
+   "inicio": 0.3,
+   "fin": 3.0
+  },
+  {
+   "id": 2,
+   "quien": "Max",
+   "texto": "Aquí todos nacen con un solo corazón. Si lo regalas, te vas apagando.",
+   "inicio": 3.4,
+   "fin": 7.75
+  },
+  {
+   "id": 3,
+   "quien": "Max",
+   "texto": "¿Por qué Leo no tiene corazón?",
+   "inicio": 8.3,
+   "fin": 10.2
+  },
+  {
+   "id": 4,
+   "quien": "V2",
+   "texto": "…Pregúntale a él.",
+   "inicio": 10.6,
+   "fin": 11.7
+  },
+  {
+   "id": 5,
+   "quien": "Leo",
+   "texto": "Estoy bien, Max. Solo estoy cansado.",
+   "inicio": 12.3,
+   "fin": 14.6
+  },
+  {
+   "id": 6,
+   "quien": "Max",
+   "texto": "Entonces lo recordé. La noche del puente.",
+   "inicio": 15.2,
+   "fin": 17.9
+  },
+  {
+   "id": 7,
+   "quien": "Leo",
+   "texto": "¡Toma el mío! Yo voy a estar bien.",
+   "inicio": 19.0,
+   "fin": 20.9
+  },
+  {
+   "id": 8,
+   "quien": "Max",
+   "texto": "Me lo diste a mí… ¿Por qué no me dijiste nada?",
+   "inicio": 23.9,
+   "fin": 26.5
+  },
+  {
+   "id": 9,
+   "quien": "Leo",
+   "texto": "Porque me lo habrías devuelto.",
+   "inicio": 27.0,
+   "fin": 28.6
+  },
+  {
+   "id": 10,
+   "quien": "Max",
+   "texto": "¡Tómalo!",
+   "inicio": 29.2,
+   "fin": 29.8
+  },
+  {
+   "id": 11,
+   "quien": "Max",
+   "texto": "Pero un corazón solo se regala una vez…",
+   "inicio": 31.6,
+   "fin": 34.0
+  },
+  {
+   "id": 12,
+   "quien": "Max",
+   "texto": "Entonces lo compartimos.",
+   "inicio": 34.8,
+   "fin": 36.5
+  },
+  {
+   "id": 13,
+   "quien": "Max",
+   "texto": "¿Tú le darías tu único corazón a tu mejor amigo?",
+   "inicio": 38.6,
+   "fin": 41.5
+  },
+  {
+   "id": 14,
+   "quien": "Max",
+   "texto": "¡Suscríbete para ver más!",
+   "inicio": 41.9,
+   "fin": 43.5
+  }
+ ],
+ "duracion_total": 44.5
+}

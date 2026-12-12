@@ -1,0 +1,36 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Archivo Black,78,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,6,2,2,70,130,560,1
+Style: Regla,Archivo Black,84,&H0033D7FF,&H00FFFFFF,&H00000000,&H64000000,1,0,0,0,100,100,1,0,1,8,3,8,60,60,230,1
+Style: Top,Archivo Black,80,&H0033D7FF,&H00FFFFFF,&H00000000,&H64000000,1,0,0,0,100,100,1,0,1,8,3,2,60,60,500,1
+Style: Cta,Archivo Black,108,&H0033D7FF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,2,0,1,9,4,8,60,60,250,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:02.25,Sub,,0,0,0,,{\fad(60,60)}Aquí solo puedes\Nentrar a tu casa…
+Dialogue: 0,0:00:02.29,0:00:03.94,Sub,,0,0,0,,{\fad(60,60)}si alguien te\Nespera adentro.
+Dialogue: 0,0:00:04.40,0:00:05.92,Sub,,0,0,0,,{\fad(60,60)}Todos tienen\Na alguien.
+Dialogue: 0,0:00:06.60,0:00:07.44,Sub,,0,0,0,,{\fad(60,60)}Yo vivo solo.
+Dialogue: 0,0:00:07.48,0:00:08.72,Sub,,0,0,0,,{\fad(60,60)}Así que\Ncada noche…
+Dialogue: 0,0:00:08.76,0:00:10.14,Sub,,0,0,0,,{\fad(60,60)}duermo en\Nesta banca.
+Dialogue: 0,0:00:11.00,0:00:12.63,Sub,,0,0,0,,{\fad(60,60)}Max, ¿y tú\Ndónde vives?
+Dialogue: 0,0:00:13.00,0:00:13.18,Sub,,0,0,0,,{\fad(60,60)}Eh…
+Dialogue: 0,0:00:13.22,0:00:13.76,Sub,,0,0,0,,{\fad(60,60)}por ahí.
+Dialogue: 0,0:00:13.80,0:00:14.20,Sub,,0,0,0,,{\fad(60,60)}Cerca.
+Dialogue: 0,0:00:14.60,0:00:15.48,Sub,,0,0,0,,{\fad(60,60)}Nadie lo sabe.
+Dialogue: 0,0:00:15.52,0:00:16.54,Sub,,0,0,0,,{\fad(60,60)}Ni siquiera Leo.
+Dialogue: 0,0:00:17.00,0:00:18.31,Sub,,0,0,0,,{\fad(60,60)}Otra noche más.
+Dialogue: 0,0:00:20.80,0:00:22.22,Sub,,0,0,0,,{\fad(60,60)}Te estaba\Nesperando.
+Dialogue: 0,0:00:22.60,0:00:23.04,Sub,,0,0,0,,{\fad(60,60)}¿Cómo…
+Dialogue: 0,0:00:23.08,0:00:24.00,Sub,,0,0,0,,{\fad(60,60)}cómo sabías?
+Dialogue: 0,0:00:24.40,0:00:26.86,Sub,,0,0,0,,{\fad(60,60)}Te vi en esa banca\Ntres noches seguidas.
+Dialogue: 0,0:00:27.40,0:00:28.62,Sub,,0,0,0,,{\fad(60,60)}…Gracias, Leo.
+Dialogue: 3,0:00:00.35,0:00:04.00,Regla,,0,0,0,,{\fscx40\fscy40\t(0,170,\fscx112\fscy112)\t(170,300,\fscx100\fscy100)\fad(0,200)}SI NADIE TE ESPERA,\NNO PUEDES ENTRAR
+Dialogue: 3,0:00:31.60,0:00:33.54,Top,,0,0,0,,{\fad(150,150)}¿QUIÉN TE ESPERA\NA TI EN CASA?
+Dialogue: 3,0:00:33.80,0:00:36.50,Cta,,0,0,0,,{\fscx40\fscy40\t(0,180,\fscx115\fscy115)\t(180,320,\fscx100\fscy100)}¡SUSCRÍBETE\NPARA VER MÁS!

@@ -1,0 +1,100 @@
+{
+ "titulo": "Si nadie te espera, no puedes volver a casa",
+ "protagonista": "Max",
+ "regla": "Solo puedes entrar a tu casa si alguien te está esperando adentro",
+ "voz": "Kokoro (Max em_alex, Leo em_santa)",
+ "lineas": [
+  {
+   "id": 1,
+   "quien": "Max",
+   "texto": "Aquí solo puedes entrar a tu casa… si alguien te espera adentro.",
+   "inicio": 0.3,
+   "fin": 3.85
+  },
+  {
+   "id": 2,
+   "quien": "Max",
+   "texto": "Todos tienen a alguien.",
+   "inicio": 4.4,
+   "fin": 5.8
+  },
+  {
+   "id": 3,
+   "quien": "Max",
+   "texto": "Yo vivo solo. Así que cada noche… duermo en esta banca.",
+   "inicio": 6.6,
+   "fin": 10.05
+  },
+  {
+   "id": 4,
+   "quien": "Leo",
+   "texto": "Max, ¿y tú dónde vives?",
+   "inicio": 11.0,
+   "fin": 12.5
+  },
+  {
+   "id": 5,
+   "quien": "Max",
+   "texto": "Eh… por ahí. Cerca.",
+   "inicio": 13.0,
+   "fin": 14.1
+  },
+  {
+   "id": 6,
+   "quien": "Max",
+   "texto": "Nadie lo sabe. Ni siquiera Leo.",
+   "inicio": 14.6,
+   "fin": 16.45
+  },
+  {
+   "id": 7,
+   "quien": "Max",
+   "texto": "Otra noche más.",
+   "inicio": 17.0,
+   "fin": 18.2
+  },
+  {
+   "id": 8,
+   "quien": "Leo",
+   "texto": "Te estaba esperando.",
+   "inicio": 20.8,
+   "fin": 22.1
+  },
+  {
+   "id": 9,
+   "quien": "Max",
+   "texto": "¿Cómo… cómo sabías?",
+   "inicio": 22.6,
+   "fin": 23.9
+  },
+  {
+   "id": 10,
+   "quien": "Leo",
+   "texto": "Te vi en esa banca tres noches seguidas.",
+   "inicio": 24.4,
+   "fin": 26.8
+  },
+  {
+   "id": 11,
+   "quien": "Max",
+   "texto": "…Gracias, Leo.",
+   "inicio": 27.4,
+   "fin": 28.5
+  },
+  {
+   "id": 12,
+   "quien": "Max",
+   "texto": "¿Quién te espera a ti en casa?",
+   "inicio": 31.6,
+   "fin": 33.4
+  },
+  {
+   "id": 13,
+   "quien": "Max",
+   "texto": "¡Suscríbete para ver más!",
+   "inicio": 33.8,
+   "fin": 35.45
+  }
+ ],
+ "duracion_total": 36.5
+}
