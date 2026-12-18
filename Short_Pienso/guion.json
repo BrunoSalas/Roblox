@@ -1,0 +1,71 @@
+{
+ "titulo": "Aquí tu nombre dice lo que de verdad piensas",
+ "protagonista": "Max",
+ "regla": "El nombre sobre tu cabeza muestra lo que de verdad piensas",
+ "voz": "Kokoro (Max em_alex, Leo em_santa, V2 ef_dora, V3 em_alex grave)",
+ "lineas": [
+  {
+   "id": 1,
+   "quien": "Leo",
+   "texto": "¡Me encanta!",
+   "inicio": 0.15,
+   "fin": 1.05
+  },
+  {
+   "id": 2,
+   "quien": "V2",
+   "texto": "¡Lo tejí yo misma!",
+   "inicio": 2.2,
+   "fin": 3.44
+  },
+  {
+   "id": 3,
+   "quien": "V3",
+   "texto": "Buen sombrero, Max.",
+   "inicio": 4.6,
+   "fin": 5.9
+  },
+  {
+   "id": 4,
+   "quien": "Leo",
+   "texto": "Max… ¿somos mejores amigos?",
+   "inicio": 8.0,
+   "fin": 9.8
+  },
+  {
+   "id": 5,
+   "quien": "Max",
+   "texto": "¡Obvio!",
+   "inicio": 10.4,
+   "fin": 11.0
+  },
+  {
+   "id": 6,
+   "quien": "V2",
+   "texto": "¿Y te vas a poner mi sombrero?",
+   "inicio": 13.2,
+   "fin": 14.97
+  },
+  {
+   "id": 7,
+   "quien": "Leo",
+   "texto": "¡Claro! ¡Me encanta!",
+   "inicio": 15.4,
+   "fin": 16.5
+  },
+  {
+   "id": 8,
+   "quien": "Max",
+   "texto": "¿Qué diría tu nombre ahora mismo?",
+   "inicio": 18.2,
+   "fin": 20.2
+  },
+  {
+   "id": 9,
+   "quien": "Max",
+   "texto": "¡Suscríbete para ver más!",
+   "inicio": 20.6,
+   "fin": 22.25
+  }
+ ]
+}
