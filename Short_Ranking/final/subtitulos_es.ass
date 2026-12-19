@@ -1,0 +1,48 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Archivo Black,78,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,6,2,2,70,130,560,1
+Style: Regla,Archivo Black,84,&H0033D7FF,&H00FFFFFF,&H00000000,&H64000000,1,0,0,0,100,100,1,0,1,8,3,8,60,60,230,1
+Style: Top,Archivo Black,80,&H0033D7FF,&H00FFFFFF,&H00000000,&H64000000,1,0,0,0,100,100,1,0,1,8,3,2,60,60,500,1
+Style: Cta,Archivo Black,108,&H0033D7FF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,2,0,1,9,4,8,60,60,250,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:03.44,Sub,,0,0,0,,{\fad(60,60)}En mi ciudad, cuántos amigos\Ntienes va sobre tu cabeza.
+Dialogue: 0,0:00:03.55,0:00:05.47,Sub,,0,0,0,,{\fad(60,60)}Y todos viven\Npara subirlo.
+Dialogue: 0,0:00:05.60,0:00:07.15,Sub,,0,0,0,,{\fad(60,60)}El heladero\Nregala helados:
+Dialogue: 0,0:00:07.19,0:00:08.51,Sub,,0,0,0,,{\fad(60,60)}noventa y\Nnueve amigos.
+Dialogue: 0,0:00:08.65,0:00:10.37,Sub,,0,0,0,,{\fad(60,60)}La profe pone\Nveinte a todos:
+Dialogue: 0,0:00:10.41,0:00:11.47,Sub,,0,0,0,,{\fad(60,60)}doscientos amigos.
+Dialogue: 0,0:00:11.60,0:00:12.67,Sub,,0,0,0,,{\fad(60,60)}Yo tengo uno.
+Dialogue: 0,0:00:12.71,0:00:13.01,Sub,,0,0,0,,{\fad(60,60)}Leo.
+Dialogue: 0,0:00:13.15,0:00:15.22,Sub,,0,0,0,,{\fad(60,60)}Un amigo de verdad\Nvale por cien.
+Dialogue: 0,0:00:15.35,0:00:17.05,Sub,,0,0,0,,{\fad(60,60)}Lo dice porque\Ntiene uno.
+Dialogue: 0,0:00:17.20,0:00:20.43,Sub,,0,0,0,,{\fad(60,60)}Así que hoy decidí subir mi\Nnúmero en treinta segundos.
+Dialogue: 0,0:00:20.60,0:00:21.79,Sub,,0,0,0,,{\fad(60,60)}Saludé a todos…
+Dialogue: 0,0:00:22.20,0:00:23.82,Sub,,0,0,0,,{\fad(60,60)}…ayudé a cruzar\Nla calle…
+Dialogue: 0,0:00:24.20,0:00:25.90,Sub,,0,0,0,,{\fad(60,60)}…y le aplaudí\Nal policía.
+Dialogue: 0,0:00:26.80,0:00:27.10,Sub,,0,0,0,,{\fad(60,60)}Nada.
+Dialogue: 0,0:00:27.14,0:00:28.06,Sub,,0,0,0,,{\fad(60,60)}Seguía en uno.
+Dialogue: 0,0:00:28.40,0:00:32.16,Sub,,0,0,0,,{\fad(60,60)}Hasta que el señor de los noventa y\Nnueve amigos se resbaló en el lago.
+Dialogue: 0,0:00:32.40,0:00:33.70,Sub,,0,0,0,,{\fad(60,60)}Noventa y\Nnueve amigos…
+Dialogue: 0,0:00:33.74,0:00:35.28,Sub,,0,0,0,,{\fad(60,60)}y todos sacaron\Nel celular.
+Dialogue: 0,0:00:38.80,0:00:40.93,Sub,,0,0,0,,{\fad(60,60)}¿Y mis noventa\Ny nueve amigos?
+Dialogue: 0,0:00:41.10,0:00:41.89,Sub,,0,0,0,,{\fad(60,60)}Te quedan dos.
+Dialogue: 0,0:00:41.93,0:00:43.71,Sub,,0,0,0,,{\fad(60,60)}Pero esos sí te\Nsacan del agua.
+Dialogue: 0,0:00:43.90,0:00:44.23,Sub,,0,0,0,,{\fad(60,60)}¿Ves?
+Dialogue: 0,0:00:44.27,0:00:45.27,Sub,,0,0,0,,{\fad(60,60)}Vale por cien.
+Dialogue: 3,0:00:00.30,0:00:03.30,Regla,,0,0,0,,{\fscx40\fscy40\t(0,170,\fscx112\fscy112)\t(170,300,\fscx100\fscy100)\fad(0,200)}TUS AMIGOS:\NSOBRE TU CABEZA
+Dialogue: 3,0:00:18.70,0:00:20.40,Regla,,0,0,0,,{\fscx70\fscy70\t(0,120,\fscx110\fscy110)\t(120,250,\fscx100\fscy100)}0:30
+Dialogue: 3,0:00:20.40,0:00:22.10,Regla,,0,0,0,,{\fscx70\fscy70\t(0,120,\fscx110\fscy110)\t(120,250,\fscx100\fscy100)}0:20
+Dialogue: 3,0:00:22.10,0:00:24.10,Regla,,0,0,0,,{\fscx70\fscy70\t(0,120,\fscx110\fscy110)\t(120,250,\fscx100\fscy100)}0:10
+Dialogue: 3,0:00:24.10,0:00:26.00,Regla,,0,0,0,,{\fscx70\fscy70\t(0,120,\fscx110\fscy110)\t(120,250,\fscx100\fscy100)}0:05
+Dialogue: 3,0:00:26.00,0:00:26.70,Regla,,0,0,0,,{\fscx70\fscy70\t(0,120,\fscx110\fscy110)\t(120,250,\fscx100\fscy100)}{\c&H3C3CFF&}0:00
+Dialogue: 3,0:00:33.70,0:00:35.20,Regla,,0,0,0,,{\fscx40\fscy40\t(0,170,\fscx112\fscy112)\t(170,300,\fscx100\fscy100)\fad(0,200)}99 AMIGOS…\NY CERO AYUDA
+Dialogue: 3,0:00:45.60,0:00:47.85,Top,,0,0,0,,{\fad(150,150)}¿CIEN AMIGOS\NO UNO DE VERDAD?
+Dialogue: 3,0:00:47.90,0:00:50.00,Cta,,0,0,0,,{\fscx40\fscy40\t(0,180,\fscx115\fscy115)\t(180,320,\fscx100\fscy100)}¡SUSCRÍBETE\NPARA VER MÁS!

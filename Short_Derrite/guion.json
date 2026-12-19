@@ -1,0 +1,164 @@
+{
+ "titulo": "La ciudad donde todos se derriten",
+ "protagonista": "Max",
+ "regla": "Hace tanto calor que si no te mojas cada 30 segundos te derrites; por eso todos llevan una pistola de agua para ayudar a los demás",
+ "voz": "Kokoro (Max em_alex, Leo em_santa, Salvavidas em_alex grave)",
+ "lineas": [
+  {
+   "id": 1,
+   "quien": "Max",
+   "texto": "En mi ciudad, si pasas treinta segundos seco… te derrites.",
+   "inicio": 0.3,
+   "fin": 3.35
+  },
+  {
+   "id": 2,
+   "quien": "Max",
+   "texto": "Aquí hace tanto calor que hay que mojarse cada treinta segundos.",
+   "inicio": 3.6,
+   "fin": 7.21
+  },
+  {
+   "id": 3,
+   "quien": "Max",
+   "texto": "Por eso todos llevan una pistola de agua. No para pelear: para ayudar.",
+   "inicio": 7.45,
+   "fin": 11.31
+  },
+  {
+   "id": 4,
+   "quien": "Max",
+   "texto": "La profe no pasa lista: pasa chorro.",
+   "inicio": 11.55,
+   "fin": 13.73
+  },
+  {
+   "id": 5,
+   "quien": "Max",
+   "texto": "El policía no pone multas… pone chorros.",
+   "inicio": 13.95,
+   "fin": 16.26
+  },
+  {
+   "id": 6,
+   "quien": "Max",
+   "texto": "Y los helados duran exactamente tres segundos.",
+   "inicio": 16.5,
+   "fin": 19.21
+  },
+  {
+   "id": 7,
+   "quien": "Max",
+   "texto": "Yo soy el único sin pistola. Yo no cargo cosas. Nunca.",
+   "inicio": 19.45,
+   "fin": 22.61
+  },
+  {
+   "id": 8,
+   "quien": "Max",
+   "texto": "Por eso tengo a Leo. Él me moja… y yo le doy ánimos.",
+   "inicio": 22.85,
+   "fin": 25.81
+  },
+  {
+   "id": 9,
+   "quien": "Max",
+   "texto": "Los únicos que nunca se derriten son los patos del lago.",
+   "inicio": 26.05,
+   "fin": 29.13
+  },
+  {
+   "id": 10,
+   "quien": "Max",
+   "texto": "Y la única regla del salvavidas: nada de bombitas en el lago.",
+   "inicio": 29.35,
+   "fin": 32.9
+  },
+  {
+   "id": 11,
+   "quien": "Max",
+   "texto": "Hasta que un día anunciaron récord: ¡cincuenta grados!",
+   "inicio": 33.15,
+   "fin": 35.94
+  },
+  {
+   "id": 12,
+   "quien": "Max",
+   "texto": "Todos celebraban… y nadie vio a Leo.",
+   "inicio": 36.2,
+   "fin": 38.27
+  },
+  {
+   "id": 13,
+   "quien": "Max",
+   "texto": "Su pistola estaba vacía. Le quedaban diez segundos.",
+   "inicio": 38.5,
+   "fin": 41.56
+  },
+  {
+   "id": 14,
+   "quien": "Max",
+   "texto": "Yo no tenía pistola. Probé con el sombrero… y me derretí yo primero.",
+   "inicio": 41.8,
+   "fin": 45.87
+  },
+  {
+   "id": 15,
+   "quien": "Max",
+   "texto": "Entonces me acordé de los patos… y de la regla prohibida.",
+   "inicio": 46.7,
+   "fin": 49.74
+  },
+  {
+   "id": 16,
+   "quien": "Max",
+   "texto": "¡BOMBITA!",
+   "tts": "¡Bombitaaa!",
+   "inicio": 50.0,
+   "fin": 50.81
+  },
+  {
+   "id": 17,
+   "quien": "Leo",
+   "texto": "¿Me salvaste sin pistola?",
+   "inicio": 52.8,
+   "fin": 54.42
+  },
+  {
+   "id": 18,
+   "quien": "Max",
+   "texto": "No cargo cosas. Cargo el lago.",
+   "inicio": 54.6,
+   "fin": 56.46
+  },
+  {
+   "id": 19,
+   "quien": "Salva",
+   "texto": "¡Castigo: treinta segundos fuera del agua!",
+   "inicio": 56.7,
+   "fin": 59.11
+  },
+  {
+   "id": 20,
+   "quien": "Max",
+   "texto": "Eso es pena de muerte.",
+   "inicio": 59.3,
+   "fin": 60.65
+  },
+  {
+   "id": 21,
+   "quien": "Max",
+   "texto": "¿A quién mojarías tú primero?",
+   "inicio": 60.95,
+   "fin": 62.56
+  },
+  {
+   "id": 22,
+   "quien": "Max",
+   "texto": "¡Suscríbete para ver más!",
+   "inicio": 62.8,
+   "fin": 64.31
+  }
+ ],
+ "duracion_total": 65.0
+}

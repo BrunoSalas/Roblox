@@ -1,0 +1,144 @@
+{
+ "titulo": "El ranking de amigos",
+ "protagonista": "Max",
+ "regla": "Cuántos amigos tienes aparece sobre tu cabeza y todos viven para subirlo",
+ "voz": "Kokoro (Max em_alex, Leo em_santa, Heladero em_alex grave)",
+ "lineas": [
+  {
+   "id": 1,
+   "quien": "Max",
+   "texto": "En mi ciudad, cuántos amigos tienes va sobre tu cabeza.",
+   "inicio": 0.3,
+   "fin": 3.33
+  },
+  {
+   "id": 2,
+   "quien": "Max",
+   "texto": "Y todos viven para subirlo.",
+   "inicio": 3.55,
+   "fin": 5.36
+  },
+  {
+   "id": 3,
+   "quien": "Max",
+   "texto": "El heladero regala helados: noventa y nueve amigos.",
+   "inicio": 5.6,
+   "fin": 8.41
+  },
+  {
+   "id": 4,
+   "quien": "Max",
+   "texto": "La profe pone veinte a todos: doscientos amigos.",
+   "inicio": 8.65,
+   "fin": 11.36
+  },
+  {
+   "id": 5,
+   "quien": "Max",
+   "texto": "Yo tengo uno. Leo.",
+   "inicio": 11.6,
+   "fin": 12.9
+  },
+  {
+   "id": 6,
+   "quien": "Leo",
+   "texto": "Un amigo de verdad vale por cien.",
+   "inicio": 13.15,
+   "fin": 15.11
+  },
+  {
+   "id": 7,
+   "quien": "Max",
+   "texto": "Lo dice porque tiene uno.",
+   "inicio": 15.35,
+   "fin": 16.94
+  },
+  {
+   "id": 8,
+   "quien": "Max",
+   "texto": "Así que hoy decidí subir mi número en treinta segundos.",
+   "inicio": 17.2,
+   "fin": 20.33
+  },
+  {
+   "id": 9,
+   "quien": "Max",
+   "texto": "Saludé a todos…",
+   "inicio": 20.6,
+   "fin": 21.69
+  },
+  {
+   "id": 10,
+   "quien": "Max",
+   "texto": "…ayudé a cruzar la calle…",
+   "tts": "ayudé a cruzar la calle…",
+   "inicio": 22.2,
+   "fin": 23.72
+  },
+  {
+   "id": 11,
+   "quien": "Max",
+   "texto": "…y le aplaudí al policía.",
+   "tts": "y le aplaudí al policía.",
+   "inicio": 24.2,
+   "fin": 25.79
+  },
+  {
+   "id": 12,
+   "quien": "Max",
+   "texto": "Nada. Seguía en uno.",
+   "inicio": 26.8,
+   "fin": 27.95
+  },
+  {
+   "id": 13,
+   "quien": "Max",
+   "texto": "Hasta que el señor de los noventa y nueve amigos se resbaló en el lago.",
+   "inicio": 28.4,
+   "fin": 32.05
+  },
+  {
+   "id": 14,
+   "quien": "Max",
+   "texto": "Noventa y nueve amigos… y todos sacaron el celular.",
+   "inicio": 32.4,
+   "fin": 35.17
+  },
+  {
+   "id": 15,
+   "quien": "Heladero",
+   "texto": "¿Y mis noventa y nueve amigos?",
+   "inicio": 38.8,
+   "fin": 40.83
+  },
+  {
+   "id": 16,
+   "quien": "Max",
+   "texto": "Te quedan dos. Pero esos sí te sacan del agua.",
+   "inicio": 41.1,
+   "fin": 43.61
+  },
+  {
+   "id": 17,
+   "quien": "Leo",
+   "texto": "¿Ves? Vale por cien.",
+   "inicio": 43.9,
+   "fin": 45.16
+  },
+  {
+   "id": 18,
+   "quien": "Max",
+   "texto": "¿Prefieres cien amigos… o uno de verdad?",
+   "inicio": 45.6,
+   "fin": 47.66
+  },
+  {
+   "id": 19,
+   "quien": "Max",
+   "texto": "¡Suscríbete para ver más!",
+   "inicio": 47.9,
+   "fin": 49.41
+  }
+ ],
+ "duracion_total": 50.0
+}

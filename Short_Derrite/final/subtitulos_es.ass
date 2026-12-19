@@ -1,0 +1,61 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Archivo Black,78,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,6,2,2,70,130,560,1
+Style: Regla,Archivo Black,84,&H0033D7FF,&H00FFFFFF,&H00000000,&H64000000,1,0,0,0,100,100,1,0,1,8,3,8,60,60,230,1
+Style: Top,Archivo Black,80,&H0033D7FF,&H00FFFFFF,&H00000000,&H64000000,1,0,0,0,100,100,1,0,1,8,3,2,60,60,500,1
+Style: Cta,Archivo Black,108,&H0033D7FF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,2,0,1,9,4,8,60,60,250,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:02.78,Sub,,0,0,0,,{\fad(60,60)}En mi ciudad, si pasas\Ntreinta segundos seco…
+Dialogue: 0,0:00:02.82,0:00:03.45,Sub,,0,0,0,,{\fad(60,60)}te derrites.
+Dialogue: 0,0:00:03.60,0:00:07.32,Sub,,0,0,0,,{\fad(60,60)}Aquí hace tanto calor que hay que\Nmojarse cada treinta segundos.
+Dialogue: 0,0:00:07.45,0:00:09.82,Sub,,0,0,0,,{\fad(60,60)}Por eso todos llevan\Nuna pistola de agua.
+Dialogue: 0,0:00:09.86,0:00:10.71,Sub,,0,0,0,,{\fad(60,60)}No para pelear:
+Dialogue: 0,0:00:10.75,0:00:11.42,Sub,,0,0,0,,{\fad(60,60)}para ayudar.
+Dialogue: 0,0:00:11.55,0:00:13.04,Sub,,0,0,0,,{\fad(60,60)}La profe no\Npasa lista:
+Dialogue: 0,0:00:13.08,0:00:13.84,Sub,,0,0,0,,{\fad(60,60)}pasa chorro.
+Dialogue: 0,0:00:13.95,0:00:15.55,Sub,,0,0,0,,{\fad(60,60)}El policía no\Npone multas…
+Dialogue: 0,0:00:15.59,0:00:16.36,Sub,,0,0,0,,{\fad(60,60)}pone chorros.
+Dialogue: 0,0:00:16.50,0:00:19.32,Sub,,0,0,0,,{\fad(60,60)}Y los helados duran\Nexactamente tres segundos.
+Dialogue: 0,0:00:19.45,0:00:21.19,Sub,,0,0,0,,{\fad(60,60)}Yo soy el único\Nsin pistola.
+Dialogue: 0,0:00:21.23,0:00:22.33,Sub,,0,0,0,,{\fad(60,60)}Yo no cargo cosas.
+Dialogue: 0,0:00:22.37,0:00:22.71,Sub,,0,0,0,,{\fad(60,60)}Nunca.
+Dialogue: 0,0:00:22.85,0:00:24.05,Sub,,0,0,0,,{\fad(60,60)}Por eso\Ntengo a Leo.
+Dialogue: 0,0:00:24.09,0:00:24.73,Sub,,0,0,0,,{\fad(60,60)}Él me moja…
+Dialogue: 0,0:00:24.77,0:00:25.91,Sub,,0,0,0,,{\fad(60,60)}y yo le\Ndoy ánimos.
+Dialogue: 0,0:00:26.05,0:00:29.24,Sub,,0,0,0,,{\fad(60,60)}Los únicos que nunca se\Nderriten son los patos del lago.
+Dialogue: 0,0:00:29.35,0:00:31.28,Sub,,0,0,0,,{\fad(60,60)}Y la única regla\Ndel salvavidas:
+Dialogue: 0,0:00:31.32,0:00:33.01,Sub,,0,0,0,,{\fad(60,60)}nada de bombitas\Nen el lago.
+Dialogue: 0,0:00:33.15,0:00:35.05,Sub,,0,0,0,,{\fad(60,60)}Hasta que un día\Nanunciaron récord:
+Dialogue: 0,0:00:35.09,0:00:36.04,Sub,,0,0,0,,{\fad(60,60)}¡cincuenta grados!
+Dialogue: 0,0:00:36.20,0:00:37.23,Sub,,0,0,0,,{\fad(60,60)}Todos celebraban…
+Dialogue: 0,0:00:37.27,0:00:38.37,Sub,,0,0,0,,{\fad(60,60)}y nadie vio a Leo.
+Dialogue: 0,0:00:38.50,0:00:40.00,Sub,,0,0,0,,{\fad(60,60)}Su pistola\Nestaba vacía.
+Dialogue: 0,0:00:40.04,0:00:41.67,Sub,,0,0,0,,{\fad(60,60)}Le quedaban\Ndiez segundos.
+Dialogue: 0,0:00:41.80,0:00:43.04,Sub,,0,0,0,,{\fad(60,60)}Yo no tenía\Npistola.
+Dialogue: 0,0:00:43.08,0:00:44.44,Sub,,0,0,0,,{\fad(60,60)}Probé con\Nel sombrero…
+Dialogue: 0,0:00:44.48,0:00:45.98,Sub,,0,0,0,,{\fad(60,60)}y me derretí\Nyo primero.
+Dialogue: 0,0:00:46.70,0:00:48.48,Sub,,0,0,0,,{\fad(60,60)}Entonces me acordé\Nde los patos…
+Dialogue: 0,0:00:48.52,0:00:49.85,Sub,,0,0,0,,{\fad(60,60)}y de la regla\Nprohibida.
+Dialogue: 0,0:00:50.00,0:00:50.92,Sub,,0,0,0,,{\fad(60,60)}¡BOMBITA!
+Dialogue: 0,0:00:52.80,0:00:54.52,Sub,,0,0,0,,{\fad(60,60)}¿Me salvaste\Nsin pistola?
+Dialogue: 0,0:00:54.60,0:00:55.60,Sub,,0,0,0,,{\fad(60,60)}No cargo cosas.
+Dialogue: 0,0:00:55.64,0:00:56.57,Sub,,0,0,0,,{\fad(60,60)}Cargo el lago.
+Dialogue: 0,0:00:56.70,0:00:57.22,Sub,,0,0,0,,{\fad(60,60)}¡Castigo:
+Dialogue: 0,0:00:57.26,0:00:59.22,Sub,,0,0,0,,{\fad(60,60)}treinta segundos\Nfuera del agua!
+Dialogue: 0,0:00:59.30,0:01:00.76,Sub,,0,0,0,,{\fad(60,60)}Eso es pena\Nde muerte.
+Dialogue: 3,0:00:00.30,0:00:03.40,Regla,,0,0,0,,{\fscx40\fscy40\t(0,170,\fscx112\fscy112)\t(170,300,\fscx100\fscy100)\fad(0,200)}30 SEG SECO\N= TE DERRITES
+Dialogue: 3,0:00:33.20,0:00:36.10,Regla,,0,0,0,,{\fscx40\fscy40\t(0,170,\fscx112\fscy112)\t(170,300,\fscx100\fscy100)\fad(0,200)}¡RÉCORD:\N50 °C!
+Dialogue: 3,0:00:38.60,0:00:39.60,Regla,,0,0,0,,{\fscx70\fscy70\t(0,120,\fscx110\fscy110)\t(120,250,\fscx100\fscy100)\c&H3C3CFF&}QUEDAN 10 s
+Dialogue: 3,0:00:39.60,0:00:40.60,Regla,,0,0,0,,{\fscx70\fscy70\t(0,120,\fscx110\fscy110)\t(120,250,\fscx100\fscy100)\c&H3C3CFF&}QUEDAN 9 s
+Dialogue: 3,0:00:40.60,0:00:41.60,Regla,,0,0,0,,{\fscx70\fscy70\t(0,120,\fscx110\fscy110)\t(120,250,\fscx100\fscy100)\c&H3C3CFF&}QUEDAN 8 s
+Dialogue: 3,0:00:49.40,0:00:51.00,Regla,,0,0,0,,{\fscx70\fscy70\t(0,120,\fscx115\fscy115)\c&H3C3CFF&}¡QUEDA 1 s!
+Dialogue: 3,0:01:00.95,0:01:02.76,Top,,0,0,0,,{\fad(150,150)}¿A QUIÉN MOJARÍAS\NTÚ PRIMERO?
+Dialogue: 3,0:01:02.80,0:01:05.00,Cta,,0,0,0,,{\fscx40\fscy40\t(0,180,\fscx115\fscy115)\t(180,320,\fscx100\fscy100)}¡SUSCRÍBETE\NPARA VER MÁS!
