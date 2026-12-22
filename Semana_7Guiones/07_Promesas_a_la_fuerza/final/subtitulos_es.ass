@@ -1,0 +1,58 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Archivo Black,86,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,8,3,2,60,60,540,1
+Style: Regla,Archivo Black,72,&H0033D7FF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,8,3,8,50,50,240,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.10,0:00:00.33,Sub,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H008F8CFF&}{\c&H0033D7FF&}¡NO{\c&H008F8CFF&} PUEDO PARAR!
+Dialogue: 0,0:00:00.33,0:00:00.68,Sub,,0,0,0,,{\c&H008F8CFF&}¡NO {\c&H0033D7FF&}PUEDO{\c&H008F8CFF&} PARAR!
+Dialogue: 0,0:00:00.68,0:00:01.26,Sub,,0,0,0,,{\c&H008F8CFF&}¡NO PUEDO {\c&H0033D7FF&}PARAR!{\c&H008F8CFF&}
+Dialogue: 0,0:00:01.35,0:00:01.67,Sub,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H00FFFFFF&}{\c&H0033D7FF&}AQUÍ,{\c&H00FFFFFF&}
+Dialogue: 0,0:00:01.67,0:00:01.83,Sub,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H00FFFFFF&}{\c&H0033D7FF&}LO{\c&H00FFFFFF&} QUE PROMETES
+Dialogue: 0,0:00:01.83,0:00:02.05,Sub,,0,0,0,,{\c&H00FFFFFF&}LO {\c&H0033D7FF&}QUE{\c&H00FFFFFF&} PROMETES
+Dialogue: 0,0:00:02.05,0:00:02.53,Sub,,0,0,0,,{\c&H00FFFFFF&}LO QUE {\c&H0033D7FF&}PROMETES{\c&H00FFFFFF&}
+Dialogue: 0,0:00:02.53,0:00:02.69,Sub,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H00FFFFFF&}{\c&H0033D7FF&}EN{\c&H00FFFFFF&} AÑO NUEVO
+Dialogue: 0,0:00:02.69,0:00:02.91,Sub,,0,0,0,,{\c&H00FFFFFF&}EN {\c&H0033D7FF&}AÑO{\c&H00FFFFFF&} NUEVO
+Dialogue: 0,0:00:02.91,0:00:03.23,Sub,,0,0,0,,{\c&H00FFFFFF&}EN AÑO {\c&H0033D7FF&}NUEVO{\c&H00FFFFFF&}
+Dialogue: 0,0:00:03.23,0:00:03.39,Sub,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H00FFFFFF&}{\c&H0033D7FF&}SE{\c&H00FFFFFF&} CUMPLE A
+Dialogue: 0,0:00:03.39,0:00:03.77,Sub,,0,0,0,,{\c&H00FFFFFF&}SE {\c&H0033D7FF&}CUMPLE{\c&H00FFFFFF&} A
+Dialogue: 0,0:00:03.77,0:00:03.88,Sub,,0,0,0,,{\c&H00FFFFFF&}SE CUMPLE {\c&H0033D7FF&}A{\c&H00FFFFFF&}
+Dialogue: 0,0:00:03.88,0:00:04.04,Sub,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H00FFFFFF&}{\c&H0033D7FF&}LA{\c&H00FFFFFF&} FUERZA.
+Dialogue: 0,0:00:04.04,0:00:04.65,Sub,,0,0,0,,{\c&H00FFFFFF&}LA {\c&H0033D7FF&}FUERZA.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:04.80,0:00:05.04,Sub,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H00FFFFFF&}{\c&H0033D7FF&}¡YO{\c&H00FFFFFF&} QUERÍA TORTA!
+Dialogue: 0,0:00:05.04,0:00:05.47,Sub,,0,0,0,,{\c&H00FFFFFF&}¡YO {\c&H0033D7FF&}QUERÍA{\c&H00FFFFFF&} TORTA!
+Dialogue: 0,0:00:05.47,0:00:06.08,Sub,,0,0,0,,{\c&H00FFFFFF&}¡YO QUERÍA {\c&H0033D7FF&}TORTA!{\c&H00FFFFFF&}
+Dialogue: 0,0:00:06.20,0:00:06.47,Sub,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H00FFFFFF&}{\c&H0033D7FF&}¡VOY{\c&H00FFFFFF&} POR LA
+Dialogue: 0,0:00:06.47,0:00:06.68,Sub,,0,0,0,,{\c&H00FFFFFF&}¡VOY {\c&H0033D7FF&}POR{\c&H00FFFFFF&} LA
+Dialogue: 0,0:00:06.68,0:00:06.84,Sub,,0,0,0,,{\c&H00FFFFFF&}¡VOY POR {\c&H0033D7FF&}LA{\c&H00FFFFFF&}
+Dialogue: 0,0:00:06.84,0:00:07.21,Sub,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H00FFFFFF&}{\c&H0033D7FF&}PÁGINA{\c&H00FFFFFF&} NUEVE!
+Dialogue: 0,0:00:07.21,0:00:07.76,Sub,,0,0,0,,{\c&H00FFFFFF&}PÁGINA {\c&H0033D7FF&}NUEVE!{\c&H00FFFFFF&}
+Dialogue: 0,0:00:07.90,0:00:08.07,Sub,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H008F8CFF&}{\c&H0033D7FF&}¿Y{\c&H008F8CFF&} TÚ QUÉ
+Dialogue: 0,0:00:08.07,0:00:08.24,Sub,,0,0,0,,{\c&H008F8CFF&}¿Y {\c&H0033D7FF&}TÚ{\c&H008F8CFF&} QUÉ
+Dialogue: 0,0:00:08.24,0:00:08.46,Sub,,0,0,0,,{\c&H008F8CFF&}¿Y TÚ {\c&H0033D7FF&}QUÉ{\c&H008F8CFF&}
+Dialogue: 0,0:00:08.46,0:00:09.32,Sub,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H008F8CFF&}{\c&H0033D7FF&}PROMETISTE?{\c&H008F8CFF&}
+Dialogue: 0,0:00:09.35,0:00:09.52,Sub,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H00FFFFFF&}{\c&H0033D7FF&}NO{\c&H00FFFFFF&} ENAMORARME.
+Dialogue: 0,0:00:09.52,0:00:10.20,Sub,,0,0,0,,{\c&H00FFFFFF&}NO {\c&H0033D7FF&}ENAMORARME.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:10.20,0:00:11.06,Sub,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H00FFFFFF&}{\c&H0033D7FF&}FACILÍSIMO.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:11.50,0:00:11.98,Sub,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H00D79BFF&}{\c&H0033D7FF&}¡FELIZ{\c&H00D79BFF&} AÑO!
+Dialogue: 0,0:00:11.98,0:00:12.50,Sub,,0,0,0,,{\c&H00D79BFF&}¡FELIZ {\c&H0033D7FF&}AÑO!{\c&H00D79BFF&}
+Dialogue: 0,0:00:12.70,0:00:13.07,Sub,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H00FFFFFF&}{\c&H0033D7FF&}¡FELIZ{\c&H00FFFFFF&} AÑOOOO!
+Dialogue: 0,0:00:13.07,0:00:13.67,Sub,,0,0,0,,{\c&H00FFFFFF&}¡FELIZ {\c&H0033D7FF&}AÑOOOO!{\c&H00FFFFFF&}
+Dialogue: 0,0:00:15.70,0:00:15.94,Sub,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H00D79BFF&}{\c&H0033D7FF&}¡YO{\c&H00D79BFF&} PROMETÍ
+Dialogue: 0,0:00:15.94,0:00:16.42,Sub,,0,0,0,,{\c&H00D79BFF&}¡YO {\c&H0033D7FF&}PROMETÍ{\c&H00D79BFF&}
+Dialogue: 0,0:00:16.42,0:00:16.89,Sub,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H00D79BFF&}{\c&H0033D7FF&}ABRAZAR{\c&H00D79BFF&} A TODOS!
+Dialogue: 0,0:00:16.89,0:00:17.01,Sub,,0,0,0,,{\c&H00D79BFF&}ABRAZAR {\c&H0033D7FF&}A{\c&H00D79BFF&} TODOS!
+Dialogue: 0,0:00:17.01,0:00:17.61,Sub,,0,0,0,,{\c&H00D79BFF&}ABRAZAR A {\c&H0033D7FF&}TODOS!{\c&H00D79BFF&}
+Dialogue: 0,0:00:18.60,0:00:18.78,Sub,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H00FFFFFF&}{\c&H0033D7FF&}¿Y{\c&H00FFFFFF&} TÚ QUÉ
+Dialogue: 0,0:00:18.78,0:00:18.95,Sub,,0,0,0,,{\c&H00FFFFFF&}¿Y {\c&H0033D7FF&}TÚ{\c&H00FFFFFF&} QUÉ
+Dialogue: 0,0:00:18.95,0:00:19.19,Sub,,0,0,0,,{\c&H00FFFFFF&}¿Y TÚ {\c&H0033D7FF&}QUÉ{\c&H00FFFFFF&}
+Dialogue: 0,0:00:19.19,0:00:20.08,Sub,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H00FFFFFF&}{\c&H0033D7FF&}PROMETISTE?{\c&H00FFFFFF&}
+Dialogue: 3,0:00:01.35,0:00:04.50,Regla,,0,0,0,,{\fscx40\fscy40\t(0,150,\fscx112\fscy112)\t(150,260,\fscx100\fscy100)\fad(0,120)}PROMESAS A LA FUERZA
+Dialogue: 3,0:00:18.60,0:00:20.80,Regla,,0,0,0,,{\fscx40\fscy40\t(0,150,\fscx112\fscy112)\t(150,260,\fscx100\fscy100)\fad(0,120)}¿QUÉ PROMETISTE?

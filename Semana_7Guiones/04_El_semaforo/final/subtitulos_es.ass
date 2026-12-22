@@ -1,0 +1,61 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Archivo Black,86,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,8,3,2,60,60,540,1
+Style: Regla,Archivo Black,72,&H0033D7FF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,8,3,8,50,50,240,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.10,0:00:00.53,Sub,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H00FFFFFF&}{\c&H0033D7FF&}¡NADIE{\c&H00FFFFFF&} TOQUE
+Dialogue: 0,0:00:00.53,0:00:00.89,Sub,,0,0,0,,{\c&H00FFFFFF&}¡NADIE {\c&H0033D7FF&}TOQUE{\c&H00FFFFFF&}
+Dialogue: 0,0:00:00.89,0:00:01.44,Sub,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H00FFFFFF&}{\c&H0033D7FF&}NADA!{\c&H00FFFFFF&}
+Dialogue: 0,0:00:01.45,0:00:01.79,Sub,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H00FFFFFF&}{\c&H0033D7FF&}LLEVA{\c&H00FFFFFF&} TRES AÑOS
+Dialogue: 0,0:00:01.79,0:00:02.08,Sub,,0,0,0,,{\c&H00FFFFFF&}LLEVA {\c&H0033D7FF&}TRES{\c&H00FFFFFF&} AÑOS
+Dialogue: 0,0:00:02.08,0:00:02.36,Sub,,0,0,0,,{\c&H00FFFFFF&}LLEVA TRES {\c&H0033D7FF&}AÑOS{\c&H00FFFFFF&}
+Dialogue: 0,0:00:02.36,0:00:02.53,Sub,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H00FFFFFF&}{\c&H0033D7FF&}EN{\c&H00FFFFFF&} ROJO.
+Dialogue: 0,0:00:02.53,0:00:02.87,Sub,,0,0,0,,{\c&H00FFFFFF&}EN {\c&H0033D7FF&}ROJO.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:02.87,0:00:03.04,Sub,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H00FFFFFF&}{\c&H0033D7FF&}SI{\c&H00FFFFFF&} CAMBIA,
+Dialogue: 0,0:00:03.04,0:00:03.50,Sub,,0,0,0,,{\c&H00FFFFFF&}SI {\c&H0033D7FF&}CAMBIA,{\c&H00FFFFFF&}
+Dialogue: 0,0:00:03.50,0:00:04.29,Sub,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H00FFFFFF&}{\c&H0033D7FF&}DESAPARECEMOS{\c&H00FFFFFF&}
+Dialogue: 0,0:00:04.29,0:00:04.87,Sub,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H00FFFFFF&}{\c&H0033D7FF&}TODOS.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:05.00,0:00:05.32,Sub,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H008F8CFF&}{\c&H0033D7FF&}¿QUÉ{\c&H008F8CFF&} BOTÓN?
+Dialogue: 0,0:00:05.32,0:00:05.94,Sub,,0,0,0,,{\c&H008F8CFF&}¿QUÉ {\c&H0033D7FF&}BOTÓN?{\c&H008F8CFF&}
+Dialogue: 0,0:00:06.20,0:00:06.86,Sub,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H00FFFFFF&}{\c&H0033D7FF&}¡LEO!{\c&H00FFFFFF&}
+Dialogue: 0,0:00:07.00,0:00:07.25,Sub,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H00FFFFFF&}{\c&H0033D7FF&}¡YO{\c&H00FFFFFF&} ME COMÍ
+Dialogue: 0,0:00:07.25,0:00:07.45,Sub,,0,0,0,,{\c&H00FFFFFF&}¡YO {\c&H0033D7FF&}ME{\c&H00FFFFFF&} COMÍ
+Dialogue: 0,0:00:07.45,0:00:07.76,Sub,,0,0,0,,{\c&H00FFFFFF&}¡YO ME {\c&H0033D7FF&}COMÍ{\c&H00FFFFFF&}
+Dialogue: 0,0:00:07.76,0:00:07.95,Sub,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H00FFFFFF&}{\c&H0033D7FF&}TU{\c&H00FFFFFF&} PIZZA!
+Dialogue: 0,0:00:07.95,0:00:08.58,Sub,,0,0,0,,{\c&H00FFFFFF&}TU {\c&H0033D7FF&}PIZZA!{\c&H00FFFFFF&}
+Dialogue: 0,0:00:08.60,0:00:08.78,Sub,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H00FFFFFF&}{\c&H0033D7FF&}¡Y{\c&H00FFFFFF&} YO ODIO
+Dialogue: 0,0:00:08.78,0:00:08.95,Sub,,0,0,0,,{\c&H00FFFFFF&}¡Y {\c&H0033D7FF&}YO{\c&H00FFFFFF&} ODIO
+Dialogue: 0,0:00:08.95,0:00:09.24,Sub,,0,0,0,,{\c&H00FFFFFF&}¡Y YO {\c&H0033D7FF&}ODIO{\c&H00FFFFFF&}
+Dialogue: 0,0:00:09.24,0:00:09.42,Sub,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H00FFFFFF&}{\c&H0033D7FF&}TU{\c&H00FFFFFF&} CORTE DE
+Dialogue: 0,0:00:09.42,0:00:09.77,Sub,,0,0,0,,{\c&H00FFFFFF&}TU {\c&H0033D7FF&}CORTE{\c&H00FFFFFF&} DE
+Dialogue: 0,0:00:09.77,0:00:09.95,Sub,,0,0,0,,{\c&H00FFFFFF&}TU CORTE {\c&H0033D7FF&}DE{\c&H00FFFFFF&}
+Dialogue: 0,0:00:09.95,0:00:10.48,Sub,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H00FFFFFF&}{\c&H0033D7FF&}PELO!{\c&H00FFFFFF&}
+Dialogue: 0,0:00:10.50,0:00:10.84,Sub,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H008F8CFF&}{\c&H0033D7FF&}¡NUNCA{\c&H008F8CFF&} FUI TU
+Dialogue: 0,0:00:10.84,0:00:11.03,Sub,,0,0,0,,{\c&H008F8CFF&}¡NUNCA {\c&H0033D7FF&}FUI{\c&H008F8CFF&} TU
+Dialogue: 0,0:00:11.03,0:00:11.18,Sub,,0,0,0,,{\c&H008F8CFF&}¡NUNCA FUI {\c&H0033D7FF&}TU{\c&H008F8CFF&}
+Dialogue: 0,0:00:11.18,0:00:11.47,Sub,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H008F8CFF&}{\c&H0033D7FF&}MEJOR{\c&H008F8CFF&} AMIGO!…
+Dialogue: 0,0:00:11.47,0:00:11.86,Sub,,0,0,0,,{\c&H008F8CFF&}MEJOR {\c&H0033D7FF&}AMIGO!…{\c&H008F8CFF&}
+Dialogue: 0,0:00:11.86,0:00:12.35,Sub,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H008F8CFF&}{\c&H0033D7FF&}¡MENTIRA,{\c&H008F8CFF&}
+Dialogue: 0,0:00:12.35,0:00:12.72,Sub,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H008F8CFF&}{\c&H0033D7FF&}SÍ!{\c&H008F8CFF&}
+Dialogue: 0,0:00:15.00,0:00:15.85,Sub,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H00FFFFFF&}{\c&H0033D7FF&}¿ESTAMOS?{\c&H00FFFFFF&}
+Dialogue: 0,0:00:18.00,0:00:18.35,Sub,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H00FFFFFF&}{\c&H0033D7FF&}¡TRES{\c&H00FFFFFF&} AÑOS
+Dialogue: 0,0:00:18.35,0:00:18.65,Sub,,0,0,0,,{\c&H00FFFFFF&}¡TRES {\c&H0033D7FF&}AÑOS{\c&H00FFFFFF&}
+Dialogue: 0,0:00:18.65,0:00:19.18,Sub,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H00FFFFFF&}{\c&H0033D7FF&}JUNTANDO{\c&H00FFFFFF&}
+Dialogue: 0,0:00:19.18,0:00:19.95,Sub,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H00FFFFFF&}{\c&H0033D7FF&}CLIENTES!{\c&H00FFFFFF&}
+Dialogue: 0,0:00:20.80,0:00:21.21,Sub,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H00FFFFFF&}{\c&H0033D7FF&}¿USTED{\c&H00FFFFFF&} INVENTÓ LA
+Dialogue: 0,0:00:21.21,0:00:21.68,Sub,,0,0,0,,{\c&H00FFFFFF&}¿USTED {\c&H0033D7FF&}INVENTÓ{\c&H00FFFFFF&} LA
+Dialogue: 0,0:00:21.68,0:00:21.85,Sub,,0,0,0,,{\c&H00FFFFFF&}¿USTED INVENTÓ {\c&H0033D7FF&}LA{\c&H00FFFFFF&}
+Dialogue: 0,0:00:21.85,0:00:22.44,Sub,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H00FFFFFF&}{\c&H0033D7FF&}REGLA?{\c&H00FFFFFF&}
+Dialogue: 0,0:00:22.45,0:00:22.85,Sub,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H00FFFFFF&}{\c&H0033D7FF&}¿QUIERE{\c&H00FFFFFF&} UNA
+Dialogue: 0,0:00:22.85,0:00:23.06,Sub,,0,0,0,,{\c&H00FFFFFF&}¿QUIERE {\c&H0033D7FF&}UNA{\c&H00FFFFFF&}
+Dialogue: 0,0:00:23.06,0:00:23.74,Sub,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H00FFFFFF&}{\c&H0033D7FF&}EMPANADA?{\c&H00FFFFFF&}
+Dialogue: 3,0:00:01.45,0:00:04.70,Regla,,0,0,0,,{\fscx40\fscy40\t(0,150,\fscx112\fscy112)\t(150,260,\fscx100\fscy100)\fad(0,120)}SI CAMBIA A VERDE…\NDESAPARECEMOS
+Dialogue: 3,0:00:23.30,0:00:24.40,Regla,,0,0,0,,{\fscx40\fscy40\t(0,150,\fscx112\fscy112)\t(150,260,\fscx100\fscy100)\fad(0,120)}¿LA COMPRARÍAS?

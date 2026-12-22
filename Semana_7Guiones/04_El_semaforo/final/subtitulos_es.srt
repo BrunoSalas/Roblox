@@ -1,0 +1,44 @@
+1
+00:00:00,100 --> 00:00:01,410
+¡NADIE TOQUE NADA!
+
+2
+00:00:01,450 --> 00:00:04,840
+Lleva tres años en rojo. Si cambia, desaparecemos todos.
+
+3
+00:00:05,000 --> 00:00:05,910
+¿Qué botón?
+
+4
+00:00:06,200 --> 00:00:06,830
+¡LEO!
+
+5
+00:00:07,000 --> 00:00:08,550
+¡Yo me comí tu pizza!
+
+6
+00:00:08,600 --> 00:00:10,450
+¡Y yo odio tu corte de pelo!
+
+7
+00:00:10,500 --> 00:00:12,690
+¡Nunca fui tu mejor amigo!… ¡Mentira, sí!
+
+8
+00:00:15,000 --> 00:00:15,820
+¿Estamos?
+
+9
+00:00:18,000 --> 00:00:19,920
+¡Tres años juntando clientes!
+
+10
+00:00:20,800 --> 00:00:22,410
+¿Usted inventó la regla?
+
+11
+00:00:22,450 --> 00:00:23,710
+¿Quiere una empanada?
+

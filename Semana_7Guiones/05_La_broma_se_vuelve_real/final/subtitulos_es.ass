@@ -1,0 +1,72 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Archivo Black,86,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,8,3,2,60,60,540,1
+Style: Regla,Archivo Black,72,&H0033D7FF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,8,3,8,50,50,240,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.35,0:00:00.68,Sub,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H00FFFFFF&}{\c&H0033D7FF&}¿¡ESO{\c&H00FFFFFF&} ERA UNA
+Dialogue: 0,0:00:00.68,0:00:00.90,Sub,,0,0,0,,{\c&H00FFFFFF&}¿¡ESO {\c&H0033D7FF&}ERA{\c&H00FFFFFF&} UNA
+Dialogue: 0,0:00:00.90,0:00:01.12,Sub,,0,0,0,,{\c&H00FFFFFF&}¿¡ESO ERA {\c&H0033D7FF&}UNA{\c&H00FFFFFF&}
+Dialogue: 0,0:00:01.12,0:00:01.68,Sub,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H00FFFFFF&}{\c&H0033D7FF&}VACA!?{\c&H00FFFFFF&}
+Dialogue: 0,0:00:01.65,0:00:01.94,Sub,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H00FFFFFF&}{\c&H0033D7FF&}CADA{\c&H00FFFFFF&} 28 DE
+Dialogue: 0,0:00:01.94,0:00:02.11,Sub,,0,0,0,,{\c&H00FFFFFF&}CADA {\c&H0033D7FF&}28{\c&H00FFFFFF&} DE
+Dialogue: 0,0:00:02.11,0:00:02.29,Sub,,0,0,0,,{\c&H00FFFFFF&}CADA 28 {\c&H0033D7FF&}DE{\c&H00FFFFFF&}
+Dialogue: 0,0:00:02.29,0:00:02.92,Sub,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H00FFFFFF&}{\c&H0033D7FF&}DICIEMBRE,{\c&H00FFFFFF&}
+Dialogue: 0,0:00:02.92,0:00:03.10,Sub,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H00FFFFFF&}{\c&H0033D7FF&}SI{\c&H00FFFFFF&} TE CREES
+Dialogue: 0,0:00:03.10,0:00:03.27,Sub,,0,0,0,,{\c&H00FFFFFF&}SI {\c&H0033D7FF&}TE{\c&H00FFFFFF&} CREES
+Dialogue: 0,0:00:03.27,0:00:03.62,Sub,,0,0,0,,{\c&H00FFFFFF&}SI TE {\c&H0033D7FF&}CREES{\c&H00FFFFFF&}
+Dialogue: 0,0:00:03.62,0:00:03.79,Sub,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H00FFFFFF&}{\c&H0033D7FF&}LA{\c&H00FFFFFF&} BROMA,
+Dialogue: 0,0:00:03.79,0:00:04.19,Sub,,0,0,0,,{\c&H00FFFFFF&}LA {\c&H0033D7FF&}BROMA,{\c&H00FFFFFF&}
+Dialogue: 0,0:00:04.19,0:00:04.37,Sub,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H00FFFFFF&}{\c&H0033D7FF&}SE{\c&H00FFFFFF&} VUELVE REAL.
+Dialogue: 0,0:00:04.37,0:00:04.77,Sub,,0,0,0,,{\c&H00FFFFFF&}SE {\c&H0033D7FF&}VUELVE{\c&H00FFFFFF&} REAL.
+Dialogue: 0,0:00:04.77,0:00:05.30,Sub,,0,0,0,,{\c&H00FFFFFF&}SE VUELVE {\c&H0033D7FF&}REAL.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:05.30,0:00:05.72,Sub,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H008F8CFF&}{\c&H0033D7FF&}TIENES{\c&H008F8CFF&} UN TIBURÓN
+Dialogue: 0,0:00:05.72,0:00:05.90,Sub,,0,0,0,,{\c&H008F8CFF&}TIENES {\c&H0033D7FF&}UN{\c&H008F8CFF&} TIBURÓN
+Dialogue: 0,0:00:05.90,0:00:06.37,Sub,,0,0,0,,{\c&H008F8CFF&}TIENES UN {\c&H0033D7FF&}TIBURÓN{\c&H008F8CFF&}
+Dialogue: 0,0:00:06.37,0:00:06.97,Sub,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H008F8CFF&}{\c&H0033D7FF&}ATRÁS.{\c&H008F8CFF&}
+Dialogue: 0,0:00:06.90,0:00:07.15,Sub,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H00FFFFFF&}{\c&H0033D7FF&}¿EN{\c&H00FFFFFF&} SERIO?
+Dialogue: 0,0:00:07.15,0:00:07.77,Sub,,0,0,0,,{\c&H00FFFFFF&}¿EN {\c&H0033D7FF&}SERIO?{\c&H00FFFFFF&}
+Dialogue: 0,0:00:09.40,0:00:09.57,Sub,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H008F8CFF&}{\c&H0033D7FF&}¡Y{\c&H008F8CFF&} TU CASA
+Dialogue: 0,0:00:09.57,0:00:09.74,Sub,,0,0,0,,{\c&H008F8CFF&}¡Y {\c&H0033D7FF&}TU{\c&H008F8CFF&} CASA
+Dialogue: 0,0:00:09.74,0:00:10.03,Sub,,0,0,0,,{\c&H008F8CFF&}¡Y TU {\c&H0033D7FF&}CASA{\c&H008F8CFF&}
+Dialogue: 0,0:00:10.03,0:00:10.20,Sub,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H008F8CFF&}{\c&H0033D7FF&}ES{\c&H008F8CFF&} DE GELATINA!
+Dialogue: 0,0:00:10.20,0:00:10.38,Sub,,0,0,0,,{\c&H008F8CFF&}ES {\c&H0033D7FF&}DE{\c&H008F8CFF&} GELATINA!
+Dialogue: 0,0:00:10.38,0:00:11.13,Sub,,0,0,0,,{\c&H008F8CFF&}ES DE {\c&H0033D7FF&}GELATINA!{\c&H008F8CFF&}
+Dialogue: 0,0:00:11.15,0:00:11.31,Sub,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H00FFFFFF&}{\c&H0033D7FF&}NO{\c&H00FFFFFF&} TE CREO…
+Dialogue: 0,0:00:11.31,0:00:11.47,Sub,,0,0,0,,{\c&H00FFFFFF&}NO {\c&H0033D7FF&}TE{\c&H00FFFFFF&} CREO…
+Dialogue: 0,0:00:11.47,0:00:11.79,Sub,,0,0,0,,{\c&H00FFFFFF&}NO TE {\c&H0033D7FF&}CREO…{\c&H00FFFFFF&}
+Dialogue: 0,0:00:11.79,0:00:12.00,Sub,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H00FFFFFF&}{\c&H0033D7FF&}¿DE{\c&H00FFFFFF&} VERDAD?
+Dialogue: 0,0:00:12.00,0:00:12.60,Sub,,0,0,0,,{\c&H00FFFFFF&}¿DE {\c&H0033D7FF&}VERDAD?{\c&H00FFFFFF&}
+Dialogue: 0,0:00:14.30,0:00:14.58,Sub,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H00FFFFFF&}{\c&H0033D7FF&}LEO,{\c&H00FFFFFF&}
+Dialogue: 0,0:00:14.58,0:00:14.92,Sub,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H00FFFFFF&}{\c&H0033D7FF&}ATRÁS{\c&H00FFFFFF&} TUYO ESTÁ
+Dialogue: 0,0:00:14.92,0:00:15.20,Sub,,0,0,0,,{\c&H00FFFFFF&}ATRÁS {\c&H0033D7FF&}TUYO{\c&H00FFFFFF&} ESTÁ
+Dialogue: 0,0:00:15.20,0:00:15.48,Sub,,0,0,0,,{\c&H00FFFFFF&}ATRÁS TUYO {\c&H0033D7FF&}ESTÁ{\c&H00FFFFFF&}
+Dialogue: 0,0:00:15.48,0:00:15.65,Sub,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H00FFFFFF&}{\c&H0033D7FF&}TU{\c&H00FFFFFF&} EX.
+Dialogue: 0,0:00:15.65,0:00:16.05,Sub,,0,0,0,,{\c&H00FFFFFF&}TU {\c&H0033D7FF&}EX.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:16.05,0:00:16.30,Sub,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H008F8CFF&}{\c&H0033D7FF&}JA.{\c&H008F8CFF&}
+Dialogue: 0,0:00:16.30,0:00:16.49,Sub,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H008F8CFF&}{\c&H0033D7FF&}NO{\c&H008F8CFF&} CAIGO.
+Dialogue: 0,0:00:16.49,0:00:17.11,Sub,,0,0,0,,{\c&H008F8CFF&}NO {\c&H0033D7FF&}CAIGO.{\c&H008F8CFF&}
+Dialogue: 0,0:00:17.20,0:00:17.32,Sub,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H00FFFFFF&}{\c&H0033D7FF&}Y{\c&H00FFFFFF&} VINO CON
+Dialogue: 0,0:00:17.32,0:00:17.61,Sub,,0,0,0,,{\c&H00FFFFFF&}Y {\c&H0033D7FF&}VINO{\c&H00FFFFFF&} CON
+Dialogue: 0,0:00:17.61,0:00:17.85,Sub,,0,0,0,,{\c&H00FFFFFF&}Y VINO {\c&H0033D7FF&}CON{\c&H00FFFFFF&}
+Dialogue: 0,0:00:17.85,0:00:18.03,Sub,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H00FFFFFF&}{\c&H0033D7FF&}TU{\c&H00FFFFFF&} MAMÁ.
+Dialogue: 0,0:00:18.03,0:00:18.56,Sub,,0,0,0,,{\c&H00FFFFFF&}TU {\c&H0033D7FF&}MAMÁ.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:18.70,0:00:18.97,Sub,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H008F8CFF&}{\c&H0033D7FF&}¿CON{\c&H008F8CFF&} MI MAMÁ?
+Dialogue: 0,0:00:18.97,0:00:19.13,Sub,,0,0,0,,{\c&H008F8CFF&}¿CON {\c&H0033D7FF&}MI{\c&H008F8CFF&} MAMÁ?
+Dialogue: 0,0:00:19.13,0:00:19.63,Sub,,0,0,0,,{\c&H008F8CFF&}¿CON MI {\c&H0033D7FF&}MAMÁ?{\c&H008F8CFF&}
+Dialogue: 0,0:00:22.10,0:00:22.24,Sub,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H00FFFFFF&}{\c&H0033D7FF&}¿Y{\c&H00FFFFFF&} TÚ?
+Dialogue: 0,0:00:22.24,0:00:22.43,Sub,,0,0,0,,{\c&H00FFFFFF&}¿Y {\c&H0033D7FF&}TÚ?{\c&H00FFFFFF&}
+Dialogue: 0,0:00:22.43,0:00:22.75,Sub,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H00FFFFFF&}{\c&H0033D7FF&}TIENES{\c&H00FFFFFF&} ALGO EN
+Dialogue: 0,0:00:22.75,0:00:22.99,Sub,,0,0,0,,{\c&H00FFFFFF&}TIENES {\c&H0033D7FF&}ALGO{\c&H00FFFFFF&} EN
+Dialogue: 0,0:00:22.99,0:00:23.13,Sub,,0,0,0,,{\c&H00FFFFFF&}TIENES ALGO {\c&H0033D7FF&}EN{\c&H00FFFFFF&}
+Dialogue: 0,0:00:23.13,0:00:23.27,Sub,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H00FFFFFF&}{\c&H0033D7FF&}LA{\c&H00FFFFFF&} ESPALDA.
+Dialogue: 0,0:00:23.27,0:00:23.87,Sub,,0,0,0,,{\c&H00FFFFFF&}LA {\c&H0033D7FF&}ESPALDA.{\c&H00FFFFFF&}
+Dialogue: 3,0:00:01.65,0:00:05.10,Regla,,0,0,0,,{\fscx40\fscy40\t(0,150,\fscx112\fscy112)\t(150,260,\fscx100\fscy100)\fad(0,120)}SI TE LA CREES…\NSE VUELVE REAL
+Dialogue: 3,0:00:22.10,0:00:24.40,Regla,,0,0,0,,{\fscx40\fscy40\t(0,150,\fscx112\fscy112)\t(150,260,\fscx100\fscy100)\fad(0,120)}NO VOLTEES…

@@ -1,0 +1,48 @@
+1
+00:00:00,120 --> 00:00:01,270
+¡Que NO me gusta!
+
+2
+00:00:01,500 --> 00:00:05,220
+Aquí, si niegas que te gusta alguien, tus pies te llevan con esa persona.
+
+3
+00:00:05,350 --> 00:00:06,850
+¿Entonces sí te gusta?
+
+4
+00:00:06,850 --> 00:00:08,020
+¡Es solo una amiga!
+
+5
+00:00:09,250 --> 00:00:10,870
+Listo. De aquí no me muevo.
+
+6
+00:00:10,950 --> 00:00:12,000
+¿Ni un poquito?
+
+7
+00:00:12,050 --> 00:00:13,100
+¡Ni un poquito!
+
+8
+00:00:17,000 --> 00:00:17,810
+¿Te gusto?
+
+9
+00:00:19,000 --> 00:00:19,550
+Sí.
+
+10
+00:00:19,750 --> 00:00:21,700
+Qué tierno. A mí no me gusta nadie.
+
+11
+00:00:23,500 --> 00:00:24,640
+¡A mí tampoco!
+
+12
+00:00:26,000 --> 00:00:27,590
+¿Y a ti… quién NO te gusta?
+

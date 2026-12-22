@@ -1,0 +1,40 @@
+1
+00:00:00,100 --> 00:00:01,230
+¡NO PUEDO PARAR!
+
+2
+00:00:01,350 --> 00:00:04,620
+Aquí, lo que prometes en Año Nuevo se cumple a la fuerza.
+
+3
+00:00:04,800 --> 00:00:06,050
+¡Yo quería torta!
+
+4
+00:00:06,200 --> 00:00:07,730
+¡Voy por la página nueve!
+
+5
+00:00:07,900 --> 00:00:09,290
+¿Y tú qué prometiste?
+
+6
+00:00:09,350 --> 00:00:11,030
+No enamorarme. Facilísimo.
+
+7
+00:00:11,500 --> 00:00:12,470
+¡Feliz año!
+
+8
+00:00:12,700 --> 00:00:13,640
+¡Feliz añoooo!
+
+9
+00:00:15,700 --> 00:00:17,580
+¡Yo prometí abrazar a todos!
+
+10
+00:00:18,600 --> 00:00:20,050
+¿Y tú qué prometiste?
+

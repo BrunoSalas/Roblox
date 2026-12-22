@@ -1,0 +1,58 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Archivo Black,86,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,8,3,2,60,60,540,1
+Style: Regla,Archivo Black,72,&H0033D7FF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,8,3,8,50,50,240,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.10,0:00:00.33,Sub,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H008F8CFF&}{\c&H0033D7FF&}¿ME{\c&H008F8CFF&} PRESTAS CINCO
+Dialogue: 0,0:00:00.33,0:00:00.80,Sub,,0,0,0,,{\c&H008F8CFF&}¿ME {\c&H0033D7FF&}PRESTAS{\c&H008F8CFF&} CINCO
+Dialogue: 0,0:00:00.80,0:00:01.15,Sub,,0,0,0,,{\c&H008F8CFF&}¿ME PRESTAS {\c&H0033D7FF&}CINCO{\c&H008F8CFF&}
+Dialogue: 0,0:00:01.15,0:00:01.74,Sub,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H008F8CFF&}{\c&H0033D7FF&}ROBUX?{\c&H008F8CFF&}
+Dialogue: 0,0:00:01.70,0:00:02.01,Sub,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H00FFFFFF&}{\c&H0033D7FF&}AQUÍ,{\c&H00FFFFFF&}
+Dialogue: 0,0:00:02.01,0:00:02.16,Sub,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H00FFFFFF&}{\c&H0033D7FF&}SI{\c&H00FFFFFF&} LE DEBES
+Dialogue: 0,0:00:02.16,0:00:02.31,Sub,,0,0,0,,{\c&H00FFFFFF&}SI {\c&H0033D7FF&}LE{\c&H00FFFFFF&} DEBES
+Dialogue: 0,0:00:02.31,0:00:02.62,Sub,,0,0,0,,{\c&H00FFFFFF&}SI LE {\c&H0033D7FF&}DEBES{\c&H00FFFFFF&}
+Dialogue: 0,0:00:02.62,0:00:02.72,Sub,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H00FFFFFF&}{\c&H0033D7FF&}A{\c&H00FFFFFF&} ALGUIEN,
+Dialogue: 0,0:00:02.72,0:00:03.18,Sub,,0,0,0,,{\c&H00FFFFFF&}A {\c&H0033D7FF&}ALGUIEN,{\c&H00FFFFFF&}
+Dialogue: 0,0:00:03.18,0:00:03.33,Sub,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H00FFFFFF&}{\c&H0033D7FF&}LO{\c&H00FFFFFF&} CARGAS HASTA
+Dialogue: 0,0:00:03.33,0:00:03.69,Sub,,0,0,0,,{\c&H00FFFFFF&}LO {\c&H0033D7FF&}CARGAS{\c&H00FFFFFF&} HASTA
+Dialogue: 0,0:00:03.69,0:00:03.99,Sub,,0,0,0,,{\c&H00FFFFFF&}LO CARGAS {\c&H0033D7FF&}HASTA{\c&H00FFFFFF&}
+Dialogue: 0,0:00:03.99,0:00:04.63,Sub,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H00FFFFFF&}{\c&H0033D7FF&}PAGARLE.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:04.65,0:00:04.94,Sub,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H00FFFFFF&}{\c&H0033D7FF&}DOS{\c&H00FFFFFF&} PANES.
+Dialogue: 0,0:00:04.94,0:00:05.62,Sub,,0,0,0,,{\c&H00FFFFFF&}DOS {\c&H0033D7FF&}PANES.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:05.65,0:00:05.83,Sub,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H00FFFFFF&}{\c&H0033D7FF&}UN{\c&H00FFFFFF&} HELADO.
+Dialogue: 0,0:00:05.83,0:00:06.48,Sub,,0,0,0,,{\c&H00FFFFFF&}UN {\c&H0033D7FF&}HELADO.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:06.55,0:00:07.35,Sub,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H00FFFFFF&}{\c&H0033D7FF&}DESDE{\c&H00FFFFFF&} 2019.
+Dialogue: 0,0:00:07.35,0:00:08.32,Sub,,0,0,0,,{\c&H00FFFFFF&}DESDE {\c&H0033D7FF&}2019.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:08.70,0:00:09.17,Sub,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H00FFFFFF&}{\c&H0033D7FF&}¡MÍRAME!{\c&H00FFFFFF&}
+Dialogue: 0,0:00:09.17,0:00:09.98,Sub,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H00FFFFFF&}{\c&H0033D7FF&}¡LIVIANITO!{\c&H00FFFFFF&}
+Dialogue: 0,0:00:10.95,0:00:11.12,Sub,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H00FFFFFF&}{\c&H0033D7FF&}ME{\c&H00FFFFFF&} DEBES UN
+Dialogue: 0,0:00:11.12,0:00:11.46,Sub,,0,0,0,,{\c&H00FFFFFF&}ME {\c&H0033D7FF&}DEBES{\c&H00FFFFFF&} UN
+Dialogue: 0,0:00:11.46,0:00:11.62,Sub,,0,0,0,,{\c&H00FFFFFF&}ME DEBES {\c&H0033D7FF&}UN{\c&H00FFFFFF&}
+Dialogue: 0,0:00:11.62,0:00:12.07,Sub,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H00FFFFFF&}{\c&H0033D7FF&}CHICLE.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:12.07,0:00:12.24,Sub,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H00FFFFFF&}{\c&H0033D7FF&}DE{\c&H00FFFFFF&} PRIMER GRADO.
+Dialogue: 0,0:00:12.24,0:00:12.64,Sub,,0,0,0,,{\c&H00FFFFFF&}DE {\c&H0033D7FF&}PRIMER{\c&H00FFFFFF&} GRADO.
+Dialogue: 0,0:00:12.64,0:00:13.21,Sub,,0,0,0,,{\c&H00FFFFFF&}DE PRIMER {\c&H0033D7FF&}GRADO.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:13.15,0:00:13.50,Sub,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H00FFFFFF&}{\c&H0033D7FF&}TOMA,{\c&H00FFFFFF&}
+Dialogue: 0,0:00:13.50,0:00:13.85,Sub,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H00FFFFFF&}{\c&H0033D7FF&}TOMA.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:13.85,0:00:14.55,Sub,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H00FFFFFF&}{\c&H0033D7FF&}¡BÁJATE!{\c&H00FFFFFF&}
+Dialogue: 0,0:00:16.40,0:00:16.81,Sub,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H00FFFFFF&}{\c&H0033D7FF&}¿SEÑOR{\c&H00FFFFFF&} MAX?
+Dialogue: 0,0:00:16.81,0:00:17.10,Sub,,0,0,0,,{\c&H00FFFFFF&}¿SEÑOR {\c&H0033D7FF&}MAX?{\c&H00FFFFFF&}
+Dialogue: 0,0:00:17.10,0:00:17.28,Sub,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H00FFFFFF&}{\c&H0033D7FF&}LO{\c&H00FFFFFF&} SUYO ERA
+Dialogue: 0,0:00:17.28,0:00:17.57,Sub,,0,0,0,,{\c&H00FFFFFF&}LO {\c&H0033D7FF&}SUYO{\c&H00FFFFFF&} ERA
+Dialogue: 0,0:00:17.57,0:00:17.81,Sub,,0,0,0,,{\c&H00FFFFFF&}LO SUYO {\c&H0033D7FF&}ERA{\c&H00FFFFFF&}
+Dialogue: 0,0:00:17.81,0:00:17.98,Sub,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H00FFFFFF&}{\c&H0033D7FF&}EN{\c&H00FFFFFF&} CUOTAS.
+Dialogue: 0,0:00:17.98,0:00:18.63,Sub,,0,0,0,,{\c&H00FFFFFF&}EN {\c&H0033D7FF&}CUOTAS.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:18.65,0:00:18.90,Sub,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H00FFFFFF&}{\c&H0033D7FF&}NO,{\c&H00FFFFFF&}
+Dialogue: 0,0:00:18.90,0:00:19.14,Sub,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H00FFFFFF&}{\c&H0033D7FF&}NO,{\c&H00FFFFFF&}
+Dialogue: 0,0:00:19.14,0:00:19.57,Sub,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H00FFFFFF&}{\c&H0033D7FF&}NO…{\c&H00FFFFFF&}
+Dialogue: 0,0:00:21.20,0:00:22.11,Sub,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx104\fscy104)\t(90,150,\fscx100\fscy100)}{\c&H008F8CFF&}{\c&H0033D7FF&}¿LIVIANITO?{\c&H008F8CFF&}
+Dialogue: 3,0:00:01.70,0:00:04.50,Regla,,0,0,0,,{\fscx40\fscy40\t(0,150,\fscx112\fscy112)\t(150,260,\fscx100\fscy100)\fad(0,120)}SI DEBES,\NLO CARGAS
+Dialogue: 3,0:00:21.90,0:00:23.00,Regla,,0,0,0,,{\fscx40\fscy40\t(0,150,\fscx112\fscy112)\t(150,260,\fscx100\fscy100)\fad(0,120)}¿A QUIÉN LE DEBES?
